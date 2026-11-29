@@ -1,17 +1,17 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 29 Kasım 2026 Pazar 04:44 · Veri: 29 Kasım 2026 04:44
+Üretim: 29 Kasım 2026 Pazar 11:43 · Veri: 29 Kasım 2026 11:43
 
 ## Özet
 
 | Gösterge                                       | Değer                 |
 | ---------------------------------------------- | --------------------- |
-| Takipçi                                        | 2.705                 |
-| 7 günlük değişim                               | +40 (24 Kasım: 2.665) |
+| Takipçi                                        | 2.713                 |
+| 7 günlük değişim                               | +48 (24 Kasım: 2.665) |
 | 30 günlük değişim                              | veri yok              |
-| Son 7 günde yayınlanan                         | 5 gönderi · 13 story  |
-| Ort. beğeni / yorum · son 30 gün (3 gönderi)   | 18,0 / 0,0            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 342,0 / 0,7 / 0,7     |
+| Son 7 günde yayınlanan                         | 6 gönderi · 15 story  |
+| Ort. beğeni / yorum · son 30 gün (3 gönderi)   | 18,3 / 0,0            |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 345,7 / 0,7 / 0,7     |
 
 ## Haftalık KPI
 
@@ -44,7 +44,7 @@ Bu hafta: 16–22 Kasım (son tamamlanan pazartesi–pazar) · önceki hafta: 9�
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       5 |    13 |     18 |
+| Yayınlandı (published) |       6 |    15 |     21 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     4 |      4 |
@@ -61,9 +61,9 @@ Saati gelmiş 1 Suite postunun **1** tanesi `media_id` ile eşlendi (planlanan s
 
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih    | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | -------- | -------------------------------------- | ---------------------------------------------- |
-|   1 |   45 |     27 |     0 |        2 |        2 |    386 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
+|   1 |   46 |     28 |     0 |        2 |        2 |    396 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
 |   2 |   14 |     14 |     0 |        0 |        0 |    417 | 24 Kasım | Pedalını yenile                        | [aç](https://www.instagram.com/p/DgIZJPNFwKA/) |
-|   3 |   13 |     13 |     0 |        0 |        0 |    223 | 26 Kasım | Lastiğini yenile                       | [aç](https://www.instagram.com/p/DgNicSKDhsP/) |
+|   3 |   13 |     13 |     0 |        0 |        0 |    224 | 26 Kasım | Lastiğini yenile                       | [aç](https://www.instagram.com/p/DgNicSKDhsP/) |
 
 Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü yayından en az 48 saat sonra alınmış 3 gönderi.
 
@@ -71,16 +71,16 @@ Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü
 
 | Biçim    | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre |
 | -------- | ------: | --------: | ----------: | ---------: | --------------: |
-| Carousel |       3 |      24,0 |        18,0 |        0,0 |              %0 |
+| Carousel |       3 |      24,3 |        18,3 |        0,0 |              %0 |
 
 | Tema  | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre |
 | ----- | ------: | --------: | ----------: | ---------: | --------------: |
-| İpucu |       1 |      45,0 |        27,0 |        0,0 |            +%88 |
-| Ürün  |       2 |      13,5 |        13,5 |        0,0 |            -%44 |
+| İpucu |       1 |      46,0 |        28,0 |        0,0 |            +%89 |
+| Ürün  |       2 |      13,5 |        13,5 |        0,0 |            -%45 |
 
 | Saat        | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre |
 | ----------- | ------: | --------: | ----------: | ---------: | --------------: |
-| 19:00–19:59 |       3 |      24,0 |        18,0 |        0,0 |              %0 |
+| 19:00–19:59 |       3 |      24,3 |        18,3 |        0,0 |              %0 |
 
 Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından farkı. Planlayıcı puanı (0–1) en az 2 gönderisi olan gruplara, toplam en az 6 gönderi varken yazılır; 0,50 ortalama demektir.
 
@@ -92,14 +92,14 @@ Kategori karşılaştırması için veri yetersiz: hesaba giren en az 6 gönderi
 
 | Gün                    | Gönderi | Story |
 | ---------------------- | ------: | ----: |
-| 29 Kasım Pazar (bugün) |       1 |     3 |
+| 29 Kasım Pazar (bugün) |       0 |     1 |
 | 30 Kasım Pazartesi     |       1 |     3 |
 | 1 Aralık Salı          |       1 |     3 |
 | 2 Aralık Çarşamba      |       1 |     3 |
 | 3 Aralık Perşembe      |       1 |     3 |
 | 4 Aralık Cuma          |       1 |     3 |
 | 5 Aralık Cumartesi     |       1 |     3 |
-| **Toplam**             |       7 |    21 |
+| **Toplam**             |       6 |    19 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
