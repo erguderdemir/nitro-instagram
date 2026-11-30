@@ -65,7 +65,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | TAZYİKLİ SUYLA YIKAMA | — | — | Suite + link | planlı | [görsel](media/2026-11-30-story-0930.jpg) |
+| 09:30 | Story · ipucu | TAZYİKLİ SUYLA YIKAMA | — | — | Suite + link | yayında | [görsel](media/2026-11-30-story-0930.jpg) |
 | 12:30 | Story · ürün | Tamir kitin yanında olsun | [Super B Tb-1118 Solüsyonsuz Yama Seti](https://nitrobisiklet.com/urun/super-b-tb-1118-solusyonsuz-yama-seti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-11-30-story-1230) | 190 ₺ | Suite + link | planlı | [görsel](media/2026-11-30-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Rotanı dağa çevir | [Bisan MTX 7200 27.5" Dağ Bisikleti 3x8 Vites 17" (43cm) Kadro Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-mtx-7200-27-5-dag-bisikleti-3x8-vites-17-43cm-kadro-siyah-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-11-30-post-1930) | 18.895,50 ₺ | API | planlı | [görsel](media/2026-11-30-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Rotanı dağa çevir | [Bisan MTX 7200 27.5" Dağ Bisikleti 3x8 Vites 17" (43cm) Kadro Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-mtx-7200-27-5-dag-bisikleti-3x8-vites-17-43cm-kadro-siyah-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-11-30-story-1930) | 18.895,50 ₺ | Suite + link | planlı | [görsel](media/2026-11-30-story-1930.jpg) |

@@ -1657,10 +1657,13 @@
   "media_link": "media/2026-11-30-story-0930-link.jpg",
   "ref": "ipucu:b9c59050",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "fe849ac22ba5",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-11-30T09:30:00+03:00"
  },
  {
   "schema": 2,
