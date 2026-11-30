@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:44:12+03:00",
+ "updated": "2026-11-30T12:48:38+03:00",
  "account": [
   {
    "date": "2026-11-24",
@@ -33,7 +33,7 @@
   },
   {
    "date": "2026-11-30",
-   "followers": 2719,
+   "followers": 2722,
    "media_count": 240
   }
  ],
@@ -53,11 +53,11 @@
    "permalink": "https://www.instagram.com/p/DgIZJPNFwKA/",
    "likes": 14,
    "comments": 0,
-   "reach": 425,
+   "reach": 426,
    "saved": 0,
    "shares": 0,
    "views": 1248,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-25-post-1930": {
    "kaynak": "suite",
@@ -82,11 +82,11 @@
    "permalink": "https://www.instagram.com/p/DgK9nT_tlHs/",
    "likes": 28,
    "comments": 0,
-   "reach": 406,
+   "reach": 414,
    "saved": 2,
    "shares": 2,
-   "views": 991,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "views": 1000,
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-26-post-1930": {
    "dondurulmus": {
@@ -103,44 +103,44 @@
    "permalink": "https://www.instagram.com/p/DgNicSKDhsP/",
    "likes": 13,
    "comments": 0,
-   "reach": 235,
+   "reach": 236,
    "saved": 0,
    "shares": 0,
-   "views": 666,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "views": 667,
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-27-post-1930": {
    "media_id": "18196598011409142",
    "permalink": "https://www.instagram.com/p/DgQHO2QifxH/",
    "likes": 5,
    "comments": 0,
-   "reach": 196,
+   "reach": 201,
    "saved": 0,
    "shares": 0,
-   "views": 611,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "views": 625,
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-28-post-1100": {
    "media_id": "17907707571672515",
    "permalink": "https://www.instagram.com/p/DgRxrThDad-/",
    "likes": 9,
    "comments": 0,
-   "reach": 198,
+   "reach": 200,
    "saved": 0,
    "shares": 0,
-   "views": 630,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "views": 634,
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-29-post-1100": {
    "media_id": "18112872742915956",
    "permalink": "https://www.instagram.com/p/DgUWdf3ocOK/",
-   "likes": 11,
+   "likes": 12,
    "comments": 0,
-   "reach": 198,
+   "reach": 211,
    "saved": 0,
    "shares": 0,
-   "views": 670,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "views": 718,
+   "checked": "2026-11-30T12:48:38+03:00"
   }
  },
  "insights": true,
@@ -477,6 +477,17 @@
    "profile_visits": 1,
    "navigation": 211,
    "checked": "2026-11-30T09:11:35+03:00"
+  },
+  "18458860456130731": {
+   "media_id": "18458860456130731",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4041723653472389473",
+   "media_type": "IMAGE",
+   "yayin": "2026-11-30T12:30:28+03:00",
+   "takvim_id": "2026-11-30-story-1230",
+   "eslesme": {
+    "zaman": "2026-11-30T12:48:38+03:00",
+    "fark_sn": 28
+   }
   }
  },
  "hesap_insights": {
@@ -492,14 +503,14 @@
    "reach": 8393,
    "profile_links_taps": 6,
    "profile_views": 196,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "checked": "2026-11-30T12:48:38+03:00"
   },
   "2026-11-23": {
    "bitis": "2026-11-29",
    "reach": 2670,
    "profile_links_taps": 2,
-   "profile_views": 284,
-   "checked": "2026-11-30T04:44:12+03:00"
+   "profile_views": 286,
+   "checked": "2026-11-30T12:48:38+03:00"
   }
  },
  "link_testi": {

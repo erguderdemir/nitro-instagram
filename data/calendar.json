@@ -1714,10 +1714,13 @@
   "media_link": "media/2026-11-30-story-1230-link.jpg",
   "ref": "",
   "rule": "yama",
-  "status": "planned",
+  "status": "published",
   "fp": "972aff3dc675",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-11-30T12:30:00+03:00"
  },
  {
   "schema": 2,
