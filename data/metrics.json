@@ -322,7 +322,16 @@
    "eslesme": {
     "zaman": "2026-12-01T09:30:11+03:00",
     "yol": "media_id"
-   }
+   },
+   "reach": 20,
+   "views": 26,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 22,
+   "checked": "2026-12-01T10:41:34+03:00"
   },
   "18039403064907620": {
    "media_id": "18039403064907620",
@@ -334,15 +343,15 @@
     "zaman": "2026-11-30T19:30:31+03:00",
     "fark_sn": 24
    },
-   "reach": 122,
-   "views": 150,
+   "reach": 136,
+   "views": 168,
    "replies": 0,
    "shares": 0,
    "total_interactions": 4,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 136,
-   "checked": "2026-12-01T04:44:47+03:00"
+   "navigation": 151,
+   "checked": "2026-12-01T10:41:34+03:00"
   },
   "18041727764890712": {
    "media_id": "18041727764890712",
@@ -419,15 +428,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4041764828201618723",
    "media_type": "IMAGE",
    "yayin": "2026-11-30T13:52:14+03:00",
-   "reach": 158,
-   "views": 214,
+   "reach": 168,
+   "views": 224,
    "replies": 0,
    "shares": 0,
    "total_interactions": 9,
    "follows": 0,
    "profile_visits": 2,
-   "navigation": 189,
-   "checked": "2026-12-01T04:44:47+03:00"
+   "navigation": 199,
+   "checked": "2026-12-01T10:41:34+03:00"
   },
   "18125038450972614": {
    "media_id": "18125038450972614",
@@ -449,15 +458,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4041940038087458982",
    "media_type": "IMAGE",
    "yayin": "2026-11-30T19:40:21+03:00",
-   "reach": 115,
-   "views": 152,
+   "reach": 129,
+   "views": 167,
    "replies": 0,
    "shares": 0,
    "total_interactions": 6,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 137,
-   "checked": "2026-12-01T04:44:47+03:00"
+   "navigation": 152,
+   "checked": "2026-12-01T10:41:34+03:00"
   },
   "18134624137839947": {
    "media_id": "18134624137839947",
@@ -524,15 +533,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4042076841159182863",
    "media_type": "IMAGE",
    "yayin": "2026-12-01T00:12:09+03:00",
-   "reach": 36,
-   "views": 46,
+   "reach": 78,
+   "views": 97,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 42,
-   "checked": "2026-12-01T04:44:47+03:00"
+   "navigation": 89,
+   "checked": "2026-12-01T10:41:34+03:00"
   },
   "18376568659208213": {
    "media_id": "18376568659208213",
@@ -590,15 +599,15 @@
     "zaman": "2026-11-30T12:48:38+03:00",
     "fark_sn": 28
    },
-   "reach": 162,
-   "views": 213,
+   "reach": 171,
+   "views": 225,
    "replies": 0,
    "shares": 0,
    "total_interactions": 4,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 203,
-   "checked": "2026-12-01T04:44:47+03:00"
+   "navigation": 215,
+   "checked": "2026-12-01T10:41:34+03:00"
   }
  },
  "hesap_insights": {
