@@ -76,9 +76,9 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | En sevdiğin sürüş rotası neresi? | — | — | API | yayında | [görsel](media/2026-12-01-story-0930.jpg) |
-| 12:30 | Story · ürün | Kontrollü 2. el | [Bianchi Stella 24” Jant Kız Bisikleti](https://nitrobisiklet.com/urun/bianchi-stella-24-jant-kiz-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-01-story-1230) | 4.500 ₺ | Suite + link | planlı | [görsel](media/2026-12-01-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Bisikletin ayakta dursun | [Arka Park Ayağı 26" Siyah](https://nitrobisiklet.com/urun/arka-park-ayagi-26-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-01-post-1930) | 200 ₺ | API | planlı | [görsel](media/2026-12-01-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Bisikletin ayakta dursun | [Arka Park Ayağı 26" Siyah](https://nitrobisiklet.com/urun/arka-park-ayagi-26-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-01-story-1930) | 200 ₺ | Suite + link | planlı | [görsel](media/2026-12-01-story-1930.jpg) |
+| 12:30 | Story · ürün | Kontrollü 2. el | [Bianchi Stella 24” Jant Kız Bisikleti](https://nitrobisiklet.com/urun/bianchi-stella-24-jant-kiz-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-01-story-1230) | 4.500 ₺ | Suite + link | yayında | [görsel](media/2026-12-01-story-1230.jpg) |
+| 19:30 | Carousel · ürün | Bisikletin ayakta dursun | [Arka Park Ayağı 26" Siyah](https://nitrobisiklet.com/urun/arka-park-ayagi-26-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-01-post-1930) | 200 ₺ | API | yayında | [görsel](media/2026-12-01-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Bisikletin ayakta dursun | [Arka Park Ayağı 26" Siyah](https://nitrobisiklet.com/urun/arka-park-ayagi-26-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-01-story-1930) | 200 ₺ | Suite + link | yayında | [görsel](media/2026-12-01-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Bisikletin ayakta dursun | [Arka Park Ayağı 26" Siyah](https://nitrobisiklet.com/urun/arka-park-ayagi-26-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-01-story-2030) | 200 ₺ | Suite + link | iptal | [görsel](media/2026-12-01-story-2030.jpg) |
 
 ## 02.12.2026 Çarşamba
