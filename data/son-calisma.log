@@ -1,4 +1,4 @@
-görev: plan · 2026-12-01 01:44 UTC
+görev: plan · 2026-12-01 17:21 UTC
 $ scrape.py  -> çıkış 0
 424 ürün bulundu, çekiliyor…
 424 ürün yazıldı: data/products.json
@@ -9,5 +9,5 @@ Suite düzeltme önerisi: 3 kilitli post → data/suite_duzelt.json
 Takvim: 179 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
-DENETİM: 124 kayıt denetlendi, 0 bulgu
-SAYIM: kilitsiz 54 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 70 kayıt / 0 uyarı / 0 bilgi
+DENETİM: 120 kayıt denetlendi, 0 bulgu
+SAYIM: kilitsiz 52 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 68 kayıt / 0 uyarı / 0 bilgi
