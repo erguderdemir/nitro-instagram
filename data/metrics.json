@@ -404,15 +404,15 @@
     "zaman": "2026-12-01T19:30:24+03:00",
     "fark_sn": 20
    },
-   "reach": 120,
-   "views": 169,
+   "reach": 132,
+   "views": 181,
    "replies": 0,
    "shares": 0,
    "total_interactions": 3,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 150,
-   "checked": "2026-12-02T09:12:04+03:00"
+   "navigation": 162,
+   "checked": "2026-12-02T10:42:00+03:00"
   },
   "18112622771221662": {
    "media_id": "18112622771221662",
@@ -519,15 +519,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4042776718790855681",
    "media_type": "IMAGE",
    "yayin": "2026-12-01T23:22:43+03:00",
-   "reach": 270,
-   "views": 440,
+   "reach": 356,
+   "views": 540,
    "replies": 0,
    "shares": 2,
    "total_interactions": 7,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 95,
-   "checked": "2026-12-02T09:12:04+03:00"
+   "navigation": 113,
+   "checked": "2026-12-02T10:42:00+03:00"
   },
   "18134624137839947": {
    "media_id": "18134624137839947",
@@ -558,7 +558,16 @@
    "eslesme": {
     "zaman": "2026-12-02T09:45:34+03:00",
     "fark_sn": 22
-   }
+   },
+   "reach": 34,
+   "views": 44,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 36,
+   "checked": "2026-12-02T10:42:00+03:00"
   },
   "18148728469610396": {
    "media_id": "18148728469610396",
@@ -590,15 +599,15 @@
     "zaman": "2026-12-01T19:30:24+03:00",
     "fark_sn": 28
    },
-   "reach": 159,
-   "views": 233,
+   "reach": 166,
+   "views": 246,
    "replies": 0,
    "shares": 0,
    "total_interactions": 3,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 211,
-   "checked": "2026-12-02T09:12:04+03:00"
+   "navigation": 220,
+   "checked": "2026-12-02T10:42:00+03:00"
   },
   "18173437966476132": {
    "media_id": "18173437966476132",
@@ -640,15 +649,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4042507535077519258",
    "media_type": "IMAGE",
    "yayin": "2026-12-01T14:27:52+03:00",
-   "reach": 153,
-   "views": 218,
+   "reach": 164,
+   "views": 232,
    "replies": 0,
    "shares": 0,
    "total_interactions": 4,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 198,
-   "checked": "2026-12-02T09:12:04+03:00"
+   "navigation": 212,
+   "checked": "2026-12-02T10:42:00+03:00"
   },
   "18376568659208213": {
    "media_id": "18376568659208213",
