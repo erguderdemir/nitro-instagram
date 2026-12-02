@@ -2316,11 +2316,14 @@
   "media_link": "",
   "ref": "islak-zemin",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "cb9a539be58f",
   "cta": "magaza",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-02T19:30:00+03:00"
  },
  {
   "schema": 2,
@@ -2357,10 +2360,13 @@
   "media_link": "media/2026-12-02-story-1930-link.jpg",
   "ref": "2026-12-02-post-1930",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "8a18ad7203e8",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-02T19:30:00+03:00"
  },
  {
   "schema": 2,

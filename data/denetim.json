@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T19:12:30+03:00",
+ "updated": "2026-12-02T20:12:16+03:00",
  "records": 179,
- "checked": 119,
+ "checked": 118,
  "files": true,
  "live": true,
  "findings": [],
@@ -10,7 +10,7 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 81,
+   "kayit": 80,
    "uyari": 0,
    "bilgi": 0
   },

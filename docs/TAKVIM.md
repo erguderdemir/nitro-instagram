@@ -87,8 +87,8 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Sürpriz kalem yok | — | — | Suite + link | yayında | [görsel](media/2026-12-02-story-0930.jpg) |
 | 12:30 | Story · ürün | Pedalına güç kat | [Bisan Moon 700C Elektrikli Şehir Bisikleti](https://nitrobisiklet.com/urun/bisan-moon-700c-elektrikli-sehir-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-02-story-1230) | 48.500 ₺ | Suite + link | yayında | [görsel](media/2026-12-02-story-1230.jpg) |
-| 19:30 | Carousel · ipucu | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | — | — | API | planlı | [görsel](media/2026-12-02-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-02-story-1930.jpg) |
+| 19:30 | Carousel · ipucu | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | — | — | API | yayında | [görsel](media/2026-12-02-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | yayında | [görsel](media/2026-12-02-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | iptal | [görsel](media/2026-12-02-story-2030.jpg) |
 
 ## 03.12.2026 Perşembe
