@@ -8628,7 +8628,8 @@
   "rule": "cocuk",
   "status": "planned",
   "fp": "3ee0ee83eb74",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -8667,7 +8668,8 @@
   "rule": "ipucu",
   "status": "planned",
   "fp": "ae40b950da1c",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -8865,7 +8867,8 @@
   "rule": "liste:hediye1000",
   "status": "planned",
   "fp": "34cd32078000",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -8919,7 +8922,8 @@
   "rule": "ic_lastik",
   "status": "planned",
   "fp": "6d91f4966cf5",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9066,7 +9070,8 @@
   "rule": "canta",
   "status": "planned",
   "fp": "f62bd9d66b3b",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9120,7 +9125,8 @@
   "rule": "telefon_tutucu",
   "status": "planned",
   "fp": "1d32372b22c1",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9207,7 +9213,8 @@
   "rule": "km_saati",
   "status": "planned",
   "fp": "f39e6344f08d",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9315,7 +9322,8 @@
   "rule": "ikinciel",
   "status": "planned",
   "fp": "f36b92cf63d5",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9402,7 +9410,8 @@
   "rule": "kilit",
   "status": "planned",
   "fp": "79271f9c0721",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9516,7 +9525,8 @@
   "rule": "elcik",
   "status": "planned",
   "fp": "44abadaab392",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9555,7 +9565,8 @@
   "rule": "servis",
   "status": "planned",
   "fp": "2440c17c1600",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9609,7 +9620,8 @@
   "rule": "pompa",
   "status": "planned",
   "fp": "6ed802db1933",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9698,7 +9710,8 @@
   "rule": "ipucu",
   "status": "planned",
   "fp": "db2bf2561a98",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9737,7 +9750,8 @@
   "rule": "ipucu",
   "status": "planned",
   "fp": "1972656ecd5b",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
