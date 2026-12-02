@@ -1,17 +1,17 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 1 Aralık 2026 Salı 20:21 · Veri: 1 Aralık 2026 20:21
+Üretim: 2 Aralık 2026 Çarşamba 04:42 · Veri: 2 Aralık 2026 04:42
 
 ## Özet
 
 | Gösterge                                       | Değer                 |
 | ---------------------------------------------- | --------------------- |
-| Takipçi                                        | 2.728                 |
-| 7 günlük değişim                               | +63 (24 Kasım: 2.665) |
+| Takipçi                                        | 2.727                 |
+| 7 günlük değişim                               | +62 (25 Kasım: 2.665) |
 | 30 günlük değişim                              | veri yok              |
-| Son 7 günde yayınlanan                         | 7 gönderi · 22 story  |
+| Son 7 günde yayınlanan                         | 7 gönderi · 21 story  |
 | Ort. beğeni / yorum · son 30 gün (6 gönderi)   | 13,7 / 0,0            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 293,8 / 0,5 / 0,5     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 295,7 / 0,5 / 0,5     |
 
 ## Haftalık KPI
 
@@ -44,10 +44,10 @@ Bu hafta: 23–29 Kasım (son tamamlanan pazartesi–pazar) · önceki hafta: 16
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    22 |     29 |
+| Yayınlandı (published) |       7 |    21 |     28 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
-| Atlandı (skipped)      |       0 |     6 |      6 |
+| Atlandı (skipped)      |       0 |     7 |      7 |
 
 Hata veren kayıt yok.
 
@@ -61,11 +61,11 @@ Saati gelmiş 1 Suite postunun **1** tanesi `media_id` ile eşlendi (planlanan s
 
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih    | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | -------- | -------------------------------------- | ---------------------------------------------- |
-|   1 |   55 |     28 |     0 |        3 |        3 |    429 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
+|   1 |   55 |     28 |     0 |        3 |        3 |    431 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
 |   2 |   14 |     14 |     0 |        0 |        0 |    431 | 24 Kasım | Pedalını yenile                        | [aç](https://www.instagram.com/p/DgIZJPNFwKA/) |
-|   3 |   13 |     13 |     0 |        0 |        0 |    237 | 29 Kasım | Suyun hep yanında                      | [aç](https://www.instagram.com/p/DgUWdf3ocOK/) |
+|   3 |   13 |     13 |     0 |        0 |        0 |    242 | 29 Kasım | Suyun hep yanında                      | [aç](https://www.instagram.com/p/DgUWdf3ocOK/) |
 |   4 |   13 |     13 |     0 |        0 |        0 |    246 | 26 Kasım | Lastiğini yenile                       | [aç](https://www.instagram.com/p/DgNicSKDhsP/) |
-|   5 |    9 |      9 |     0 |        0 |        0 |    206 | 28 Kasım | Kışa hazırlayan 5 ürün                 | [aç](https://www.instagram.com/p/DgRxrThDad-/) |
+|   5 |    9 |      9 |     0 |        0 |        0 |    210 | 28 Kasım | Kışa hazırlayan 5 ürün                 | [aç](https://www.instagram.com/p/DgRxrThDad-/) |
 
 Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü yayından en az 48 saat sonra alınmış 6 gönderi.
 
@@ -94,16 +94,16 @@ Kategori karşılaştırması için veri yetersiz: hesaba giren en az 6 gönderi
 
 ## Önümüzdeki 7 gün
 
-| Gün                | Gönderi | Story |
-| ------------------ | ------: | ----: |
-| 2 Aralık Çarşamba  |       1 |     3 |
-| 3 Aralık Perşembe  |       1 |     3 |
-| 4 Aralık Cuma      |       1 |     3 |
-| 5 Aralık Cumartesi |       1 |     3 |
-| 6 Aralık Pazar     |       1 |     3 |
-| 7 Aralık Pazartesi |       1 |     3 |
-| 8 Aralık Salı      |       1 |     3 |
-| **Toplam**         |       7 |    21 |
+| Gün                       | Gönderi | Story |
+| ------------------------- | ------: | ----: |
+| 2 Aralık Çarşamba (bugün) |       1 |     3 |
+| 3 Aralık Perşembe         |       1 |     3 |
+| 4 Aralık Cuma             |       1 |     3 |
+| 5 Aralık Cumartesi        |       1 |     3 |
+| 6 Aralık Pazar            |       1 |     3 |
+| 7 Aralık Pazartesi        |       1 |     3 |
+| 8 Aralık Salı             |       1 |     3 |
+| **Toplam**                |       7 |    21 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
