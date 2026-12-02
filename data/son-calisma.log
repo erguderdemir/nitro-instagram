@@ -1,64 +1,30 @@
-görev: plan · 2026-12-02 01:42 UTC
-$ scrape.py  -> çıkış 1
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1357, in do_open
-    h.request(req.get_method(), req.selector, req.data, headers,
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1386, in request
-    self._send_request(method, url, body, headers, encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1432, in _send_request
-    self.endheaders(body, encode_chunked=encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1381, in endheaders
-    self._send_output(message_body, encode_chunked=encode_chunked)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1141, in _send_output
-    self.send(msg)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1085, in send
-    self.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1520, in connect
-    super().connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1051, in connect
-    self.sock = self._create_connection(
-                ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 865, in create_connection
-    raise exceptions[0]
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 850, in create_connection
-    sock.connect(sa)
-TimeoutError: timed out
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/nitro-instagram/nitro-instagram/scripts/scrape.py", line 171, in <module>
-    main()
-  File "/home/runner/work/nitro-instagram/nitro-instagram/scripts/scrape.py", line 146, in main
-    sm = get(BASE + "/sitemap.xml")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nitro-instagram/nitro-instagram/scripts/scrape.py", line 28, in get
-    with urllib.request.urlopen(req, timeout=25) as r:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1360, in do_open
-    raise URLError(err)
-urllib.error.URLError: <urlopen error timed out>
+görev: plan · 2026-12-02 22:43 UTC
+$ scrape.py  -> çıkış 0
+433 ürün bulundu, çekiliyor…
+433 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 0 ürün denendi, 424/424 doğrulanmış
+Arama terimi: 11 ürün denendi, 433/433 doğrulanmış
 $ plan.py  -> çıkış 0
-Suite düzeltme önerisi: 3 kilitli post → data/suite_duzelt.json
-Takvim: 179 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
+11 yeni ürüne kod verildi.
+UYARI: 2026-12-26-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-26-story-1100 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-26-post-1100  liste:hediye1000  4 ürün
+UYARI: 2026-12-07-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-07-story-1930, 2026-12-07-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-07-post-1930  carousel urun   Yokuşa meydan oku                      Bisan Bold 8.3 29" Dağ Bisikleti 3x8 Vites 17" Kad
+UYARI: 2026-12-07-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-11-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-11-story-1930, 2026-12-11-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-11-post-1930  carousel urun   Günlük sürüşün bisikleti               Bisan Sorrento S 26" Şehir Bisikleti 1x7 Vites Çağ
+UYARI: 2026-12-11-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+Post kareleri çiziliyor: 16
+Suite düzeltme önerisi: 2 kilitli post → data/suite_duzelt.json
+Takvim: 179 kayıt (3 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
-DENETİM: 120 kayıt denetlendi, 0 bulgu
-SAYIM: kilitsiz 52 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 68 kayıt / 0 uyarı / 0 bilgi
+SUITE-UYARI 2026-12-07-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-07-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-07-story-1930 [stok] ürün stokta değil: Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-11-story-1930 [stok] ürün stokta değil: Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [fiyat] Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺ (Suite'te düzeltilmeli)
+DENETİM: 116 kayıt denetlendi, 0 bulgu · 7 Suite uyarısı
+SAYIM: kilitsiz 38 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 78 kayıt / 7 uyarı / 0 bilgi

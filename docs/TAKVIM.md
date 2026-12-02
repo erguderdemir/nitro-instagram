@@ -137,7 +137,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | YOLA ÇIKMADAN FRENİ DENE | — | — | Suite + link | planlı | [görsel](media/2026-12-07-story-0930.jpg) |
 | 12:30 | Story · ürün | Alışveriş sepette | [26 MTB Ön Sepet Demir [Kızaklı] 25.4-31.8 mm Siyah](https://nitrobisiklet.com/urun/26-mtb-on-sepet-demir-kizakli-254-318-mm-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-07-story-1230) | 450 ₺ | Suite + link | planlı | [görsel](media/2026-12-07-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Yol bitince devam et | [Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm](https://nitrobisiklet.com/urun/bisan-all-trail-eco-sora-gravel-bisiklet-2x9-vites-56cm/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-07-post-1930) | 66.910 ₺ | API | planlı | [görsel](media/2026-12-07-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Yokuşa meydan oku | [Bisan Bold 8.3 29" Dağ Bisikleti 3x8 Vites 17" Kadro Siyah](https://nitrobisiklet.com/urun/bisan-bold-8-3-29-dag-bisikleti-3x8-vites-17-kadro-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-07-post-1930) | 28.065 ₺ | API | planlı | [görsel](media/2026-12-07-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yol bitince devam et | [Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm](https://nitrobisiklet.com/urun/bisan-all-trail-eco-sora-gravel-bisiklet-2x9-vites-56cm/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-07-story-1930) | 66.910 ₺ | Suite + link | planlı | [görsel](media/2026-12-07-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yol bitince devam et | [Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm](https://nitrobisiklet.com/urun/bisan-all-trail-eco-sora-gravel-bisiklet-2x9-vites-56cm/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-07-story-2030) | 66.910 ₺ | Suite + link | iptal | [görsel](media/2026-12-07-story-2030.jpg) |
 
@@ -177,7 +177,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · marka | Siparişin nasıl gelir? | — | — | Suite + link | planlı | [görsel](media/2026-12-11-story-0930.jpg) |
 | 12:30 | Story · ürün | Gücün pedaldan geçer | [Tanke TP-60 Naylon Fiber Platform Pedal DU Yataklı 9/16"](https://nitrobisiklet.com/urun/tanke-tp-60-naylon-fiber-platform-pedal-du-yatakli-9-16/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-11-story-1230) | 1.332 ₺ | Suite + link | planlı | [görsel](media/2026-12-11-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Şehirde özgürlük | [Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites](https://nitrobisiklet.com/urun/bisan-trx-8300-city-sehir-bisikleti-3x9-vites/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-11-post-1930) | 28.440 ₺ | API | planlı | [görsel](media/2026-12-11-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Günlük sürüşün bisikleti | [Bisan Sorrento S 26" Şehir Bisikleti 1x7 Vites Çağla Yeşili](https://nitrobisiklet.com/urun/bisan-sorrento-s-26-sehir-bisikleti-1x7-vites-cagla-yesili/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-11-post-1930) | 17.380 ₺ | API | planlı | [görsel](media/2026-12-11-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Şehirde özgürlük | [Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites](https://nitrobisiklet.com/urun/bisan-trx-8300-city-sehir-bisikleti-3x9-vites/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-11-story-1930) | 28.440 ₺ | Suite + link | planlı | [görsel](media/2026-12-11-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Şehirde özgürlük | [Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites](https://nitrobisiklet.com/urun/bisan-trx-8300-city-sehir-bisikleti-3x9-vites/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-11-story-2030) | 28.440 ₺ | Suite + link | iptal | [görsel](media/2026-12-11-story-2030.jpg) |
 
@@ -687,30 +687,30 @@ Neden NITRO?
 #köyceğiz #dalyan #bisikletselesi #bisikletparçası #bisikletaksesuarı
 ```
 
-### 2026-12-07 19:30 · Yol bitince devam et
+### 2026-12-07 19:30 · Yokuşa meydan oku
 
 ```
-Gravel bisiklet: yol bitince dönmek zorunda değilsin.
+Dağ bisikleti: patika seni bekliyor.
 
-Sahil yolu mu, köy yolları mı?
+Patika mı, orman yolu mu?
 
-Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm · 66.910 ₺ (KDV dahil)
-▪️ Jant Ölçüsü: 28" (700c)
-▪️ Vites: 18 vites (2x9)
-▪️ Fren Tipi: Mekanik Disk Fren
-▪️ Maşa: Karbon
+Bisan Bold 8.3 29" Dağ Bisikleti 3x8 Vites 17" Kadro Siyah · 28.065 ₺ (KDV dahil)
+▪️ Jant Ölçüsü: 29"
+▪️ Vites: 24 vites (3x8)
+▪️ Fren Tipi: Hidrolik Disk Fren
+▪️ Maşa: Mozo Lo QR TR:100 mm
 
 Neden NITRO?
 ✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
 ✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
 ✔️ 14 gün içinde iade, iade kargosu bizden
 
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Trail Eco” yaz.
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “BSN-58339132” yaz.
 📤 Birlikte sürdüğün birine gönder.
 
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
-#köyceğiz #ortaca #gravel #gravelbisiklet #bisikletsevenler
+#köyceğiz #ortaca #dağbisikleti #mtb #bisikletsevenler
 ```
 
 ### 2026-12-08 19:30 · Arka dişlini yenile
@@ -782,26 +782,26 @@ Neden NITRO?
 #köyceğiz #muğla #frenbalatası #bisikletbakımı #bisikletparçası
 ```
 
-### 2026-12-11 19:30 · Şehirde özgürlük
+### 2026-12-11 19:30 · Günlük sürüşün bisikleti
 
 ```
-Şehir bisikleti: arabayı park et, keyfi pedalla.
+İşe, okula, sahile: tek bisiklet, her yere.
 
-İşe bisikletle mi, arabayla mı?
+Sahil turu mu, çarşı turu mu?
 
-Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites · 28.440 ₺ (KDV dahil)
-▪️ Jant Ölçüsü: 28" (700c)
-▪️ Vites: 27 vites (3x9)
-▪️ Fren Tipi: Hidrolik Disk Fren
-▪️ Maşa: Mozo
+Bisan Sorrento S 26" Şehir Bisikleti 1x7 Vites Çağla Yeşili · 17.380 ₺ (KDV dahil)
+▪️ Jant Ölçüsü: 26"
+▪️ Vites: 7 vites (1x7)
+▪️ Fren Tipi: V Fren
+▪️ Maşa: Çelik
 
 Neden NITRO?
 ✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
 ✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
 ✔️ 14 gün içinde iade, iade kargosu bizden
 
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “8300” yaz.
-📤 Bunu soracak birine gönder.
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “BSN-03257148” yaz.
+📤 Arayan birini biliyorsan ona gönder.
 
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
@@ -1163,7 +1163,7 @@ Yılbaşı yaklaşıyor; bisiklet sevene işe yarar hediyeler burada.
 Hediye sürüşe mi yarasın, bisiklete mi?
 
 1. Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah · 756 ₺ · 🔍 “PC-250”
-2. Pedal M506 Siyah · 863,21 ₺ · 🔍 “M506”
+2. Pedal M506 Siyah · 647,41 ₺ · 🔍 “M506”
 3. VELO – Mtb Sele Siyah-Kırmızı · 850 ₺ · 🔍 “VELO”
 4. Elektrikli Bisiklet Çantası 17LT Siyah (Arka Bagaj Çantası) · 950 ₺ · 🔍 “17LT”
 
