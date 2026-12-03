@@ -9819,7 +9819,8 @@
   "rule": "matara_kafesi",
   "status": "planned",
   "fp": "1e09eb18b4b8",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  },
  {
   "schema": 2,
@@ -9893,6 +9894,7 @@
   "rule": "yilbasi",
   "status": "planned",
   "fp": "d207ea48b861",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "suite_scheduled": true
  }
 ]
