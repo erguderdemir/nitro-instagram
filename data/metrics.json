@@ -192,11 +192,21 @@
    "permalink": "https://www.instagram.com/p/DgX1nkLJYQ8/",
    "likes": 10,
    "comments": 0,
-   "reach": 203,
+   "reach": 208,
    "saved": 0,
    "shares": 2,
-   "views": 575,
-   "checked": "2026-12-03T04:44:05+03:00"
+   "views": 586,
+   "checked": "2026-12-03T20:12:12+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-03T20:12:12+03:00",
+    "likes": 10,
+    "comments": 0,
+    "reach": 208,
+    "saved": 0,
+    "shares": 2,
+    "views": 586
+   }
   },
   "2026-12-01-post-1930": {
    "media_id": "18132003619803253",
@@ -472,7 +482,16 @@
    "eslesme": {
     "zaman": "2026-12-03T19:30:29+03:00",
     "fark_sn": 21
-   }
+   },
+   "reach": 119,
+   "views": 159,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "follows": 0,
+   "profile_visits": 1,
+   "navigation": 149,
+   "checked": "2026-12-03T20:12:13+03:00"
   },
   "18095790899693612": {
    "media_id": "18095790899693612",
@@ -483,7 +502,16 @@
    "eslesme": {
     "zaman": "2026-12-03T19:30:29+03:00",
     "fark_sn": 21
-   }
+   },
+   "reach": 24,
+   "views": 39,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 26,
+   "checked": "2026-12-03T20:12:13+03:00"
   },
   "18097004048492112": {
    "media_id": "18097004048492112",
@@ -595,15 +623,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4043807285100106409",
    "media_type": "IMAGE",
    "yayin": "2026-12-03T09:30:16+03:00",
-   "reach": 48,
-   "views": 67,
+   "reach": 146,
+   "views": 196,
    "replies": 1,
    "shares": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 53,
-   "checked": "2026-12-03T12:11:44+03:00",
+   "navigation": 175,
+   "checked": "2026-12-03T20:12:13+03:00",
    "takvim_id": "2026-12-03-story-0930",
    "eslesme": {
     "zaman": "2026-12-03T10:42:31+03:00",
@@ -861,15 +889,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4043459946155046244",
    "media_type": "IMAGE",
    "yayin": "2026-12-02T22:00:10+03:00",
-   "reach": 112,
-   "views": 144,
-   "replies": 1,
-   "shares": 0,
-   "total_interactions": 3,
+   "reach": 182,
+   "views": 234,
+   "replies": 2,
+   "shares": 1,
+   "total_interactions": 5,
    "follows": 0,
-   "profile_visits": 0,
-   "navigation": 131,
-   "checked": "2026-12-03T12:11:44+03:00"
+   "profile_visits": 1,
+   "navigation": 211,
+   "checked": "2026-12-03T20:12:13+03:00"
   }
  },
  "hesap_insights": {
