@@ -1,22 +1,14 @@
-görev: plan · 2026-12-02 22:43 UTC
+görev: plan · 2026-12-03 01:44 UTC
 $ scrape.py  -> çıkış 0
 433 ürün bulundu, çekiliyor…
 433 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 11 ürün denendi, 433/433 doğrulanmış
+Arama terimi: 0 ürün denendi, 433/433 doğrulanmış
 $ plan.py  -> çıkış 0
-11 yeni ürüne kod verildi.
-UYARI: 2026-12-26-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-26-story-1100 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-26-post-1100  liste:hediye1000  4 ürün
-UYARI: 2026-12-07-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-07-story-1930, 2026-12-07-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-07-post-1930  carousel urun   Yokuşa meydan oku                      Bisan Bold 8.3 29" Dağ Bisikleti 3x8 Vites 17" Kad
 UYARI: 2026-12-07-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-UYARI: 2026-12-11-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-11-story-1930, 2026-12-11-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-11-post-1930  carousel urun   Günlük sürüşün bisikleti               Bisan Sorrento S 26" Şehir Bisikleti 1x7 Vites Çağ
 UYARI: 2026-12-11-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-Post kareleri çiziliyor: 16
 Suite düzeltme önerisi: 2 kilitli post → data/suite_duzelt.json
-Takvim: 179 kayıt (3 yeni/yenilenen), 2026-11-24 → 2026-12-31.
+Takvim: 179 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
 SUITE-UYARI 2026-12-07-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)

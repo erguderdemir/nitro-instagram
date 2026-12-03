@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 3 Aralık 2026 Perşembe 01:43 · Veri: 3 Aralık 2026 01:43
+Üretim: 3 Aralık 2026 Perşembe 04:44 · Veri: 3 Aralık 2026 04:44
 
 ## Özet
 
@@ -11,7 +11,7 @@
 | 30 günlük değişim                              | veri yok              |
 | Son 7 günde yayınlanan                         | 7 gönderi · 21 story  |
 | Ort. beğeni / yorum · son 30 gün (7 gönderi)   | 13,3 / 0,0            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 287,6 / 0,4 / 0,7     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 287,7 / 0,4 / 0,7     |
 
 ## Haftalık KPI
 
@@ -62,7 +62,7 @@ Saati gelmiş 2 Suite postunun **2** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih    | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | -------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    435 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   20 |     10 |     0 |        0 |        2 |    202 | 30 Kasım | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
+|   2 |   20 |     10 |     0 |        0 |        2 |    203 | 30 Kasım | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
 |   3 |   14 |     14 |     0 |        0 |        0 |    435 | 24 Kasım | Pedalını yenile                        | [aç](https://www.instagram.com/p/DgIZJPNFwKA/) |
 |   4 |   13 |     13 |     0 |        0 |        0 |    255 | 29 Kasım | Suyun hep yanında                      | [aç](https://www.instagram.com/p/DgUWdf3ocOK/) |
 |   5 |   13 |     13 |     0 |        0 |        0 |    248 | 26 Kasım | Lastiğini yenile                       | [aç](https://www.instagram.com/p/DgNicSKDhsP/) |
