@@ -95,7 +95,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | LASTİKTE ÇATLAK VAR MI? | — | — | Suite + link | planlı | [görsel](media/2026-12-03-story-0930.jpg) |
+| 09:30 | Story · ipucu | LASTİKTE ÇATLAK VAR MI? | — | — | Suite + link | yayında | [görsel](media/2026-12-03-story-0930.jpg) |
 | 12:30 | Story · ürün | Uzun rotaların bisikleti | [Carraro GRAVEL G0 28" 16-V MD Mat mavi, Neon Sarı](https://nitrobisiklet.com/urun/carraro-gravel-g0-28-16-v-md-mat-mavi-neon-sari/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-03-story-1230) | 36.224 ₺ | Suite + link | planlı | [görsel](media/2026-12-03-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Yol tutuş lastikten gelir | [Schwalbe Smart Sam Performance 29x2.25 Dış Lastik](https://nitrobisiklet.com/urun/schwalbe-smart-sam-performance-29x2-25-dis-lastik/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-03-post-1930) | 1.014,30 ₺ | API | planlı | [görsel](media/2026-12-03-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yol tutuş lastikten gelir | [Schwalbe Smart Sam Performance 29x2.25 Dış Lastik](https://nitrobisiklet.com/urun/schwalbe-smart-sam-performance-29x2-25-dis-lastik/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-03-story-1930) | 1.014,30 ₺ | Suite + link | planlı | [görsel](media/2026-12-03-story-1930.jpg) |
