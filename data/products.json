@@ -4180,7 +4180,7 @@
   "price": 66910.0,
   "old_price": null,
   "stock_left": null,
-  "in_stock": false,
+  "in_stock": true,
   "description": "Teknik Özellikler BİSAN ALL TRAIL ECO SORA 700C JANT 56 Cm KADRO 2X9 VİTES YOL BİSİKLETİ NARDO GRİ KADRO/FRAME : Alloy 6061 MAŞA/FORK : Carbon FREN…",
   "specs": {
    "Jant Ölçüsü": "28\" (700c)",
@@ -4240,7 +4240,7 @@
   "price": 28440.0,
   "old_price": null,
   "stock_left": null,
-  "in_stock": false,
+  "in_stock": true,
   "description": "Teknik Özellikler BİSAN TRX 8300 CITY 700C JANT 17,5\" - 45 CM KADRO 3X9 VİTES ŞEHİR BİSİKLETİ ÇAĞLA YEŞİLİ KADRO/FRAME : Alloy 6061 MAŞA/FORK : Mozo FREN…",
   "specs": {
    "Jant Ölçüsü": "28\" (700c)",
@@ -4851,8 +4851,7 @@
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/gidon-ks-05-rainbow-1.png",
-   "https://nitrobisiklet.com/media/product/gidon-ks-05-rainbow-2.webp",
-   "https://nitrobisiklet.com/media/product/gidon-ks-05-rainbow-3.png"
+   "https://nitrobisiklet.com/media/product/gidon-ks-05-rainbow-2.webp"
   ]
  },
  {
@@ -4888,7 +4887,7 @@
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
-  "description": "31.8mm sele boruları ile uyumludur. 5mm alyan anahtar ile kullanım imkanı Malzeme : Alüminyum Renk : Mat Siyah",
+  "description": "HL AT-84 alüminyum allen sıkmalı sele kelepçesi, 35 mm, mat siyah. 31.8 mm sele borularıyla uyumlu, 5 mm alyan anahtarla sıkılır.",
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/sele-kelepcesi-dia35mm-allen-sikmali-hl-at-84-aluminyum-mat-siyah-1.jpg",
@@ -5102,7 +5101,7 @@
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
-  "description": "Gövde:Tek Parça Siyah PP Rulman:DU rulman Aks:Bor Boyut: 107x100mm Ağırlık: 282g",
+  "description": "Briviga HF-856 tek parça PP plastik platform bisiklet pedalı, siyah. 107 x 100 mm basma yüzeyi, DU rulman, bor çeliği aks, reflektörlü, 282 g (çift).",
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/pedal-hf-856-platform-tek-parca-plastik-siyah-107x100mm-282gpr-1.png"
@@ -5156,7 +5155,7 @@
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
-  "description": "Gövde: Alüminyum Namlu cilalı/ED Rulman:Gelişmiş bilyalı rulman Aks:Bor Boyut: 110x100mm Ağırlık: 363g",
+  "description": "Briviga HF-805 alüminyum platform bisiklet pedalı, siyah. 110 x 100 mm basma yüzeyi, bilyalı rulman, bor çeliği aks, reflektörlü, 363 g (çift).",
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/pedal-hf-805-platform-aluminyum-barrel-siyah-110x100mm-363gpr-1.png"
@@ -5193,7 +5192,7 @@
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
-  "description": "Tempo, benzersiz bir performans, dayanıklılık ve çok yönlülük için tasarlanmış gidon bandıdır. Bondcush, darbelerin emilmesine yardımcı olan orta katmanda…",
+  "description": "Fizik Tempo Microtex Classic 2 mm yol bisikleti gidon sargısı, yeşil. Delikli Microtex yüzey, kutuda 2 rulo sargı ve 2 gidon ucu tıpası. Kod: BT10 A00025.",
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/gidon-sargisi-tempo-yesil-classic-2mm-bt10-a00025-1.jpg"
@@ -5503,7 +5502,6 @@
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/pedal-m505-siyah-1.jpg",
-   "https://nitrobisiklet.com/media/product/pedal-m505-siyah-2.jpg",
    "https://nitrobisiklet.com/media/product/pedal-m505-siyah-3.jpg",
    "https://nitrobisiklet.com/media/product/pedal-m505-siyah-4.jpg",
    "https://nitrobisiklet.com/media/product/pedal-m505-siyah-5.jpg",

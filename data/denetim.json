@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:12:11+03:00",
+ "updated": "2026-12-04T04:43:43+03:00",
  "records": 179,
  "checked": 112,
  "files": true,
@@ -17,11 +17,6 @@
    "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
   },
   {
-   "id": "2026-12-07-story-1930",
-   "code": "stok",
-   "msg": "ürün stokta değil: Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm"
-  },
-  {
    "id": "2026-12-11-story-1930",
    "code": "kural",
    "msg": "tanıtım başlığı postun başlığı değil"
@@ -30,11 +25,6 @@
    "id": "2026-12-11-story-1930",
    "code": "kural",
    "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
-  {
-   "id": "2026-12-11-story-1930",
-   "code": "stok",
-   "msg": "ürün stokta değil: Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites"
   },
   {
    "id": "2026-12-26-story-1100",
@@ -47,7 +37,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 77,
-   "uyari": 7,
+   "uyari": 5,
    "bilgi": 0
   },
   "kilitsiz": {
