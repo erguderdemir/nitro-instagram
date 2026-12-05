@@ -305,15 +305,15 @@
     "zaman": "2026-12-05T11:00:41+03:00",
     "fark_sn": 29
    },
-   "reach": 24,
-   "views": 40,
+   "reach": 91,
+   "views": 119,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 1,
+   "total_interactions": 4,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 33,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 116,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "17911569552331420": {
    "media_id": "17911569552331420",
@@ -340,15 +340,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045296422498921203",
    "media_type": "VIDEO",
    "yayin": "2026-12-05T10:48:50+03:00",
-   "reach": 30,
-   "views": 45,
+   "reach": 94,
+   "views": 120,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 4,
+   "total_interactions": 10,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 36,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 109,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "17922153534530860": {
    "media_id": "17922153534530860",
@@ -531,15 +531,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045316405882946869",
    "media_type": "VIDEO",
    "yayin": "2026-12-05T11:28:35+03:00",
-   "reach": 30,
-   "views": 70,
+   "reach": 219,
+   "views": 286,
    "replies": 0,
    "shares": 1,
-   "total_interactions": 2,
+   "total_interactions": 8,
    "follows": 0,
-   "profile_visits": 0,
-   "navigation": 14,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "profile_visits": 1,
+   "navigation": 116,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18039403064907620": {
    "media_id": "18039403064907620",
@@ -586,15 +586,15 @@
     "zaman": "2026-12-04T19:43:16+03:00",
     "fark_sn": 18
    },
-   "reach": 93,
-   "views": 127,
+   "reach": 122,
+   "views": 171,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 3,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 117,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 157,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18075273545685744": {
    "media_id": "18075273545685744",
@@ -661,15 +661,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4044909509712754411",
    "media_type": "IMAGE",
    "yayin": "2026-12-04T22:00:11+03:00",
-   "reach": 258,
-   "views": 351,
+   "reach": 344,
+   "views": 467,
    "replies": 0,
    "shares": 1,
-   "total_interactions": 5,
+   "total_interactions": 6,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 99,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 134,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18112622771221662": {
    "media_id": "18112622771221662",
@@ -716,15 +716,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045288982592117330",
    "media_type": "IMAGE",
    "yayin": "2026-12-05T10:34:06+03:00",
-   "reach": 74,
-   "views": 163,
+   "reach": 463,
+   "views": 609,
    "replies": 0,
-   "shares": 1,
-   "total_interactions": 3,
+   "shares": 3,
+   "total_interactions": 9,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 39,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 117,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18121852729956280": {
    "media_id": "18121852729956280",
@@ -791,6 +791,26 @@
     "fark_sn": 16
    }
   },
+  "18126272488915215": {
+   "media_id": "18126272488915215",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045347520093647038",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-05T12:30:26+03:00",
+   "reach": 75,
+   "views": 109,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 104,
+   "checked": "2026-12-05T18:27:22+03:00",
+   "takvim_id": "2026-12-05-story-1230",
+   "eslesme": {
+    "zaman": "2026-12-05T18:27:22+03:00",
+    "fark_sn": 26
+   }
+  },
   "18126891043898927": {
    "media_id": "18126891043898927",
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4041940038087458982",
@@ -846,15 +866,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045308335899491257",
    "media_type": "VIDEO",
    "yayin": "2026-12-05T11:12:33+03:00",
-   "reach": 23,
-   "views": 38,
+   "reach": 93,
+   "views": 116,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 7,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 22,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 86,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18136688851877632": {
    "media_id": "18136688851877632",
@@ -971,15 +991,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045307696863727957",
    "media_type": "VIDEO",
    "yayin": "2026-12-05T10:50:46+03:00",
-   "reach": 72,
-   "views": 118,
+   "reach": 276,
+   "views": 361,
    "replies": 0,
    "shares": 1,
-   "total_interactions": 3,
+   "total_interactions": 9,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 18,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 80,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18239784883320636": {
    "media_id": "18239784883320636",
@@ -1026,15 +1046,15 @@
     "zaman": "2026-12-05T11:00:41+03:00",
     "fark_sn": 20
    },
-   "reach": 46,
-   "views": 62,
+   "reach": 103,
+   "views": 127,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 4,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 51,
-   "checked": "2026-12-05T12:11:20+03:00"
+   "navigation": 117,
+   "checked": "2026-12-05T18:27:22+03:00"
   },
   "18364107277216367": {
    "media_id": "18364107277216367",

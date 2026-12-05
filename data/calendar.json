@@ -3292,10 +3292,13 @@
   "media_link": "media/2026-12-05-story-1230-link.jpg",
   "ref": "",
   "rule": "forma",
-  "status": "planned",
+  "status": "published",
   "fp": "a376aeaa3ade",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-05T12:30:00+03:00"
  },
  {
   "schema": 2,
