@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 5 Aralık 2026 Cumartesi 04:43 · Veri: 5 Aralık 2026 04:43
+Üretim: 5 Aralık 2026 Cumartesi 12:01 · Veri: 5 Aralık 2026 12:01
 
 ## Özet
 
@@ -11,7 +11,7 @@
 | 30 günlük değişim                              | veri yok              |
 | Son 7 günde yayınlanan                         | 7 gönderi · 21 story  |
 | Ort. beğeni / yorum · son 30 gün (9 gönderi)   | 14,2 / 0,2            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 310,4 / 0,3 / 0,8     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 310,6 / 0,3 / 0,8     |
 
 ## Haftalık KPI
 
@@ -36,7 +36,7 @@ Bu hafta: 23–29 Kasım (son tamamlanan pazartesi–pazar) · önceki hafta: 16
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
 - Hesap insights (API, bu hafta): erişim 2.670 · profile_links_taps 2 · profil görüntüleme 286.
-- Suite story eşlemesi: saati geçmiş 22 Suite story'sinin **22** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
+- Suite story eşlemesi: saati geçmiş 24 Suite story'sinin **24** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
 
@@ -96,14 +96,14 @@ Kategori karşılaştırması için veri yetersiz: hesaba giren en az 6 gönderi
 
 | Gün                        | Gönderi | Story |
 | -------------------------- | ------: | ----: |
-| 5 Aralık Cumartesi (bugün) |       1 |     3 |
+| 5 Aralık Cumartesi (bugün) |       0 |     1 |
 | 6 Aralık Pazar             |       1 |     3 |
 | 7 Aralık Pazartesi         |       1 |     3 |
 | 8 Aralık Salı              |       1 |     3 |
 | 9 Aralık Çarşamba          |       1 |     3 |
 | 10 Aralık Perşembe         |       1 |     3 |
 | 11 Aralık Cuma             |       1 |     3 |
-| **Toplam**                 |       7 |    21 |
+| **Toplam**                 |       6 |    19 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
