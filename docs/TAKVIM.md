@@ -115,9 +115,9 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | KISA MESAFEDE DE KASK | — | — | Suite + link | planlı | [görsel](media/2026-12-05-story-0930.jpg) |
-| 11:00 | Carousel · liste | 250 ₺ altı 5 hediye | [Polisport C600 Matara +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-05-post-1100) | — | API | planlı | [görsel](media/2026-12-05-post-1100-1.jpg) |
-| 11:00 | Story · tanıtım | 250 ₺ altı 5 hediye | [Polisport C600 Matara +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-05-story-1100) | — | Suite + link | planlı | [görsel](media/2026-12-05-story-1100.jpg) |
+| 09:30 | Story · ipucu | KISA MESAFEDE DE KASK | — | — | Suite + link | yayında | [görsel](media/2026-12-05-story-0930.jpg) |
+| 11:00 | Carousel · liste | 250 ₺ altı 5 hediye | [Polisport C600 Matara +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-05-post-1100) | — | API | yayında | [görsel](media/2026-12-05-post-1100-1.jpg) |
+| 11:00 | Story · tanıtım | 250 ₺ altı 5 hediye | [Polisport C600 Matara +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-05-story-1100) | — | Suite + link | yayında | [görsel](media/2026-12-05-story-1100.jpg) |
 | 12:30 | Story · ürün | Takımın forması | [NITRO Bike Team Enduro Downhill Forması](https://nitrobisiklet.com/urun/nitro-bike-team-enduro-downhill-formasi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-05-story-1230) | 1.199 ₺ | Suite + link | planlı | [görsel](media/2026-12-05-story-1230.jpg) |
 | 20:30 | Story · tanıtım | 250 ₺ altı 5 hediye | [Polisport C600 Matara +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-05-story-2030) | — | Suite + link | iptal | [görsel](media/2026-12-05-story-2030.jpg) |
 

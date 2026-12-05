@@ -284,6 +284,17 @@
  "insights": true,
  "errors": [],
  "stories": {
+  "17875590801647052": {
+   "media_id": "17875590801647052",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045302244208573479",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-05T11:00:29+03:00",
+   "takvim_id": "2026-12-05-story-1100",
+   "eslesme": {
+    "zaman": "2026-12-05T11:00:41+03:00",
+    "fark_sn": 29
+   }
+  },
   "17911569552331420": {
    "media_id": "17911569552331420",
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4040183456625692047",
@@ -303,6 +314,12 @@
    "profile_visits": 1,
    "navigation": 200,
    "checked": "2026-11-29T04:43:58+03:00"
+  },
+  "17914836411584536": {
+   "media_id": "17914836411584536",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045296422498921203",
+   "media_type": "VIDEO",
+   "yayin": "2026-12-05T10:48:50+03:00"
   },
   "17922153534530860": {
    "media_id": "17922153534530860",
@@ -650,6 +667,12 @@
    "navigation": 203,
    "checked": "2026-11-28T19:11:58+03:00"
   },
+  "18118897832123033": {
+   "media_id": "18118897832123033",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045288982592117330",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-05T10:34:06+03:00"
+  },
   "18121852729956280": {
    "media_id": "18121852729956280",
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4039470876622816703",
@@ -907,6 +930,17 @@
    "takvim_id": "2026-12-04-story-1230",
    "eslesme": {
     "zaman": "2026-12-04T18:47:30+03:00",
+    "fark_sn": 20
+   }
+  },
+  "18355081534267751": {
+   "media_id": "18355081534267751",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4045256869055788897",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-05T09:30:20+03:00",
+   "takvim_id": "2026-12-05-story-0930",
+   "eslesme": {
+    "zaman": "2026-12-05T11:00:41+03:00",
     "fark_sn": 20
    }
   },
