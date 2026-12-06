@@ -3497,9 +3497,16 @@
   "media_link": "",
   "ref": "",
   "rule": "sele",
-  "status": "planned",
+  "status": "published",
   "fp": "1571892e1ade",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18200665567385813",
+  "via": "api",
+  "error": "",
+  "media_id": "17986983131898750",
+  "permalink": "https://www.instagram.com/p/DgmYA_NDWWf/",
+  "published_at": "2026-12-06T11:00:27+03:00"
  },
  {
   "schema": 2,
@@ -3551,10 +3558,13 @@
   "media_link": "media/2026-12-06-story-1100-link.jpg",
   "ref": "2026-12-06-post-1100",
   "rule": "sele",
-  "status": "planned",
+  "status": "published",
   "fp": "a35f9cfba60f",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-06T11:00:00+03:00"
  },
  {
   "schema": 2,
