@@ -3615,10 +3615,13 @@
   "media_link": "media/2026-12-06-story-1230-link.jpg",
   "ref": "",
   "rule": "matara_kafesi",
-  "status": "planned",
+  "status": "published",
   "fp": "18f324779813",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-06T12:30:00+03:00"
  },
  {
   "schema": 2,
