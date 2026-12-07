@@ -1,21 +1,11 @@
 {
- "updated": "2026-12-07T19:11:34+03:00",
+ "updated": "2026-12-07T20:11:26+03:00",
  "records": 179,
- "checked": 98,
+ "checked": 96,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-07-story-1930",
-   "code": "kural",
-   "msg": "tanıtım başlığı postun başlığı değil"
-  },
-  {
-   "id": "2026-12-07-story-1930",
-   "code": "kural",
-   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
   {
    "id": "2026-12-11-story-1930",
    "code": "kural",
@@ -36,12 +26,12 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 67,
-   "uyari": 5,
+   "kayit": 66,
+   "uyari": 3,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 31,
+   "kayit": 30,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
