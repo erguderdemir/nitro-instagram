@@ -1,4 +1,4 @@
-görev: plan · 2026-12-07 01:44 UTC
+görev: plan · 2026-12-07 09:48 UTC
 $ scrape.py  -> çıkış 0
 433 ürün bulundu, çekiliyor…
 433 ürün yazıldı: data/products.json
@@ -14,5 +14,5 @@ SUITE-UYARI 2026-12-07-story-1930 [kural] tanıtım story'sinin ürünleri/kural
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-26-story-1100 [fiyat] Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺ (Suite'te düzeltilmeli)
-DENETİM: 100 kayıt denetlendi, 0 bulgu · 5 Suite uyarısı
-SAYIM: kilitsiz 31 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 69 kayıt / 5 uyarı / 0 bilgi
+DENETİM: 99 kayıt denetlendi, 0 bulgu · 5 Suite uyarısı
+SAYIM: kilitsiz 31 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 68 kayıt / 5 uyarı / 0 bilgi
