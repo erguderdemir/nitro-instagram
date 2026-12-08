@@ -3985,9 +3985,16 @@
   "media_link": "",
   "ref": "soru:5cf051d6",
   "rule": "soru",
-  "status": "planned",
+  "status": "published",
   "fp": "b910321052a7",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18200819629385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18107980100373747",
+  "permalink": "https://www.instagram.com/stories/nitrobisiklet/4047431077806922914",
+  "published_at": "2026-12-08T09:30:12+03:00"
  },
  {
   "schema": 2,

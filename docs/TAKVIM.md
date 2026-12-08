@@ -145,7 +145,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · soru | Sabah sürüşü mü, akşam sürüşü mü? | — | — | API | planlı | [görsel](media/2026-12-08-story-0930.jpg) |
+| 09:30 | Story · soru | Sabah sürüşü mü, akşam sürüşü mü? | — | — | API | yayında | [görsel](media/2026-12-08-story-0930.jpg) |
 | 12:30 | Story · ürün | Kontrol gidonda | [TW MTB Gidon 25.4 mm Gümüş Nikel](https://nitrobisiklet.com/urun/tw-mtb-gidon-25-4-mm-gumus-nikel/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-08-story-1230) | 125,10 ₺ | Suite + link | planlı | [görsel](media/2026-12-08-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Arka dişlini yenile | [Shimano SLX CS-HG81 10 Vites 11-36T Kaset Dişli](https://nitrobisiklet.com/urun/shimano-slx-cs-hg81-10-vites-11-36t-kaset-disli/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-08-post-1930) | 2.601 ₺ | API | planlı | [görsel](media/2026-12-08-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Arka dişlini yenile | [Shimano SLX CS-HG81 10 Vites 11-36T Kaset Dişli](https://nitrobisiklet.com/urun/shimano-slx-cs-hg81-10-vites-11-36t-kaset-disli/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-08-story-1930) | 2.601 ₺ | Suite + link | planlı | [görsel](media/2026-12-08-story-1930.jpg) |
