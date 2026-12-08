@@ -733,15 +733,15 @@
     "zaman": "2026-12-07T19:30:33+03:00",
     "fark_sn": 19
    },
-   "reach": 80,
-   "views": 96,
+   "reach": 91,
+   "views": 107,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 90,
-   "checked": "2026-12-08T04:44:19+03:00"
+   "navigation": 101,
+   "checked": "2026-12-08T10:41:08+03:00"
   },
   "18086593061359404": {
    "media_id": "18086593061359404",
@@ -808,15 +808,15 @@
     "zaman": "2026-12-07T12:48:14+03:00",
     "fark_sn": 27
    },
-   "reach": 122,
-   "views": 157,
+   "reach": 125,
+   "views": 160,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 145,
-   "checked": "2026-12-08T04:44:19+03:00"
+   "navigation": 148,
+   "checked": "2026-12-08T10:41:08+03:00"
   },
   "18102491702659803": {
    "media_id": "18102491702659803",
@@ -842,7 +842,16 @@
    "eslesme": {
     "zaman": "2026-12-08T09:30:12+03:00",
     "yol": "media_id"
-   }
+   },
+   "reach": 18,
+   "views": 28,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 23,
+   "checked": "2026-12-08T10:41:08+03:00"
   },
   "18111382199197154": {
    "media_id": "18111382199197154",
