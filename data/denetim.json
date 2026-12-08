@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T09:11:28+03:00",
+ "updated": "2026-12-08T09:30:42+03:00",
  "records": 179,
- "checked": 96,
+ "checked": 95,
  "files": true,
  "live": true,
  "findings": [],
@@ -81,7 +81,7 @@
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 30,
+   "kayit": 29,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
