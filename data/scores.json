@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T12:48:24+03:00",
+ "updated": "2026-12-08T04:44:33+03:00",
  "n": 12,
  "category": {
   "Dış Lastik": 0.3,
-  "Matara ve Kafes": 0.25
+  "Matara ve Kafes": 0.27
  },
  "format": {
   "carousel": 0.5
  },
  "theme": {
   "ipucu": 1.0,
-  "urun": 0.41,
-  "liste": 0.21
+  "urun": 0.4,
+  "liste": 0.22
  },
  "hour": {
   "19": 0.57,
-  "11": 0.28
+  "11": 0.29
  }
 }

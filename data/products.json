@@ -612,7 +612,7 @@
   "condition": "Sıfır",
   "sku": "C2-55LLALM",
   "breadcrumbs": [],
-  "price": 130.0,
+  "price": 190.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -630,7 +630,7 @@
   "condition": "Sıfır",
   "sku": "C2-56PESOX",
   "breadcrumbs": [],
-  "price": 130.0,
+  "price": 190.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -667,7 +667,7 @@
   "condition": "Sıfır",
   "sku": "C4-58KMU3J",
   "breadcrumbs": [],
-  "price": 380.0,
+  "price": 150.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -678,24 +678,6 @@
   ]
  },
  {
-  "url": "https://nitrobisiklet.com/urun/asistan-rolle-g30-elcik/",
-  "slug": "asistan-rolle-g30-elcik",
-  "name": "Asistan Rolle G30 Elcik",
-  "category": "Elcik Sargı Barend",
-  "condition": "Sıfır",
-  "sku": "C4-596LDN5",
-  "breadcrumbs": [],
-  "price": 180.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Asistan Rolle G30 Elcik, hem profesyonel hem de amatör kullanıcılar için tasarlanmış yüksek kaliteli bir elciktir. Ergonomik yapısı sayesinde uzun süreli…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/asistan-elcik.png"
-  ]
- },
- {
   "url": "https://nitrobisiklet.com/urun/gidon-yukseltici-siyah-131-mm/",
   "slug": "gidon-yukseltici-siyah-131-mm",
   "name": "GİDON YÜKSELTİCİ SİYAH 131 MM",
@@ -703,7 +685,7 @@
   "condition": "Sıfır",
   "sku": "C2-60ALTGM",
   "breadcrumbs": [],
-  "price": 450.0,
+  "price": 460.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -752,24 +734,6 @@
   ]
  },
  {
-  "url": "https://nitrobisiklet.com/urun/grayzer-gr-40-cok-amacli-bakim-spreyi-200-ml/",
-  "slug": "grayzer-gr-40-cok-amacli-bakim-spreyi-200-ml",
-  "name": "Grayzer GR-40 Çok Amaçlı Bakım Spreyi 200 ML",
-  "category": "Kimyasal",
-  "condition": "Sıfır",
-  "sku": "C44-63V3FIQ",
-  "breadcrumbs": [],
-  "price": 120.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Grayzer GR-40 Çok Amaçlı Bakım Spreyi 200 ML; yağ, kir vb. pislikleri temizler; Yapışkan kalıntıları çözer; Paslı ve sıkışmış parçaların çözüm işlemini…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/grayzer-gd40.png"
-  ]
- },
- {
   "url": "https://nitrobisiklet.com/urun/best-zincir-yaglayici-sprey-lu-80-400-ml/",
   "slug": "best-zincir-yaglayici-sprey-lu-80-400-ml",
   "name": "BEST - ZİNCİR YAĞLAYICI SPREY LU-80 400 ml",
@@ -777,7 +741,7 @@
   "condition": "Sıfır",
   "sku": "C44-64EQ4EM",
   "breadcrumbs": [],
-  "price": 250.0,
+  "price": 290.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -806,24 +770,6 @@
   ]
  },
  {
-  "url": "https://nitrobisiklet.com/urun/gidon-baglantili-360-derece-donebilir-yan-ayna-tekli/",
-  "slug": "gidon-baglantili-360-derece-donebilir-yan-ayna-tekli",
-  "name": "GİDON BAĞLANTILI 360 DERECE DÖNEBİLİR YAN AYNA TEKLİ",
-  "category": "Zil, Korna, Ayna",
-  "condition": "Sıfır",
-  "sku": "C4-66N0DLZ",
-  "breadcrumbs": [],
-  "price": 190.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Gidon bağlantılı 360 derece dönebilir tekli yan ayna, bisiklet sürüşünde maksimum güvenlik ve konfor arayan kullanıcılar için özel olarak tasarlanmış bir…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/tekli-yan-ayna.png"
-  ]
- },
- {
   "url": "https://nitrobisiklet.com/urun/gidon-aynasi-yan-baglantili/",
   "slug": "gidon-aynasi-yan-baglantili",
   "name": "GİDON AYNASI YAN BAĞLANTILI",
@@ -839,24 +785,6 @@
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/gidon-ayna.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/bisiklet-ayna-mtb-siyah-takim/",
-  "slug": "bisiklet-ayna-mtb-siyah-takim",
-  "name": "BİSİKLET AYNA MTB [SİYAH] [TAKIM]",
-  "category": "Zil, Korna, Ayna",
-  "condition": "Sıfır",
-  "sku": "C4-68NSUBG",
-  "breadcrumbs": [],
-  "price": 200.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "MTB Bisiklet Ayna Takımı [Siyah], güvenli sürüş deneyimini artırmak isteyen tüm bisiklet kullanıcıları için özel olarak tasarlanmış dayanıklı ve işlevsel bir…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/bisiklet-ayna-takim.png"
   ]
  },
  {
@@ -876,25 +804,6 @@
   "images": [
    "https://nitrobisiklet.com/media/product/pc-735.png",
    "https://nitrobisiklet.com/media/product/pc-735-canta.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/pc-750-gidon-yatay-silindir-canta-xl/",
-  "slug": "pc-750-gidon-yatay-silindir-canta-xl",
-  "name": "Pc-750 Gidon Yatay Silindir Çanta XL",
-  "category": "Çanta ve Sepet",
-  "condition": "Sıfır",
-  "sku": "C4-72QR3QQ",
-  "breadcrumbs": [],
-  "price": 1100.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "1680 Denye su geçirmez kumaştan imal edilmiştir. Hacim 2 litre Pc-750 Gidon Yatay Silindir Çanta XL, özellikle uzun mesafe bisiklet turları, günlük şehir içi…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/pc-750.png",
-   "https://nitrobisiklet.com/media/product/pc-750-canta.png"
   ]
  },
  {
@@ -923,7 +832,7 @@
   "condition": "Sıfır",
   "sku": "C2-74COSEW",
   "breadcrumbs": [],
-  "price": 3450.0,
+  "price": 4559.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -980,7 +889,7 @@
   "condition": "Sıfır",
   "sku": "C44-77JWHCY",
   "breadcrumbs": [],
-  "price": 140.0,
+  "price": 145.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -1034,7 +943,7 @@
   "condition": "Sıfır",
   "sku": "C4-8026S6F",
   "breadcrumbs": [],
-  "price": 550.0,
+  "price": 800.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -1158,151 +1067,6 @@
   ]
  },
  {
-  "url": "https://nitrobisiklet.com/urun/gineyea-bisiklet-pedali-rulmanli-platform-tip-kirmizi/",
-  "slug": "gineyea-bisiklet-pedali-rulmanli-platform-tip-kirmizi",
-  "name": "Gıneyea Bisiklet Pedalı Rulmanlı Platform Tip Kırmızı",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-87ANP4Z",
-  "breadcrumbs": [],
-  "price": 1100.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Gıneyea Bisiklet Pedalı Rulmanlı Platform Tip Kırmızı, bisiklet sürüş deneyiminizi bir üst seviyeye taşıyan dayanıklı ve estetik bir aksesuardır. Yüksek…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/gineyea-pedal.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/gineyea-bisiklet-pedali-rulmanli-platform-tip-mor/",
-  "slug": "gineyea-bisiklet-pedali-rulmanli-platform-tip-mor",
-  "name": "Gıneyea Bisiklet Pedalı Rulmanlı Platform Tip Mor",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-88POJJK",
-  "breadcrumbs": [],
-  "price": 1100.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Gıneyea Bisiklet Pedalı Rulmanlı Platform Tip Mor, bisiklet tutkunları için tasarlanmış dayanıklı ve şık bir pedaldır. Yüksek kaliteli rulman sistemi,…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/ginayea-mor.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/gineyea-kirmizi-bisiklet-pedali-reflektorlu/",
-  "slug": "gineyea-kirmizi-bisiklet-pedali-reflektorlu",
-  "name": "Gıneyea Kırmızı Bisiklet Pedalı Reflektörlü",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-892IO0W",
-  "breadcrumbs": [],
-  "price": 600.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Gıneyea Kırmızı Bisiklet Pedalı Reflektörlü, hem şık görünümü hem de güvenli sürüş özellikleriyle bisiklet tutkunlarının favorisi haline geliyor. Yüksek…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/gineyea-reflektor.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/zedonyon-rulmanli-aluminyum-pedal-hafif-ve-dayanikli-bisiklet-pedali-kirmizi/",
-  "slug": "zedonyon-rulmanli-aluminyum-pedal-hafif-ve-dayanikli-bisiklet-pedali-kirmizi",
-  "name": "Zedonyon Rulmanlı Alüminyum Pedal | Hafif ve Dayanıklı Bisiklet Pedalı Kırmızı",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-902YAS4",
-  "breadcrumbs": [],
-  "price": 700.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Zedonyon rulmanlı pedal, performans ve stil arayan bisikletçiler için mükemmel bir seçimdir. Hafif alüminyum yapısı sayesinde uzun sürüşlerde ekstra yük…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/zedonyon-kirmizi.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/zedonyon-rulmanli-aluminyum-pedal-hafif-ve-dayanikli-bisiklet-pedali-mor/",
-  "slug": "zedonyon-rulmanli-aluminyum-pedal-hafif-ve-dayanikli-bisiklet-pedali-mor",
-  "name": "Zedonyon Rulmanlı Alüminyum Pedal | Hafif ve Dayanıklı Bisiklet Pedalı Mor",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-91RYU4A",
-  "breadcrumbs": [],
-  "price": 700.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Zedonyon rulmanlı pedal, performans ve stil arayan bisikletçiler için mükemmel bir seçimdir. Hafif alüminyum yapısı sayesinde uzun sürüşlerde ekstra yük…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/zedonyon-mor.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/gineyea-siyah-bisiklet-pedali-reflektorlu-m608/",
-  "slug": "gineyea-siyah-bisiklet-pedali-reflektorlu-m608",
-  "name": "Gıneyea Siyah Bisiklet Pedalı Reflektörlü M608",
-  "category": "Pedal ve Kal",
-  "condition": "Sıfır",
-  "sku": "C2-9261PTL",
-  "breadcrumbs": [],
-  "price": 600.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "Gıneyea Siyah Bisiklet Pedalı Reflektörlü M608, bisiklet sürüş deneyiminizi hem konforlu hem de güvenli hale getiren yüksek kaliteli bir üründür. Şık siyah…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/gineyea-siyah-m608.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/bisiklet-comet-usb-120-lumen-guclu-fonksiyonlu-isik/",
-  "slug": "bisiklet-comet-usb-120-lumen-guclu-fonksiyonlu-isik",
-  "name": "Bisiklet Comet USB 120 Lümen Güçlü Fonksiyonlu Işık",
-  "category": "Aydınlatma ve Reflektör",
-  "condition": "Sıfır",
-  "sku": "C4-93Z1E55",
-  "breadcrumbs": [],
-  "price": 450.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "B ŞARJLI 120 LÜMENS FAR 5 FONKSİYONLU SDANDART FONSİYON 20 LÜMEN 6 SAATE KADAR 20 dk YÜKSEK FONKSİYON 50 LÜM. 2 SAATE KADAR 45 DK FAZLA SÜRÜŞ 120 LÜM 1 SAATE…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/comet-isik.png",
-   "https://nitrobisiklet.com/media/product/comet-isik-5-fonksiyon.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/",
-  "slug": "xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo",
-  "name": "XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)",
-  "category": "Aydınlatma ve Reflektör",
-  "condition": "Sıfır",
-  "sku": "C4-94QCWPH",
-  "breadcrumbs": [],
-  "price": 650.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba, gece ve düşük ışık koşullarında bisiklet sürüşlerinizi güvenli ve konforlu hale getiren üst düzey bir…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/stvzo-lamba.png"
-  ]
- },
- {
   "url": "https://nitrobisiklet.com/urun/bisiklet-pedal-takimi-bilyali/",
   "slug": "bisiklet-pedal-takimi-bilyali",
   "name": "Bisiklet Pedal Takımı Bilyalı",
@@ -1310,7 +1074,7 @@
   "condition": "Sıfır",
   "sku": "C2-95HYF2Z",
   "breadcrumbs": [],
-  "price": 160.0,
+  "price": 230.0,
   "old_price": null,
   "stock_left": null,
   "in_stock": true,
@@ -1354,24 +1118,6 @@
   "specs": {},
   "images": [
    "https://nitrobisiklet.com/media/product/poli-600-beyaz.png"
-  ]
- },
- {
-  "url": "https://nitrobisiklet.com/urun/polisport-c700-matara/",
-  "slug": "polisport-c700-matara",
-  "name": "Polisport C700 Matara",
-  "category": "Matara ve Kafes",
-  "condition": "Sıfır",
-  "sku": "C4-9843WQR",
-  "breadcrumbs": [],
-  "price": 250.0,
-  "old_price": null,
-  "stock_left": null,
-  "in_stock": true,
-  "description": "CLIP-ON C700 MATARA Bir spor aktivitesi sırasında hem antrenman hem de müsabaka sırasında suyu taşımak için tasarlanmış şişe. Plastik tatsız ve kokusuzdur. 3…",
-  "specs": {},
-  "images": [
-   "https://nitrobisiklet.com/media/product/poli-c700-matara.png"
   ]
  },
  {

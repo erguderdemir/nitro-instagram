@@ -237,7 +237,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | İKİ FRENİ BİRLİKTE KULLAN | — | — | Suite + link | planlı | [görsel](media/2026-12-17-story-0930.jpg) |
 | 12:30 | Story · ürün | Patlak sürüşü bitirmesin | [Thumbs Up Soğuk Yama 34'lü](https://nitrobisiklet.com/urun/thumbs-up-soguk-yama-34-lu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-17-story-1230) | 140 ₺ | Suite + link | planlı | [görsel](media/2026-12-17-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Karanlıkta görün | [XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)](https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-17-post-1930) | 650 ₺ | API | planlı | [görsel](media/2026-12-17-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Islak yola hazırlan | [Ovela Bisiklet Çamurluk Mavi](https://nitrobisiklet.com/urun/ovela-bisiklet-camurluk-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-17-post-1930) | 250 ₺ | API | planlı | [görsel](media/2026-12-17-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Karanlıkta görün | [XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)](https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-17-story-1930) | 650 ₺ | Suite + link | planlı | [görsel](media/2026-12-17-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Karanlıkta görün | [XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)](https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-17-story-2030) | 650 ₺ | Suite + link | iptal | [görsel](media/2026-12-17-story-2030.jpg) |
 
@@ -934,26 +934,26 @@ Köyceğiz'deki atölyemizde servis ve bakım yapıyoruz; randevunu sitemizden a
 #köyceğiz #dalyan #bisikletbakımı #bisikletipuçları #bisikletservisi
 ```
 
-### 2026-12-17 19:30 · Karanlıkta görün
+### 2026-12-17 19:30 · Islak yola hazırlan
 
 ```
-Bisiklet lambası: seni görmeyen sürücü sana yol veremez.
+Bisiklet çamurluğu: yağmurdan sonra da sürenler için.
 
-Akşam sürüşünde sabit ışık mı, yanıp sönen mi?
+Sabit çamurluk mu, sökülüp takılan mı?
 
-XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO) · 650 ₺ (KDV dahil)
+Ovela Bisiklet Çamurluk Mavi · 250 ₺ (KDV dahil)
 
 Neden NITRO?
 ✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
 ✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
 ✔️ 14 gün içinde iade, iade kargosu bizden
 
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “6125” yaz.
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Çamurluk Mavi” yaz.
 📤 Birlikte sürdüğün birine gönder.
 
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
-#köyceğiz #ortaca #bisikletlambası #güvenlisürüş #bisikletaksesuarı
+#köyceğiz #ortaca #çamurluk #kışbisikleti #bisikletaksesuarı
 ```
 
 ### 2026-12-18 19:30 · Daha uzağa, daha rahat

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:56:56+03:00",
+ "updated": "2026-12-08T04:44:18+03:00",
  "records": 179,
  "checked": 96,
  "files": true,
@@ -17,9 +17,59 @@
    "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
   },
   {
+   "id": "2026-12-12-story-1230",
+   "code": "fiyat",
+   "msg": "Rectus M30 1/2 X3/32 112L Zincir: takvimde 130 ₺, sitede 190 ₺"
+  },
+  {
+   "id": "2026-12-17-story-1230",
+   "code": "fiyat",
+   "msg": "Thumbs Up Soğuk Yama 34'lü: takvimde 140 ₺, sitede 145 ₺"
+  },
+  {
+   "id": "2026-12-17-story-1930",
+   "code": "kural",
+   "msg": "tanıtım başlığı postun başlığı değil"
+  },
+  {
+   "id": "2026-12-17-story-1930",
+   "code": "kural",
+   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
+  },
+  {
+   "id": "2026-12-17-story-1930",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo"
+  },
+  {
+   "id": "2026-12-21-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: bisiklet-ayna-mtb-siyah-takim"
+  },
+  {
+   "id": "2026-12-21-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim"
+  },
+  {
+   "id": "2026-12-22-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: polisport-c700-matara"
+  },
+  {
+   "id": "2026-12-22-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: polisport-c700-matara"
+  },
+  {
    "id": "2026-12-26-story-1100",
    "code": "fiyat",
    "msg": "Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺"
+  },
+  {
+   "id": "2026-12-28-story-1230",
+   "code": "fiyat",
+   "msg": "Assize 528 Bisiklet Hız Göstergesi: takvimde 550 ₺, sitede 800 ₺"
   }
  ],
  "kilitli_bilgi": [],
@@ -27,7 +77,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 66,
-   "uyari": 3,
+   "uyari": 13,
    "bilgi": 0
   },
   "kilitsiz": {
