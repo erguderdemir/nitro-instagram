@@ -1,29 +1,80 @@
-görev: plan · 2026-12-08 11:51 UTC
+görev: plan · 2026-12-09 12:43 UTC
 $ scrape.py  -> çıkış 0
-419 ürün bulundu, çekiliyor…
-419 ürün yazıldı: data/products.json
+389 ürün bulundu, çekiliyor…
+389 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 0 ürün denendi, 419/419 doğrulanmış
+Arama terimi: 0 ürün denendi, 389/389 doğrulanmış
 $ plan.py  -> çıkış 0
+UYARI: 2026-12-12-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-12-story-1100, 2026-12-12-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-12-post-1100  liste:hediye500  4 ürün
+UYARI: 2026-12-19-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-19-story-1100, 2026-12-19-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-19-post-1100  liste:cocuk  5 ürün
+UYARI: 2026-12-26-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-26-story-1100 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
+UYARI: 2026-12-12-story-1100 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-17-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-17-story-1930, 2026-12-17-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-17-post-1930  carousel urun   Islak yola hazırlan                    Ovela Bisiklet Çamurluk Mavi
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-22-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-25-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-25-story-1930 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-25-post-1930  carousel urun   Çocuğunun yeni bisikleti               Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi
+UYARI: 2026-12-25-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-26-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-29-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-29-story-1930 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+2026-12-29-post-1930  carousel urun   Kontrol gidonda                        Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah
+UYARI: 2026-12-29-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-29-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-30-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-31-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+Post kareleri çiziliyor: 26
+9 eski medya dosyası silindi.
 Suite düzeltme önerisi: 2 kilitli post → data/suite_duzelt.json
-Takvim: 179 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
+Takvim: 178 kayıt (5 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
+SUITE-UYARI 2026-12-10-story-1230 [fiyat] Rectus Geniş Konfor Sele: takvimde 445 ₺, sitede 625 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-12-story-1100 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-12-story-1100 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-12-story-1100 [fiyat] Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi: takvimde 380 ₺, sitede 420 ₺ (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-12-story-1100 [veri] ürün artık sitede yok: ab-12x800-cable-lock (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-12-story-1100 [veri] ürün artık sitede yok: rectus-kilometre-saati (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-12-story-1230 [fiyat] Rectus M30 1/2 X3/32 112L Zincir: takvimde 130 ₺, sitede 190 ₺ (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-16-story-1230 [fiyat] FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu): takvimde 36.390 ₺, sitede 48.750 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1230 [fiyat] Thumbs Up Soğuk Yama 34'lü: takvimde 140 ₺, sitede 145 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1930 [veri] ürün artık sitede yok: xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-19-story-1100 [fiyat] Raptor Çocuk Bisiklet Kaskı Candy M Beden: takvimde 850 ₺, sitede 890 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-21-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: bisiklet-ayna-mtb-siyah-takim (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-21-story-1230 [veri] ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-22-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-c700-matara (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-22-story-1230 [veri] ürün artık sitede yok: polisport-c700-matara (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-25-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-25-story-1930 [veri] ürün artık sitede yok: bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [kural] tanıtım story'si aynı günün postuna bağlı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-26-story-1100 [fiyat] Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺ (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [veri] ürün artık sitede yok: velo-mtb-sele-siyah-kirmizi (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] bio linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] bio linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] bio linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1100 [link] kayıt linki/UTM hatalı: https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100 (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-26-story-1230 [veri] ürün artık sitede yok: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-28-story-1230 [fiyat] Assize 528 Bisiklet Hız Göstergesi: takvimde 550 ₺, sitede 800 ₺ (Suite'te düzeltilmeli)
-DENETİM: 95 kayıt denetlendi, 0 bulgu · 13 Suite uyarısı
-SAYIM: kilitsiz 29 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 66 kayıt / 13 uyarı / 0 bilgi
+SUITE-UYARI 2026-12-29-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: zoli-high-security-bisiklet-kilit (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-29-story-1230 [veri] ürün artık sitede yok: zoli-high-security-bisiklet-kilit (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-29-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-29-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-29-story-1930 [veri] ürün artık sitede yok: epic-165-mm-bmx-dirt-jump-elcik-mor-siyah (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
+DENETİM: 90 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
+SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 63 kayıt / 43 uyarı / 0 bilgi

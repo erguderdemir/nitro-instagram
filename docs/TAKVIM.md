@@ -156,7 +156,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Randevunu online al | — | — | Suite + link | yayında | [görsel](media/2026-12-09-story-0930.jpg) |
-| 12:30 | Story · ürün | Patlak yolda bırakmasın | [MEGHNA 20 x 4.00 Fat Bike İç Lastik A/V Oto Sibop Butil](https://nitrobisiklet.com/urun/meghna-20-x-400-fat-bike-ic-lastik-av-oto-sibop-butil/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-09-story-1230) | 490 ₺ | Suite + link | planlı | [görsel](media/2026-12-09-story-1230.jpg) |
+| 12:30 | Story · ürün | Patlak yolda bırakmasın | [MEGHNA 20 x 4.00 Fat Bike İç Lastik A/V Oto Sibop Butil](https://nitrobisiklet.com/urun/meghna-20-x-400-fat-bike-ic-lastik-av-oto-sibop-butil/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-09-story-1230) | 490 ₺ | Suite + link | yayında | [görsel](media/2026-12-09-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | ÇOCUĞUNA HANGİ JANT BOYU UYAR? | — | — | API | planlı | [görsel](media/2026-12-09-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-09-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | iptal | [görsel](media/2026-12-09-story-2030.jpg) |
@@ -186,7 +186,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | GÖZLÜK YALNIZCA GÜNEŞ İÇİN DEĞİL | — | — | Suite + link | planlı | [görsel](media/2026-12-12-story-0930.jpg) |
-| 11:00 | Carousel · liste | 500 ₺ altı 5 hediye | [Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-12-post-1100) | — | API | planlı | [görsel](media/2026-12-12-post-1100-1.jpg) |
+| 11:00 | Carousel · liste | 500 ₺ altı 4 hediye | [Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-12-post-1100) | — | API | planlı | [görsel](media/2026-12-12-post-1100-1.jpg) |
 | 11:00 | Story · tanıtım | 500 ₺ altı 5 hediye | [Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-12-story-1100) | — | Suite + link | planlı | [görsel](media/2026-12-12-story-1100.jpg) |
 | 12:30 | Story · ürün | Zincirini yenile | [Rectus M30 1/2 X3/32 112L Zincir](https://nitrobisiklet.com/urun/rectus-m30-12-x332-112l-zincir/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-12-story-1230) | 130 ₺ | Suite + link | planlı | [görsel](media/2026-12-12-story-1230.jpg) |
 | 20:30 | Story · tanıtım | 500 ₺ altı 5 hediye | [Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-12-story-2030) | — | Suite + link | iptal | [görsel](media/2026-12-12-story-2030.jpg) |
@@ -237,7 +237,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | İKİ FRENİ BİRLİKTE KULLAN | — | — | Suite + link | planlı | [görsel](media/2026-12-17-story-0930.jpg) |
 | 12:30 | Story · ürün | Patlak sürüşü bitirmesin | [Thumbs Up Soğuk Yama 34'lü](https://nitrobisiklet.com/urun/thumbs-up-soguk-yama-34-lu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-17-story-1230) | 140 ₺ | Suite + link | planlı | [görsel](media/2026-12-17-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Islak yola hazırlan | [Ovela Bisiklet Çamurluk Mavi](https://nitrobisiklet.com/urun/ovela-bisiklet-camurluk-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-17-post-1930) | 250 ₺ | API | planlı | [görsel](media/2026-12-17-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Islak yola hazırlan | [Ovela Bisiklet Çamurluk Mavi](https://nitrobisiklet.com/urun/ovela-bisiklet-camurluk-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-17-post-1930) | 130 ₺ | API | planlı | [görsel](media/2026-12-17-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Karanlıkta görün | [XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)](https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-17-story-1930) | 650 ₺ | Suite + link | planlı | [görsel](media/2026-12-17-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Karanlıkta görün | [XBYC 6125 USB Şarjlı 400 Lumen Bisiklet Ön Lamba Far (StVZO)](https://nitrobisiklet.com/urun/xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-17-story-2030) | 650 ₺ | Suite + link | iptal | [görsel](media/2026-12-17-story-2030.jpg) |
 
@@ -316,7 +316,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · marka | İçin rahat olsun | — | — | Suite + link | planlı | [görsel](media/2026-12-25-story-0930.jpg) |
 | 12:30 | Story · ürün | Vitesler pürüzsüz geçsin | [Shimano Acera CS-HG41-7 7 Vites 11-28T Kaset Dişli](https://nitrobisiklet.com/urun/shimano-acera-cs-hg41-7-7-vites-11-28t-kaset-disli/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1230) | 1.034,10 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Çocuğunun yeni bisikleti | [Bisan Flash 16" Çocuk Bisikleti Mat Siyah-Turuncu](https://nitrobisiklet.com/urun/bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-25-post-1930) | 8.170 ₺ | API | planlı | [görsel](media/2026-12-25-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-25-post-1930) | 8.290 ₺ | API | planlı | [görsel](media/2026-12-25-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Çocuğunun yeni bisikleti | [Bisan Flash 16" Çocuk Bisikleti Mat Siyah-Turuncu](https://nitrobisiklet.com/urun/bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1930) | 8.170 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1930.jpg) |
 
 ## 26.12.2026 Cumartesi
@@ -324,7 +324,6 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | KIŞIN ÇAMURLUK TAK | — | — | Suite + link | planlı | [görsel](media/2026-12-26-story-0930.jpg) |
-| 11:00 | Carousel · liste | 1.000 ₺ altı 4 hediye | [Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-26-post-1100) | — | API | planlı | [görsel](media/2026-12-26-post-1100-1.jpg) |
 | 11:00 | Story · tanıtım | 1.000 ₺ altı 4 hediye | [Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100) | — | Suite + link | planlı | [görsel](media/2026-12-26-story-1100.jpg) |
 | 12:30 | Story · ürün | Yedek iç lastik yanında mı? | [Maxxis Welter Weight İç Lastik 700x23-32c İnce Sibop 48 mm](https://nitrobisiklet.com/urun/maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1230) | 265 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1230.jpg) |
 
@@ -352,7 +351,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | Bisikletle işe ya da okula gidiyor musun? | — | — | API | planlı | [görsel](media/2026-12-29-story-0930.jpg) |
 | 12:30 | Story · ürün | Bisikletin yerinde kalsın | [Zoli High Security Bisiklet Kilit](https://nitrobisiklet.com/urun/zoli-high-security-bisiklet-kilit/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1230) | 450 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Elciğini yenile | [Epic 165 mm BMX / Dirt Jump Elcik Mor-Siyah](https://nitrobisiklet.com/urun/epic-165-mm-bmx-dirt-jump-elcik-mor-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-29-post-1930) | 418,50 ₺ | API | planlı | [görsel](media/2026-12-29-post-1930-1.jpg) |
+| 19:30 | Carousel · ürün | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-29-post-1930) | 702 ₺ | API | planlı | [görsel](media/2026-12-29-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Elciğini yenile | [Epic 165 mm BMX / Dirt Jump Elcik Mor-Siyah](https://nitrobisiklet.com/urun/epic-165-mm-bmx-dirt-jump-elcik-mor-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1930) | 418,50 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1930.jpg) |
 
 ## 30.12.2026 Çarşamba
@@ -808,18 +807,17 @@ Neden NITRO?
 #köyceğiz #dalyan #şehirbisikleti #bisikletlehayat #bisikletsevenler
 ```
 
-### 2026-12-12 11:00 · 500 ₺ altı 5 hediye
+### 2026-12-12 11:00 · 500 ₺ altı 4 hediye
 
 ```
 Bisikletçiye yılbaşı hediyesi: listendeki bisikletçi için fikirler.
 
 Yılbaşı hediyesi kullanışlı mı olsun, eğlenceli mi?
 
-1. Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi · 380 ₺ · 🔍 “Eldiven Mavi”
+1. Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi · 420 ₺ · 🔍 “Eldiven Mavi”
 2. Procycle PC-260 Kadro Telefon Tutucu Çanta Siyah · 270 ₺ · 🔍 “PC-260”
-3. Ab 12x800 Kablo Kilidi · 350 ₺ · 🔍 “12x800”
-4. Vona GP-03 Bisiklet El Pompası · 265,50 ₺ · 🔍 “GP-03”
-5. Rectus Kilometre Saati · 450 ₺ · 🔍 “Rectus Kilometre”
+3. Vona GP-03 Bisiklet El Pompası · 265,50 ₺ · 🔍 “GP-03”
+4. Rectus Mtb Sele Kırmızı · 380 ₺ · 🔍 “Mtb Sele Kırmızı”
 
 Fiyatlar KDV dahildir.
 
@@ -941,7 +939,7 @@ Bisiklet çamurluğu: yağmurdan sonra da sürenler için.
 
 Sabit çamurluk mu, sökülüp takılan mı?
 
-Ovela Bisiklet Çamurluk Mavi · 250 ₺ (KDV dahil)
+Ovela Bisiklet Çamurluk Mavi · 130 ₺ (KDV dahil)
 
 Neden NITRO?
 ✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
@@ -991,7 +989,7 @@ Neden NITRO?
 
 1. Bisan Floki V 20" Çocuk Bisikleti Mavi · 9.375 ₺ · 🔍 “Bisan Floki”
 2. Bisan B-Bike 12" Çocuk Bisikleti Metalik Pembe · 5.560 ₺ · 🔍 “B-Bike”
-3. Raptor Çocuk Bisiklet Kaskı Candy M Beden · 850 ₺ · 🔍 “KASKI CANDY”
+3. Raptor Çocuk Bisiklet Kaskı Candy M Beden · 890 ₺ · 🔍 “KASKI CANDY”
 4. Asistan Cape Gl 5 Kısa Parmak Çocuk Eldiveni Mavi S · 380 ₺ · 🔍 “Mavi S”
 5. Bisiklet Selesi Siyah-Gri 16-20 Jant Rectus · 250 ₺ · 🔍 “Selesi Siyah-Gri”
 
@@ -1132,12 +1130,12 @@ Neden NITRO?
 ### 2026-12-25 19:30 · Çocuğunun yeni bisikleti
 
 ```
-Bir çocuğun unutmadığı hediye: ilk bisikleti.
+Çocuk bisikleti: küçük sürücüler için.
 
-Senin ilk bisikletin 16 jant mıydı, 20 jant mı?
+Yardımcı tekerlek mi, denge bisikleti mi?
 
-Bisan Flash 16" Çocuk Bisikleti Mat Siyah-Turuncu · 8.170 ₺ (KDV dahil)
-▪️ Jant Ölçüsü: 16"
+Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi · 8.290 ₺ (KDV dahil)
+▪️ Jant Ölçüsü: 20"
 ▪️ Vites: Tek vites
 ▪️ Fren Tipi: V Fren
 ▪️ Maşa: Çelik
@@ -1147,39 +1145,12 @@ Neden NITRO?
 ✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
 ✔️ 14 gün içinde iade, iade kargosu bizden
 
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Siyah-Turuncu” yaz.
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Bisan Spark” yaz.
 📤 Arayan birini biliyorsan ona gönder.
 
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
 #köyceğiz #muğla #çocukbisikleti #bisikletsevenler #bisikletlehayat
-```
-
-### 2026-12-26 11:00 · 1.000 ₺ altı 4 hediye
-
-```
-Yılbaşı yaklaşıyor; bisiklet sevene işe yarar hediyeler burada.
-
-Hediye sürüşe mi yarasın, bisiklete mi?
-
-1. Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah · 756 ₺ · 🔍 “PC-250”
-2. Pedal M506 Siyah · 647,41 ₺ · 🔍 “M506”
-3. VELO – Mtb Sele Siyah-Kırmızı · 850 ₺ · 🔍 “VELO”
-4. Elektrikli Bisiklet Çantası 17LT Siyah (Arka Bagaj Çantası) · 950 ₺ · 🔍 “17LT”
-
-Fiyatlar KDV dahildir.
-
-Neden NITRO?
-✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
-✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
-✔️ 14 gün içinde iade, iade kargosu bizden
-
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya ürünün yanındaki terimi yaz.
-📤 Hediye arayan birine gönder.
-
-📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
-
-#köyceğiz #dalyan #yılbaşıhediyesi #hediyefikri #bisikletaksesuarı
 ```
 
 ### 2026-12-27 11:00 · Yükün bisiklette dursun
@@ -1233,29 +1204,29 @@ Neden NITRO?
 #köyceğiz #marmaris #ikincielbisiklet #bisikletsevenler #bisikletlehayat
 ```
 
-### 2026-12-29 19:30 · Elciğini yenile
+### 2026-12-29 19:30 · Kontrol gidonda
 
 ```
-Yıpranan elcik kayar. Yenisi takılır, fark hissedilir.
+Gidon değişir, sürüş pozisyonun değişir.
 
-Bisikletinde ilk değiştirdiğin parça elcik miydi, sele mi?
+Düz gidon mu, yükseltilmiş gidon mu?
 
-Epic 165 mm BMX / Dirt Jump Elcik Mor-Siyah · 418,50 ₺ (KDV dahil)
-▪️ Uzunluk: 165 mm
-▪️ Ağırlık: 170 g
-▪️ Renk: Mor-Siyah
+Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah · 702 ₺ (KDV dahil)
+▪️ Uzunluk: 780 mm
+▪️ Malzeme: 6061 alüminyum alaşım
+▪️ Renk: Siyah
 
 Neden NITRO?
 ✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
 ✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
 ✔️ 14 gün içinde iade, iade kargosu bizden
 
-🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Mor-Siyah” yaz.
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya “Wake 780” yaz.
 📤 Birlikte sürdüğün birine gönder.
 
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
-#köyceğiz #fethiye #elcik #bisikletparçası #bisikletsevenler
+#köyceğiz #fethiye #gidon #bisikletparçası #bisikletsevenler
 ```
 
 ### 2026-12-30 19:30 · LASTİĞİNE KAÇ BAR HAVA BASMALISIN?

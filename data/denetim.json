@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-09T12:11:15+03:00",
- "records": 179,
- "checked": 91,
+ "updated": "2026-12-09T15:44:13+03:00",
+ "records": 178,
+ "checked": 90,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
+  {
+   "id": "2026-12-10-story-1230",
+   "code": "fiyat",
+   "msg": "Rectus Geniş Konfor Sele: takvimde 445 ₺, sitede 625 ₺"
+  },
   {
    "id": "2026-12-11-story-1930",
    "code": "kural",
@@ -17,9 +22,39 @@
    "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
   },
   {
+   "id": "2026-12-12-story-1100",
+   "code": "kural",
+   "msg": "tanıtım başlığı postun başlığı değil"
+  },
+  {
+   "id": "2026-12-12-story-1100",
+   "code": "kural",
+   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
+  },
+  {
+   "id": "2026-12-12-story-1100",
+   "code": "fiyat",
+   "msg": "Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi: takvimde 380 ₺, sitede 420 ₺"
+  },
+  {
+   "id": "2026-12-12-story-1100",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: ab-12x800-cable-lock"
+  },
+  {
+   "id": "2026-12-12-story-1100",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: rectus-kilometre-saati"
+  },
+  {
    "id": "2026-12-12-story-1230",
    "code": "fiyat",
    "msg": "Rectus M30 1/2 X3/32 112L Zincir: takvimde 130 ₺, sitede 190 ₺"
+  },
+  {
+   "id": "2026-12-16-story-1230",
+   "code": "fiyat",
+   "msg": "FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu): takvimde 36.390 ₺, sitede 48.750 ₺"
   },
   {
    "id": "2026-12-17-story-1230",
@@ -42,6 +77,11 @@
    "msg": "ürün artık sitede yok: xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo"
   },
   {
+   "id": "2026-12-19-story-1100",
+   "code": "fiyat",
+   "msg": "Raptor Çocuk Bisiklet Kaskı Candy M Beden: takvimde 850 ₺, sitede 890 ₺"
+  },
+  {
    "id": "2026-12-21-story-1230",
    "code": "kural",
    "msg": "ürünün kuralı yok ya da hariç tutulmuş: bisiklet-ayna-mtb-siyah-takim"
@@ -62,14 +102,124 @@
    "msg": "ürün artık sitede yok: polisport-c700-matara"
   },
   {
+   "id": "2026-12-25-story-1930",
+   "code": "kural",
+   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
+  },
+  {
+   "id": "2026-12-25-story-1930",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "kural",
+   "msg": "tanıtım story'si aynı günün postuna bağlı değil"
+  },
+  {
    "id": "2026-12-26-story-1100",
    "code": "fiyat",
    "msg": "Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺"
   },
   {
+   "id": "2026-12-26-story-1100",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: velo-mtb-sele-siyah-kirmizi"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1100",
+   "code": "link",
+   "msg": "kayıt linki/UTM hatalı: https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
+  },
+  {
+   "id": "2026-12-26-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm"
+  },
+  {
+   "id": "2026-12-26-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm"
+  },
+  {
    "id": "2026-12-28-story-1230",
    "code": "fiyat",
    "msg": "Assize 528 Bisiklet Hız Göstergesi: takvimde 550 ₺, sitede 800 ₺"
+  },
+  {
+   "id": "2026-12-29-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: zoli-high-security-bisiklet-kilit"
+  },
+  {
+   "id": "2026-12-29-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: zoli-high-security-bisiklet-kilit"
+  },
+  {
+   "id": "2026-12-29-story-1930",
+   "code": "kural",
+   "msg": "tanıtım başlığı postun başlığı değil"
+  },
+  {
+   "id": "2026-12-29-story-1930",
+   "code": "kural",
+   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
+  },
+  {
+   "id": "2026-12-29-story-1930",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: epic-165-mm-bmx-dirt-jump-elcik-mor-siyah"
+  },
+  {
+   "id": "2026-12-30-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: giyo-gp-45e-pompa-80-psi"
+  },
+  {
+   "id": "2026-12-30-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: giyo-gp-45e-pompa-80-psi"
+  },
+  {
+   "id": "2026-12-31-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium"
+  },
+  {
+   "id": "2026-12-31-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: polisport-plastik-matara-kafesi-premium"
   }
  ],
  "kilitli_bilgi": [],
@@ -77,11 +227,11 @@
  "sayim": {
   "kilitli": {
    "kayit": 63,
-   "uyari": 13,
+   "uyari": 43,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 28,
+   "kayit": 27,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
