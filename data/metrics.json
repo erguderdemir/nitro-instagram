@@ -393,6 +393,25 @@
    "shares": 0,
    "views": 282,
    "checked": "2026-12-09T15:44:02+03:00"
+  },
+  "2026-12-09-post-1930": {
+   "media_id": "17969931687216876",
+   "permalink": "https://www.instagram.com/p/DgvAvk4B41e/",
+   "likes": null,
+   "comments": null,
+   "reach": null,
+   "saved": null,
+   "shares": null,
+   "views": null,
+   "checked": null,
+   "kaynak": "suite",
+   "yayin": "2026-12-09T19:30:06+03:00",
+   "eslesme": {
+    "zaman": "2026-12-09T20:11:18+03:00",
+    "fark_sn": 6,
+    "aciklama_tutuyor": true,
+    "tur": "CAROUSEL_ALBUM"
+   }
   }
  },
  "insights": true,
@@ -478,15 +497,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4048246620968829150",
    "media_type": "IMAGE",
    "yayin": "2026-12-09T12:30:26+03:00",
-   "reach": 75,
-   "views": 99,
+   "reach": 83,
+   "views": 108,
    "replies": 0,
    "shares": 0,
    "total_interactions": 3,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 85,
-   "checked": "2026-12-09T19:11:14+03:00",
+   "navigation": 93,
+   "checked": "2026-12-09T20:11:19+03:00",
    "takvim_id": "2026-12-09-story-1230",
    "eslesme": {
     "zaman": "2026-12-09T15:43:58+03:00",
@@ -1054,15 +1073,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4048155935413268467",
    "media_type": "IMAGE",
    "yayin": "2026-12-09T09:30:15+03:00",
-   "reach": 101,
-   "views": 127,
+   "reach": 108,
+   "views": 137,
    "replies": 0,
    "shares": 0,
    "total_interactions": 3,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 109,
-   "checked": "2026-12-09T19:11:14+03:00",
+   "navigation": 116,
+   "checked": "2026-12-09T20:11:19+03:00",
    "takvim_id": "2026-12-09-story-0930",
    "eslesme": {
     "zaman": "2026-12-09T10:41:23+03:00",
@@ -1513,6 +1532,26 @@
    "eslesme": {
     "zaman": "2026-12-08T14:51:53+03:00",
     "fark_sn": 23
+   }
+  },
+  "18645721429013890": {
+   "media_id": "18645721429013890",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4048457980646277886",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-09T19:30:22+03:00",
+   "reach": 18,
+   "views": 27,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 18,
+   "checked": "2026-12-09T20:11:19+03:00",
+   "takvim_id": "2026-12-09-story-1930",
+   "eslesme": {
+    "zaman": "2026-12-09T20:11:19+03:00",
+    "fark_sn": 22
    }
   },
   "18651628240025668": {

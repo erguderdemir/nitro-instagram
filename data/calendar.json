@@ -4374,11 +4374,14 @@
   "media_link": "",
   "ref": "cocuk-jant-boyu",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "b59a8a5fed94",
   "cta": "cocuk",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-09T19:30:00+03:00"
  },
  {
   "schema": 2,
@@ -4415,10 +4418,13 @@
   "media_link": "media/2026-12-09-story-1930-link.jpg",
   "ref": "2026-12-09-post-1930",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "2cff056b5adf",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-09T19:30:00+03:00"
  },
  {
   "schema": 2,
