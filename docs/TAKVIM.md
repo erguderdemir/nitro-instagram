@@ -155,7 +155,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · servis | Randevunu online al | — | — | Suite + link | planlı | [görsel](media/2026-12-09-story-0930.jpg) |
+| 09:30 | Story · servis | Randevunu online al | — | — | Suite + link | yayında | [görsel](media/2026-12-09-story-0930.jpg) |
 | 12:30 | Story · ürün | Patlak yolda bırakmasın | [MEGHNA 20 x 4.00 Fat Bike İç Lastik A/V Oto Sibop Butil](https://nitrobisiklet.com/urun/meghna-20-x-400-fat-bike-ic-lastik-av-oto-sibop-butil/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-09-story-1230) | 490 ₺ | Suite + link | planlı | [görsel](media/2026-12-09-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | ÇOCUĞUNA HANGİ JANT BOYU UYAR? | — | — | API | planlı | [görsel](media/2026-12-09-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-09-story-1930.jpg) |

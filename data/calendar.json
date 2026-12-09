@@ -4264,10 +4264,13 @@
   "media_link": "media/2026-12-09-story-0930-link.jpg",
   "ref": "servis:2",
   "rule": "servis",
-  "status": "planned",
+  "status": "published",
   "fp": "86ebed6294ed",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-09T09:30:00+03:00"
  },
  {
   "schema": 2,
