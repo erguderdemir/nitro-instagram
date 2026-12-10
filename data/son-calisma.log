@@ -1,36 +1,23 @@
-görev: plan · 2026-12-09 12:43 UTC
+görev: plan · 2026-12-10 01:43 UTC
 $ scrape.py  -> çıkış 0
 389 ürün bulundu, çekiliyor…
 389 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
 Arama terimi: 0 ürün denendi, 389/389 doğrulanmış
 $ plan.py  -> çıkış 0
-UYARI: 2026-12-12-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-12-story-1100, 2026-12-12-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-12-post-1100  liste:hediye500  4 ürün
-UYARI: 2026-12-19-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-19-story-1100, 2026-12-19-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-19-post-1100  liste:cocuk  5 ürün
-UYARI: 2026-12-26-post-1100 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-26-story-1100 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
 ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
 UYARI: 2026-12-12-story-1100 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-UYARI: 2026-12-17-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-17-story-1930, 2026-12-17-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-17-post-1930  carousel urun   Islak yola hazırlan                    Ovela Bisiklet Çamurluk Mavi
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-22-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-UYARI: 2026-12-25-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-25-story-1930 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-25-post-1930  carousel urun   Çocuğunun yeni bisikleti               Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi
 UYARI: 2026-12-25-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-26-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-UYARI: 2026-12-29-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-29-story-1930 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
-2026-12-29-post-1930  carousel urun   Kontrol gidonda                        Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah
 UYARI: 2026-12-29-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-29-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-30-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-31-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-Post kareleri çiziliyor: 26
-9 eski medya dosyası silindi.
-Suite düzeltme önerisi: 2 kilitli post → data/suite_duzelt.json
-Takvim: 178 kayıt (5 yeni/yenilenen), 2026-11-24 → 2026-12-31.
+Suite düzeltme önerisi: 1 kilitli post → data/suite_duzelt.json
+Takvim: 178 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
 SUITE-UYARI 2026-12-10-story-1230 [fiyat] Rectus Geniş Konfor Sele: takvimde 445 ₺, sitede 625 ₺ (Suite'te düzeltilmeli)
@@ -76,5 +63,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 90 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
-SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 63 kayıt / 43 uyarı / 0 bilgi
+DENETİM: 87 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
+SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 60 kayıt / 43 uyarı / 0 bilgi
