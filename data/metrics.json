@@ -382,11 +382,21 @@
    "permalink": "https://www.instagram.com/p/Dgp3LxjkUXT/",
    "likes": 6,
    "comments": 0,
-   "reach": 155,
+   "reach": 156,
    "saved": 0,
    "shares": 0,
-   "views": 457,
-   "checked": "2026-12-10T18:22:16+03:00"
+   "views": 459,
+   "checked": "2026-12-10T20:11:10+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-10T20:11:10+03:00",
+    "likes": 6,
+    "comments": 0,
+    "reach": 156,
+    "saved": 0,
+    "shares": 0,
+    "views": 459
+   }
   },
   "2026-12-08-post-1930": {
    "media_id": "18003928601817530",
@@ -722,7 +732,16 @@
    "eslesme": {
     "zaman": "2026-12-10T19:30:25+03:00",
     "fark_sn": 14
-   }
+   },
+   "reach": 19,
+   "views": 33,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 26,
+   "checked": "2026-12-10T20:11:11+03:00"
   },
   "18039093032854507": {
    "media_id": "18039093032854507",
@@ -854,15 +873,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4048880696054506490",
    "media_type": "IMAGE",
    "yayin": "2026-12-10T09:30:14+03:00",
-   "reach": 76,
-   "views": 91,
+   "reach": 86,
+   "views": 101,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 77,
-   "checked": "2026-12-10T18:22:12+03:00",
+   "navigation": 91,
+   "checked": "2026-12-10T20:11:11+03:00",
    "takvim_id": "2026-12-10-story-0930",
    "eslesme": {
     "zaman": "2026-12-10T10:41:30+03:00",
@@ -949,15 +968,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4048971363577727129",
    "media_type": "IMAGE",
    "yayin": "2026-12-10T12:30:22+03:00",
-   "reach": 60,
-   "views": 81,
+   "reach": 70,
+   "views": 96,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 67,
-   "checked": "2026-12-10T18:22:12+03:00",
+   "navigation": 83,
+   "checked": "2026-12-10T20:11:11+03:00",
    "takvim_id": "2026-12-10-story-1230",
    "eslesme": {
     "zaman": "2026-12-10T18:22:12+03:00",
