@@ -1,4 +1,4 @@
-görev: plan · 2026-12-10 01:43 UTC
+görev: plan · 2026-12-10 15:22 UTC
 $ scrape.py  -> çıkış 0
 389 ürün bulundu, çekiliyor…
 389 ürün yazıldı: data/products.json
@@ -63,5 +63,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 87 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
-SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 60 kayıt / 43 uyarı / 0 bilgi
+DENETİM: 86 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
+SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 59 kayıt / 43 uyarı / 0 bilgi

@@ -4559,10 +4559,13 @@
   "media_link": "media/2026-12-10-story-1230-link.jpg",
   "ref": "",
   "rule": "sele",
-  "status": "planned",
+  "status": "published",
   "fp": "c2be36e69849",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-10T12:30:00+03:00"
  },
  {
   "schema": 2,

@@ -1,17 +1,17 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 10 Aralık 2026 Perşembe 04:43 · Veri: 10 Aralık 2026 04:43
+Üretim: 10 Aralık 2026 Perşembe 18:22 · Veri: 10 Aralık 2026 18:22
 
 ## Özet
 
 | Gösterge                                       | Değer                |
 | ---------------------------------------------- | -------------------- |
-| Takipçi                                        | 2.728                |
-| 7 günlük değişim                               | -2 (3 Aralık: 2.730) |
+| Takipçi                                        | 2.729                |
+| 7 günlük değişim                               | -1 (3 Aralık: 2.730) |
 | 30 günlük değişim                              | veri yok             |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story |
 | Ort. beğeni / yorum · son 30 gün (14 gönderi)  | 11,6 / 0,1           |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 274,3 / 0,2 / 0,5    |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 276,5 / 0,2 / 0,5    |
 
 ## Haftalık KPI
 
@@ -36,20 +36,23 @@ Bu hafta: 30 Kasım–6 Aralık (son tamamlanan pazartesi–pazar) · önceki ha
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
 - Hesap insights (API, bu hafta): erişim 3.566 · profile_links_taps 2 · profil görüntüleme 154.
-- Suite story eşlemesi: saati geçmiş 35 Suite story'sinin **35** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
+- Suite story eşlemesi: saati geçmiş 37 Suite story'sinin **37** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
 
 ## Yayın sağlığı (son 7 gün)
 
-| Durum                  | Gönderi | Story | Toplam |
-| ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
-| Kaçırıldı (missed)     |       0 |     0 |      0 |
-| Hata (error)           |       0 |     0 |      0 |
-| Atlandı (skipped)      |       0 |     7 |      7 |
+| Durum                                 | Gönderi | Story | Toplam |
+| ------------------------------------- | ------: | ----: | -----: |
+| Yayınlandı (published)                |       7 |    20 |     27 |
+| Kaçırıldı (missed)                    |       0 |     0 |      0 |
+| Hata (error)                          |       0 |     0 |      0 |
+| Atlandı (skipped)                     |       0 |     7 |      7 |
+| Bekliyor (saati geçmiş planned/draft) |       0 |     1 |      1 |
 
 Hata veren kayıt yok.
+
+Saati geçtiği halde yayınlanmamış 1 kayıt var; yayın iş akışını kontrol et.
 
 Business Suite'e zamanlanmayı bekleyen yaklaşan story yok.
 
@@ -63,8 +66,8 @@ Saati gelmiş 3 Suite postunun **3** tanesi `media_id` ile eşlendi (planlanan s
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | -------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    459 | 25 Kasım | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
 |   2 |   27 |     19 |     1 |        0 |        1 |    298 | 1 Aralık | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
-|   3 |   23 |     15 |     1 |        0 |        1 |    479 | 2 Aralık | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
-|   4 |   21 |     11 |     0 |        0 |        2 |    242 | 30 Kasım | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
+|   3 |   23 |     15 |     1 |        0 |        1 |    485 | 2 Aralık | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
+|   4 |   21 |     11 |     0 |        0 |        2 |    243 | 30 Kasım | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
 |   5 |   14 |     14 |     0 |        0 |        0 |    286 | 29 Kasım | Suyun hep yanında                      | [aç](https://www.instagram.com/p/DgUWdf3ocOK/) |
 
 Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü yayından en az 48 saat sonra alınmış 14 gönderi.
@@ -104,14 +107,14 @@ Yalnız 3 kategoride en az 2 gönderi var; hepsi yukarıdaki tabloda, ayrı bir 
 
 | Gün                        | Gönderi | Story |
 | -------------------------- | ------: | ----: |
-| 10 Aralık Perşembe (bugün) |       1 |     3 |
+| 10 Aralık Perşembe (bugün) |       1 |     1 |
 | 11 Aralık Cuma             |       1 |     3 |
 | 12 Aralık Cumartesi        |       1 |     3 |
 | 13 Aralık Pazar            |       1 |     3 |
 | 14 Aralık Pazartesi        |       1 |     3 |
 | 15 Aralık Salı             |       1 |     3 |
 | 16 Aralık Çarşamba         |       1 |     3 |
-| **Toplam**                 |       7 |    21 |
+| **Toplam**                 |       7 |    19 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
