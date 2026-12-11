@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-11T04:43:44+03:00",
- "n": 15,
+ "updated": "2026-12-11T19:33:41+03:00",
+ "n": 16,
  "category": {
-  "Dağ Bisikleti": 0.45,
-  "Dış Lastik": 0.33,
-  "Matara ve Kafes": 0.3
+  "Dağ Bisikleti": 0.47,
+  "Dış Lastik": 0.34,
+  "Matara ve Kafes": 0.31
  },
  "format": {
   "carousel": 0.5
  },
  "theme": {
-  "ipucu": 1.0,
-  "urun": 0.4,
-  "liste": 0.25
+  "ipucu": 0.99,
+  "urun": 0.41,
+  "liste": 0.26
  },
  "hour": {
-  "19": 0.57,
-  "11": 0.3
+  "19": 0.56,
+  "11": 0.31
  }
 }
