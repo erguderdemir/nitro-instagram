@@ -1,4 +1,4 @@
-görev: plan · 2026-12-10 15:22 UTC
+görev: plan · 2026-12-11 01:43 UTC
 $ scrape.py  -> çıkış 0
 389 ürün bulundu, çekiliyor…
 389 ürün yazıldı: data/products.json
@@ -20,7 +20,6 @@ Suite düzeltme önerisi: 1 kilitli post → data/suite_duzelt.json
 Takvim: 178 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
-SUITE-UYARI 2026-12-10-story-1230 [fiyat] Rectus Geniş Konfor Sele: takvimde 445 ₺, sitede 625 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-11-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-12-story-1100 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
@@ -63,5 +62,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 86 kayıt denetlendi, 0 bulgu · 43 Suite uyarısı
-SAYIM: kilitsiz 27 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 59 kayıt / 43 uyarı / 0 bilgi
+DENETİM: 83 kayıt denetlendi, 0 bulgu · 42 Suite uyarısı
+SAYIM: kilitsiz 26 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 57 kayıt / 42 uyarı / 0 bilgi

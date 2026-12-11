@@ -1,4 +1,4 @@
-# Grup metinleri · 7–13 Aralık 2026 (2026-W50)
+# Grup metinleri · 14–20 Aralık 2026 (2026-W51)
 
 Kaynak: `data/site.json` (site taraması 2026-11-24) ve `data/products.json`. Hiçbir şey otomatik gönderilmez.
 
@@ -7,16 +7,16 @@ Yalnız grup kuralları izin veriyorsa, gerekiyorsa yöneticiye sorarak ve elle 
 ## WhatsApp grubu (Köyceğiz Bisiklet Turları)
 
 ```text
-Çocuğuna hangi jant boyu uyar?
-"Büyüyünce olur" diye alınan bisiklet, çocuğu bisikletten soğutabilir.
+Bisikletin servis istiyor: 5 işaret
+Bisikletin sana bir şey söylemeye çalışıyor olabilir.
 
-1. 12 ve 14 Jant
-2. 16 ve 20 Jant
-3. 24 ve 26+ Jant
-4. Yaşa Değil Ölçüye Bak
-5. Büyük Boy Alma
+1. Frenler Zayıf ya da Sesli
+2. Vites Atlıyor, Geç Geçiyor
+3. Zincir Paslı ya da Uzamış
+4. Jantta Yalpa Var
+5. Pedal Çevirirken Tık Sesi
 
-Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-09-post-1930
+Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-16-post-1930
 ```
 
 ## Facebook yerel grup
@@ -33,16 +33,16 @@ Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:3
 https://nitrobisiklet.com/?utm_source=facebook&utm_medium=group&utm_campaign=fb-grup
 
 Bu haftanın ipucu:
-Çocuğuna hangi jant boyu uyar?
-"Büyüyünce olur" diye alınan bisiklet, çocuğu bisikletten soğutabilir.
+Bisikletin servis istiyor: 5 işaret
+Bisikletin sana bir şey söylemeye çalışıyor olabilir.
 
-1. 12 ve 14 Jant
-2. 16 ve 20 Jant
-3. 24 ve 26+ Jant
-4. Yaşa Değil Ölçüye Bak
-5. Büyük Boy Alma
+1. Frenler Zayıf ya da Sesli
+2. Vites Atlıyor, Geç Geçiyor
+3. Zincir Paslı ya da Uzamış
+4. Jantta Yalpa Var
+5. Pedal Çevirirken Tık Sesi
 
-Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-09-post-1930
+Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-16-post-1930
 ```
 
 Topluluk grubu bağlantısı (site.json): https://chat.whatsapp.com/DqAb4SrvnhU4sbZlWtuhMz
