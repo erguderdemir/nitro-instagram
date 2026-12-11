@@ -4776,10 +4776,13 @@
   "media_link": "media/2026-12-11-story-0930-link.jpg",
   "ref": "marka:2",
   "rule": "marka",
-  "status": "planned",
+  "status": "published",
   "fp": "42ed24aaa583",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-11T09:30:00+03:00"
  },
  {
   "schema": 2,
