@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-12T18:36:12+03:00",
+ "updated": "2026-12-12T19:11:10+03:00",
  "records": 178,
- "checked": 76,
+ "checked": 75,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-12-story-1230",
-   "code": "fiyat",
-   "msg": "Rectus M30 1/2 X3/32 112L Zincir: takvimde 130 ₺, sitede 190 ₺"
-  },
   {
    "id": "2026-12-16-story-1230",
    "code": "fiyat",
@@ -186,8 +181,8 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 52,
-   "uyari": 35,
+   "kayit": 51,
+   "uyari": 34,
    "bilgi": 0
   },
   "kilitsiz": {
