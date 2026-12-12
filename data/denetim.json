@@ -1,36 +1,11 @@
 {
- "updated": "2026-12-12T10:41:29+03:00",
+ "updated": "2026-12-12T12:11:27+03:00",
  "records": 178,
- "checked": 79,
+ "checked": 76,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-12-story-1100",
-   "code": "kural",
-   "msg": "tanıtım başlığı postun başlığı değil"
-  },
-  {
-   "id": "2026-12-12-story-1100",
-   "code": "kural",
-   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
-  {
-   "id": "2026-12-12-story-1100",
-   "code": "fiyat",
-   "msg": "Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi: takvimde 380 ₺, sitede 420 ₺"
-  },
-  {
-   "id": "2026-12-12-story-1100",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: ab-12x800-cable-lock"
-  },
-  {
-   "id": "2026-12-12-story-1100",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: rectus-kilometre-saati"
-  },
   {
    "id": "2026-12-12-story-1230",
    "code": "fiyat",
@@ -211,12 +186,12 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 54,
-   "uyari": 40,
+   "kayit": 52,
+   "uyari": 35,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 25,
+   "kayit": 24,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0

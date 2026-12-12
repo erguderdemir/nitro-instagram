@@ -639,7 +639,16 @@
    "eslesme": {
     "zaman": "2026-12-12T11:00:41+03:00",
     "fark_sn": 35
-   }
+   },
+   "reach": 26,
+   "views": 31,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 27,
+   "checked": "2026-12-12T12:11:27+03:00"
   },
   "17969654823204646": {
    "media_id": "17969654823204646",
@@ -840,7 +849,16 @@
    "eslesme": {
     "zaman": "2026-12-12T11:00:41+03:00",
     "fark_sn": 23
-   }
+   },
+   "reach": 53,
+   "views": 70,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "follows": 0,
+   "profile_visits": 1,
+   "navigation": 57,
+   "checked": "2026-12-12T12:11:27+03:00"
   },
   "18041727764890712": {
    "media_id": "18041727764890712",
@@ -1322,15 +1340,15 @@
     "zaman": "2026-12-11T19:30:42+03:00",
     "fark_sn": 29
    },
-   "reach": 107,
-   "views": 142,
+   "reach": 114,
+   "views": 154,
    "replies": 0,
    "shares": 0,
    "total_interactions": 3,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 128,
-   "checked": "2026-12-12T09:11:41+03:00"
+   "navigation": 139,
+   "checked": "2026-12-12T12:11:27+03:00"
   },
   "18134624137839947": {
    "media_id": "18134624137839947",
@@ -1472,15 +1490,15 @@
     "zaman": "2026-12-11T19:30:42+03:00",
     "fark_sn": 21
    },
-   "reach": 85,
-   "views": 106,
+   "reach": 94,
+   "views": 121,
    "replies": 0,
    "shares": 0,
    "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 96,
-   "checked": "2026-12-12T09:11:41+03:00"
+   "navigation": 108,
+   "checked": "2026-12-12T12:11:27+03:00"
   },
   "18173437966476132": {
    "media_id": "18173437966476132",
