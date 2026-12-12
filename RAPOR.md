@@ -1,17 +1,17 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 11 Aralık 2026 Cuma 19:33 · Veri: 11 Aralık 2026 19:33
+Üretim: 12 Aralık 2026 Cumartesi 04:44 · Veri: 12 Aralık 2026 04:43
 
 ## Özet
 
 | Gösterge                                       | Değer                |
 | ---------------------------------------------- | -------------------- |
-| Takipçi                                        | 2.729                |
-| 7 günlük değişim                               | +1 (4 Aralık: 2.728) |
+| Takipçi                                        | 2.731                |
+| 7 günlük değişim                               | +4 (5 Aralık: 2.727) |
 | 30 günlük değişim                              | veri yok             |
-| Son 7 günde yayınlanan                         | 8 gönderi · 21 story |
+| Son 7 günde yayınlanan                         | 7 gönderi · 21 story |
 | Ort. beğeni / yorum · son 30 gün (16 gönderi)  | 11,2 / 0,1           |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 263,4 / 0,2 / 0,4    |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 264,2 / 0,2 / 0,4    |
 
 ## Haftalık KPI
 
@@ -36,7 +36,7 @@ Bu hafta: 30 Kasım–6 Aralık (son tamamlanan pazartesi–pazar) · önceki ha
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
 - Hesap insights (API, bu hafta): erişim 3.566 · profile_links_taps 2 · profil görüntüleme 154.
-- Suite story eşlemesi: saati geçmiş 40 Suite story'sinin **40** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
+- Suite story eşlemesi: saati geçmiş 41 Suite story'sinin **41** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
 
@@ -44,7 +44,7 @@ Bu hafta: 30 Kasım–6 Aralık (son tamamlanan pazartesi–pazar) · önceki ha
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       8 |    21 |     29 |
+| Yayınlandı (published) |       7 |    21 |     28 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     7 |      7 |
@@ -102,16 +102,16 @@ Yalnız 3 kategoride en az 2 gönderi var; hepsi yukarıdaki tabloda, ayrı bir 
 
 ## Önümüzdeki 7 gün
 
-| Gün                 | Gönderi | Story |
-| ------------------- | ------: | ----: |
-| 12 Aralık Cumartesi |       1 |     3 |
-| 13 Aralık Pazar     |       1 |     3 |
-| 14 Aralık Pazartesi |       1 |     3 |
-| 15 Aralık Salı      |       1 |     3 |
-| 16 Aralık Çarşamba  |       1 |     3 |
-| 17 Aralık Perşembe  |       1 |     3 |
-| 18 Aralık Cuma      |       1 |     3 |
-| **Toplam**          |       7 |    21 |
+| Gün                         | Gönderi | Story |
+| --------------------------- | ------: | ----: |
+| 12 Aralık Cumartesi (bugün) |       1 |     3 |
+| 13 Aralık Pazar             |       1 |     3 |
+| 14 Aralık Pazartesi         |       1 |     3 |
+| 15 Aralık Salı              |       1 |     3 |
+| 16 Aralık Çarşamba          |       1 |     3 |
+| 17 Aralık Perşembe          |       1 |     3 |
+| 18 Aralık Cuma              |       1 |     3 |
+| **Toplam**                  |       7 |    21 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
