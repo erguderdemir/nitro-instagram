@@ -445,8 +445,18 @@
    "reach": 164,
    "saved": 0,
    "shares": 0,
-   "views": 515,
-   "checked": "2026-12-12T18:35:53+03:00"
+   "views": 516,
+   "checked": "2026-12-12T20:11:14+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-12T20:11:14+03:00",
+    "likes": 8,
+    "comments": 0,
+    "reach": 164,
+    "saved": 0,
+    "shares": 0,
+    "views": 516
+   }
   },
   "2026-12-10-post-1930": {
    "media_id": "18121205384122034",
@@ -651,15 +661,15 @@
     "zaman": "2026-12-12T11:00:41+03:00",
     "fark_sn": 35
    },
-   "reach": 83,
-   "views": 97,
+   "reach": 86,
+   "views": 100,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 93,
-   "checked": "2026-12-12T19:11:11+03:00"
+   "navigation": 96,
+   "checked": "2026-12-12T20:11:15+03:00"
   },
   "17969654823204646": {
    "media_id": "17969654823204646",
@@ -861,15 +871,15 @@
     "zaman": "2026-12-12T11:00:41+03:00",
     "fark_sn": 23
    },
-   "reach": 98,
-   "views": 123,
+   "reach": 99,
+   "views": 125,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 3,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 110,
-   "checked": "2026-12-12T19:11:11+03:00"
+   "navigation": 111,
+   "checked": "2026-12-12T20:11:15+03:00"
   },
   "18041727764890712": {
    "media_id": "18041727764890712",
@@ -1802,15 +1812,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4050420941250158207",
    "media_type": "IMAGE",
    "yayin": "2026-12-12T12:30:25+03:00",
-   "reach": 72,
-   "views": 84,
+   "reach": 77,
+   "views": 92,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 75,
-   "checked": "2026-12-12T19:11:11+03:00",
+   "navigation": 82,
+   "checked": "2026-12-12T20:11:15+03:00",
    "takvim_id": "2026-12-12-story-1230",
    "eslesme": {
     "zaman": "2026-12-12T18:35:48+03:00",
