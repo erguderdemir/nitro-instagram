@@ -5334,10 +5334,13 @@
   "media_link": "media/2026-12-12-story-1230-link.jpg",
   "ref": "",
   "rule": "zincir",
-  "status": "planned",
+  "status": "published",
   "fp": "3a086a8ca47f",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-12T12:30:00+03:00"
  },
  {
   "schema": 2,

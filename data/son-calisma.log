@@ -1,4 +1,4 @@
-görev: plan · 2026-12-12 01:43 UTC
+görev: plan · 2026-12-12 15:35 UTC
 $ scrape.py  -> çıkış 0
 389 ürün bulundu, çekiliyor…
 389 ürün yazıldı: data/products.json
@@ -6,7 +6,6 @@ $ arama.py  -> çıkış 0
 Arama terimi: 0 ürün denendi, 389/389 doğrulanmış
 $ plan.py  -> çıkış 0
 ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
-UYARI: 2026-12-12-story-1100 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-22-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
@@ -20,11 +19,6 @@ Suite düzeltme önerisi: 1 kilitli post → data/suite_duzelt.json
 Takvim: 178 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
-SUITE-UYARI 2026-12-12-story-1100 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
-SUITE-UYARI 2026-12-12-story-1100 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
-SUITE-UYARI 2026-12-12-story-1100 [fiyat] Asistan Cape Gl 200 Kısa Parmak Eldiven Mavi: takvimde 380 ₺, sitede 420 ₺ (Suite'te düzeltilmeli)
-SUITE-UYARI 2026-12-12-story-1100 [veri] ürün artık sitede yok: ab-12x800-cable-lock (Suite'te düzeltilmeli)
-SUITE-UYARI 2026-12-12-story-1100 [veri] ürün artık sitede yok: rectus-kilometre-saati (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-12-story-1230 [fiyat] Rectus M30 1/2 X3/32 112L Zincir: takvimde 130 ₺, sitede 190 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-16-story-1230 [fiyat] FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu): takvimde 36.390 ₺, sitede 48.750 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1230 [fiyat] Thumbs Up Soğuk Yama 34'lü: takvimde 140 ₺, sitede 145 ₺ (Suite'te düzeltilmeli)
@@ -60,5 +54,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 79 kayıt denetlendi, 0 bulgu · 40 Suite uyarısı
-SAYIM: kilitsiz 25 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 54 kayıt / 40 uyarı / 0 bilgi
+DENETİM: 76 kayıt denetlendi, 0 bulgu · 35 Suite uyarısı
+SAYIM: kilitsiz 24 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 52 kayıt / 35 uyarı / 0 bilgi
