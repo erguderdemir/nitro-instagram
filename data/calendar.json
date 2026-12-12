@@ -5054,10 +5054,13 @@
   "media_link": "media/2026-12-12-story-0930-link.jpg",
   "ref": "ipucu:1fd11dee",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "89cb93ae116a",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-12T09:30:00+03:00"
  },
  {
   "schema": 2,
@@ -5157,9 +5160,16 @@
   "media_link": "",
   "ref": "hediye500",
   "rule": "liste:hediye500",
-  "status": "planned",
+  "status": "published",
   "fp": "cc5dbcf39973",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18201201952385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18133206160631087",
+  "permalink": "https://www.instagram.com/p/Dg10zpGGGRH/",
+  "published_at": "2026-12-12T11:00:41+03:00"
  },
  {
   "schema": 2,
@@ -5267,10 +5277,13 @@
   "media_link": "media/2026-12-12-story-1100-link.jpg",
   "ref": "2026-12-12-post-1100",
   "rule": "liste:hediye500",
-  "status": "planned",
+  "status": "published",
   "fp": "0ae23a6da865",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-12T11:00:00+03:00"
  },
  {
   "schema": 2,
