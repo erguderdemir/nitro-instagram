@@ -195,7 +195,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · soru | Tek başına sürmeyi mi seversin, grupla mı? | — | — | API | planlı | [görsel](media/2026-12-13-story-0930.jpg) |
+| 09:30 | Story · soru | Tek başına sürmeyi mi seversin, grupla mı? | — | — | API | yayında | [görsel](media/2026-12-13-story-0930.jpg) |
 | 11:00 | Carousel · ürün | Mataraya sağlam yuva | [Sedona SD100 Matara Kafesi](https://nitrobisiklet.com/urun/sedona-sd100-matara-kafesi-4/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-13-post-1100) | 115 ₺ | API | planlı | [görsel](media/2026-12-13-post-1100-1.jpg) |
 | 11:00 | Story · tanıtım | Mataraya sağlam yuva | [Sedona SD100 Matara Kafesi](https://nitrobisiklet.com/urun/sedona-sd100-matara-kafesi-4/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-13-story-1100) | 115 ₺ | Suite + link | planlı | [görsel](media/2026-12-13-story-1100.jpg) |
 | 12:30 | Story · ürün | Gidonu sağlam kavra | [Ovela 165 mm DH / Enduro / BMX Elcik Mavi](https://nitrobisiklet.com/urun/ovela-165-mm-dh-enduro-bmx-elcik-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-13-story-1230) | 418,50 ₺ | Suite + link | planlı | [görsel](media/2026-12-13-story-1230.jpg) |
