@@ -5659,10 +5659,13 @@
   "media_link": "media/2026-12-13-story-1230-link.jpg",
   "ref": "",
   "rule": "elcik",
-  "status": "planned",
+  "status": "published",
   "fp": "9d4d0a1c337d",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-13T12:30:00+03:00"
  },
  {
   "schema": 2,

@@ -1,17 +1,17 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 13 Aralık 2026 Pazar 04:44 · Veri: 13 Aralık 2026 04:44
+Üretim: 13 Aralık 2026 Pazar 17:25 · Veri: 13 Aralık 2026 17:25
 
 ## Özet
 
 | Gösterge                                       | Değer                |
 | ---------------------------------------------- | -------------------- |
-| Takipçi                                        | 2.730                |
-| 7 günlük değişim                               | +3 (6 Aralık: 2.727) |
+| Takipçi                                        | 2.733                |
+| 7 günlük değişim                               | +6 (6 Aralık: 2.727) |
 | 30 günlük değişim                              | veri yok             |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story |
 | Ort. beğeni / yorum · son 30 gün (17 gönderi)  | 11,2 / 0,1           |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 259,6 / 0,2 / 0,4    |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 260,8 / 0,2 / 0,4    |
 
 ## Haftalık KPI
 
@@ -36,20 +36,23 @@ Bu hafta: 30 Kasım–6 Aralık (son tamamlanan pazartesi–pazar) · önceki ha
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
 - Hesap insights (API, bu hafta): erişim 3.566 · profile_links_taps 2 · profil görüntüleme 154.
-- Suite story eşlemesi: saati geçmiş 44 Suite story'sinin **44** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
+- Suite story eşlemesi: saati geçmiş 46 Suite story'sinin **46** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
 
 ## Yayın sağlığı (son 7 gün)
 
-| Durum                  | Gönderi | Story | Toplam |
-| ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
-| Kaçırıldı (missed)     |       0 |     0 |      0 |
-| Hata (error)           |       0 |     0 |      0 |
-| Atlandı (skipped)      |       0 |     7 |      7 |
+| Durum                                 | Gönderi | Story | Toplam |
+| ------------------------------------- | ------: | ----: | -----: |
+| Yayınlandı (published)                |       7 |    20 |     27 |
+| Kaçırıldı (missed)                    |       0 |     0 |      0 |
+| Hata (error)                          |       0 |     0 |      0 |
+| Atlandı (skipped)                     |       0 |     7 |      7 |
+| Bekliyor (saati geçmiş planned/draft) |       0 |     1 |      1 |
 
 Hata veren kayıt yok.
+
+Saati geçtiği halde yayınlanmamış 1 kayıt var; yayın iş akışını kontrol et.
 
 Business Suite'e zamanlanmayı bekleyen yaklaşan story yok.
 
@@ -73,18 +76,18 @@ Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü
 
 | Biçim    | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Carousel |      17 |      14,3 |        11,2 |        0,1 |              %0 |             0,50 |
+| Carousel |      17 |      14,5 |        11,2 |        0,1 |              %0 |             0,50 |
 
 | Tema  | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| İpucu |       3 |      28,7 |        17,0 |        0,3 |           +%101 |             1,00 |
-| Ürün  |      12 |      11,8 |        10,3 |        0,1 |            -%17 |             0,41 |
+| İpucu |       3 |      28,7 |        17,0 |        0,3 |            +%97 |             0,99 |
+| Ürün  |      12 |      12,2 |        10,3 |        0,1 |            -%16 |             0,42 |
 | Liste |       2 |       7,5 |         7,5 |        0,0 |            -%48 |             0,26 |
 
 | Saat        | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| 19:00–19:59 |      13 |      15,9 |        11,8 |        0,2 |            +%11 |             0,56 |
-| 11:00–11:59 |       4 |       9,0 |         9,0 |        0,0 |            -%37 |             0,31 |
+| 19:00–19:59 |      13 |      16,2 |        11,8 |        0,2 |            +%12 |             0,56 |
+| 11:00–11:59 |       4 |       9,0 |         9,0 |        0,0 |            -%38 |             0,31 |
 
 Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından farkı. Planlayıcı puanı (0–1) en az 2 gönderisi olan gruplara, toplam en az 6 gönderi varken yazılır; 0,50 ortalama demektir.
 
@@ -94,25 +97,25 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Kategori             | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------------------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Dağ Bisikleti        |       2 |      13,5 |         8,5 |        0,0 |             -%6 |             0,47 |
-| Balatalar & Pabuçlar |       2 |      10,5 |        10,5 |        0,0 |            -%27 |             0,37 |
-| Dış Lastik           |       2 |      10,0 |        10,0 |        0,0 |            -%30 |             0,35 |
-| Matara ve Kafes      |       2 |       9,0 |         9,0 |        0,0 |            -%37 |             0,31 |
+| Dağ Bisikleti        |       2 |      13,5 |         8,5 |        0,0 |             -%7 |             0,46 |
+| Balatalar & Pabuçlar |       2 |      10,5 |        10,5 |        0,0 |            -%28 |             0,36 |
+| Dış Lastik           |       2 |      10,0 |        10,0 |        0,0 |            -%31 |             0,34 |
+| Matara ve Kafes      |       2 |       9,0 |         9,0 |        0,0 |            -%38 |             0,31 |
 
 Yalnız 4 kategoride en az 2 gönderi var; hepsi yukarıdaki tabloda, ayrı bir en zayıf listesi çıkarılmadı.
 
 ## Önümüzdeki 7 gün
 
-| Gün                     | Gönderi | Story |
-| ----------------------- | ------: | ----: |
-| 13 Aralık Pazar (bugün) |       1 |     3 |
-| 14 Aralık Pazartesi     |       1 |     3 |
-| 15 Aralık Salı          |       1 |     3 |
-| 16 Aralık Çarşamba      |       1 |     3 |
-| 17 Aralık Perşembe      |       1 |     3 |
-| 18 Aralık Cuma          |       1 |     3 |
-| 19 Aralık Cumartesi     |       1 |     3 |
-| **Toplam**              |       7 |    21 |
+| Gün                 | Gönderi | Story |
+| ------------------- | ------: | ----: |
+| 14 Aralık Pazartesi |       1 |     3 |
+| 15 Aralık Salı      |       1 |     3 |
+| 16 Aralık Çarşamba  |       1 |     3 |
+| 17 Aralık Perşembe  |       1 |     3 |
+| 18 Aralık Cuma      |       1 |     3 |
+| 19 Aralık Cumartesi |       1 |     3 |
+| 20 Aralık Pazar     |       1 |     3 |
+| **Toplam**          |       7 |    21 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
@@ -129,9 +132,9 @@ Kasım 2026 · hesaba giren 7 gönderi · hücre: ortalama puan (n)
 
 ## Öneriler
 
-- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %101 üzerinde (3 gönderi); en düşüğü “Liste” teması (%48 altında, 2 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
+- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %97 üzerinde (3 gönderi); en düşüğü “Liste” teması (%48 altında, 2 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
 - En çok yorum alan konu: “İpucu” teması (gönderi başına 0,3 yorum; genel ortalama 0,1; 3 gönderi).
-- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %77 daha fazla etkileşim aldı (13 ve 4 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
+- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %80 daha fazla etkileşim aldı (13 ve 4 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
 
 ---
 
