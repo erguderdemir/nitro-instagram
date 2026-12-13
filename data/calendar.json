@@ -5541,9 +5541,16 @@
   "media_link": "",
   "ref": "",
   "rule": "matara_kafesi",
-  "status": "planned",
+  "status": "published",
   "fp": "05ab6090d7a3",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18201288727385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18055024064607835",
+  "permalink": "https://www.instagram.com/p/Dg4ZlsRDsjn/",
+  "published_at": "2026-12-13T11:00:32+03:00"
  },
  {
   "schema": 2,
@@ -5595,10 +5602,13 @@
   "media_link": "media/2026-12-13-story-1100-link.jpg",
   "ref": "2026-12-13-post-1100",
   "rule": "matara_kafesi",
-  "status": "planned",
+  "status": "published",
   "fp": "ceb6633975f2",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-13T11:00:00+03:00"
  },
  {
   "schema": 2,
