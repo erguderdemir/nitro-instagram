@@ -5814,10 +5814,13 @@
   "media_link": "media/2026-12-14-story-1230-link.jpg",
   "ref": "",
   "rule": "camurluk",
-  "status": "planned",
+  "status": "published",
   "fp": "0ce00be95703",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-14T12:30:00+03:00"
  },
  {
   "schema": 2,
