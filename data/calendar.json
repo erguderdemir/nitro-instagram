@@ -5874,9 +5874,16 @@
   "media_link": "",
   "ref": "",
   "rule": "bmx",
-  "status": "planned",
+  "status": "published",
   "fp": "dd450ac8464f",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18201395554385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18152116462569026",
+  "permalink": "https://www.instagram.com/p/Dg74v_vjbw8/",
+  "published_at": "2026-12-14T19:30:34+03:00"
  },
  {
   "schema": 2,
@@ -5928,10 +5935,13 @@
   "media_link": "media/2026-12-14-story-1930-link.jpg",
   "ref": "2026-12-14-post-1930",
   "rule": "bmx",
-  "status": "planned",
+  "status": "published",
   "fp": "eea7b0fe4839",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-14T19:30:00+03:00"
  },
  {
   "schema": 2,
