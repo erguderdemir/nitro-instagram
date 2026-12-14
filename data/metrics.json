@@ -498,7 +498,17 @@
    "saved": 0,
    "shares": 1,
    "views": 455,
-   "checked": "2026-12-14T18:36:16+03:00"
+   "checked": "2026-12-14T20:11:23+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-14T20:11:23+03:00",
+    "likes": 6,
+    "comments": 0,
+    "reach": 128,
+    "saved": 0,
+    "shares": 1,
+    "views": 455
+   }
   },
   "2026-12-12-post-1100": {
    "media_id": "18133206160631087",
@@ -941,7 +951,16 @@
    "eslesme": {
     "zaman": "2026-12-14T19:30:35+03:00",
     "fark_sn": 19
-   }
+   },
+   "reach": 13,
+   "views": 21,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 14,
+   "checked": "2026-12-14T20:11:24+03:00"
   },
   "18041727764890712": {
    "media_id": "18041727764890712",
@@ -1258,15 +1277,15 @@
     "zaman": "2026-12-14T10:41:28+03:00",
     "fark_sn": 19
    },
-   "reach": 89,
-   "views": 114,
+   "reach": 104,
+   "views": 133,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 4,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 88,
-   "checked": "2026-12-14T18:36:13+03:00"
+   "navigation": 101,
+   "checked": "2026-12-14T20:11:24+03:00"
   },
   "18118897832123033": {
    "media_id": "18118897832123033",
@@ -1834,15 +1853,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4051870466904658185",
    "media_type": "IMAGE",
    "yayin": "2026-12-14T12:30:23+03:00",
-   "reach": 71,
-   "views": 96,
+   "reach": 83,
+   "views": 111,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 85,
-   "checked": "2026-12-14T18:36:13+03:00",
+   "navigation": 97,
+   "checked": "2026-12-14T20:11:24+03:00",
    "takvim_id": "2026-12-14-story-1230",
    "eslesme": {
     "zaman": "2026-12-14T18:36:13+03:00",
