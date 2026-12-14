@@ -205,7 +205,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | VİTESİ YOKUŞTAN ÖNCE KÜÇÜLT | — | — | Suite + link | planlı | [görsel](media/2026-12-14-story-0930.jpg) |
+| 09:30 | Story · ipucu | VİTESİ YOKUŞTAN ÖNCE KÜÇÜLT | — | — | Suite + link | yayında | [görsel](media/2026-12-14-story-0930.jpg) |
 | 12:30 | Story · ürün | Çamur sende kalmasın | [Epic 20x4.0 Elektrikli Bisiklet Çamurluk Seti](https://nitrobisiklet.com/urun/epic-20x40-elektrikli-bisiklet-camurluk-seti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-14-story-1230) | 1.590 ₺ | Suite + link | planlı | [görsel](media/2026-12-14-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Rampaya hazır | [Carraro RAVE BMX 20" 1-V VB Mat Mor](https://nitrobisiklet.com/urun/carraro-rave-bmx-20-1-v-vb-mat-mor/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-14-post-1930) | 22.601 ₺ | API | planlı | [görsel](media/2026-12-14-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Rampaya hazır | [Carraro RAVE BMX 20" 1-V VB Mat Mor](https://nitrobisiklet.com/urun/carraro-rave-bmx-20-1-v-vb-mat-mor/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-14-story-1930) | 22.601 ₺ | Suite + link | planlı | [görsel](media/2026-12-14-story-1930.jpg) |

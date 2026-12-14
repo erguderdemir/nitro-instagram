@@ -5757,10 +5757,13 @@
   "media_link": "media/2026-12-14-story-0930-link.jpg",
   "ref": "ipucu:e7bd8dd6",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "a22e8ff5637e",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-14T09:30:00+03:00"
  },
  {
   "schema": 2,
