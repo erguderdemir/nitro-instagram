@@ -520,11 +520,21 @@
    "permalink": "https://www.instagram.com/p/Dg10zpGGGRH/",
    "likes": 8,
    "comments": 0,
-   "reach": 143,
+   "reach": 145,
    "saved": 0,
    "shares": 0,
-   "views": 438,
-   "checked": "2026-12-15T04:43:31+03:00"
+   "views": 441,
+   "checked": "2026-12-15T12:11:30+03:00",
+   "dondurulmus": {
+    "saat": 73,
+    "zaman": "2026-12-15T12:11:30+03:00",
+    "likes": 8,
+    "comments": 0,
+    "reach": 145,
+    "saved": 0,
+    "shares": 0,
+    "views": 441
+   }
   },
   "2026-12-13-post-1100": {
    "media_id": "18055024064607835",
@@ -968,15 +978,15 @@
     "zaman": "2026-12-14T19:30:35+03:00",
     "fark_sn": 19
    },
-   "reach": 88,
-   "views": 103,
+   "reach": 91,
+   "views": 106,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 97,
-   "checked": "2026-12-15T10:41:27+03:00"
+   "navigation": 101,
+   "checked": "2026-12-15T12:11:31+03:00"
   },
   "18041727764890712": {
    "media_id": "18041727764890712",
@@ -1869,15 +1879,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4051870466904658185",
    "media_type": "IMAGE",
    "yayin": "2026-12-14T12:30:23+03:00",
-   "reach": 118,
-   "views": 149,
+   "reach": 121,
+   "views": 153,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 137,
-   "checked": "2026-12-15T10:41:27+03:00",
+   "navigation": 140,
+   "checked": "2026-12-15T12:11:31+03:00",
    "takvim_id": "2026-12-14-story-1230",
    "eslesme": {
     "zaman": "2026-12-14T18:36:13+03:00",
@@ -1914,15 +1924,15 @@
     "zaman": "2026-12-15T09:30:16+03:00",
     "yol": "media_id"
    },
-   "reach": 22,
-   "views": 33,
+   "reach": 36,
+   "views": 48,
    "replies": 1,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 26,
-   "checked": "2026-12-15T10:41:27+03:00"
+   "navigation": 38,
+   "checked": "2026-12-15T12:11:31+03:00"
   },
   "18419367517094670": {
    "media_id": "18419367517094670",
