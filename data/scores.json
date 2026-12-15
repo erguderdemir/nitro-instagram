@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T04:43:46+03:00",
- "n": 19,
+ "updated": "2026-12-15T23:18:39+03:00",
+ "n": 20,
  "category": {
-  "Dağ Bisikleti": 0.48,
-  "Balatalar & Pabuçlar": 0.38,
-  "Dış Lastik": 0.36,
-  "Eldiven": 0.34,
-  "Matara ve Kafes": 0.32,
-  "Şehir Bisikleti": 0.32
+  "Dağ Bisikleti": 0.5,
+  "Balatalar & Pabuçlar": 0.39,
+  "Dış Lastik": 0.37,
+  "Eldiven": 0.35,
+  "Şehir Bisikleti": 0.33,
+  "Matara ve Kafes": 0.28
  },
  "format": {
   "carousel": 0.5
@@ -15,10 +15,10 @@
  "theme": {
   "ipucu": 1.0,
   "urun": 0.43,
-  "liste": 0.27
+  "liste": 0.28
  },
  "hour": {
-  "19": 0.57,
-  "11": 0.31
+  "19": 0.59,
+  "11": 0.3
  }
 }

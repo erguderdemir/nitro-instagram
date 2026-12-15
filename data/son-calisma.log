@@ -1,10 +1,11 @@
-görev: plan · 2026-12-15 01:43 UTC
+görev: plan · 2026-12-15 20:18 UTC
 $ scrape.py  -> çıkış 0
-389 ürün bulundu, çekiliyor…
-389 ürün yazıldı: data/products.json
+390 ürün bulundu, çekiliyor…
+390 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 0 ürün denendi, 389/389 doğrulanmış
+Arama terimi: 1 ürün denendi, 390/390 doğrulanmış
 $ plan.py  -> çıkış 0
+1 yeni ürüne kod verildi.
 ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
@@ -53,5 +54,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 67 kayıt denetlendi, 0 bulgu · 34 Suite uyarısı
-SAYIM: kilitsiz 21 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 46 kayıt / 34 uyarı / 0 bilgi
+DENETİM: 63 kayıt denetlendi, 0 bulgu · 34 Suite uyarısı
+SAYIM: kilitsiz 19 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 44 kayıt / 34 uyarı / 0 bilgi
