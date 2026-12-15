@@ -215,7 +215,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · soru | Bisikletine bir ad taktın mı? | — | — | API | planlı | [görsel](media/2026-12-15-story-0930.jpg) |
+| 09:30 | Story · soru | Bisikletine bir ad taktın mı? | — | — | API | yayında | [görsel](media/2026-12-15-story-0930.jpg) |
 | 12:30 | Story · ürün | Balatan bitmeden değiştir | [Shimano K05S-RX Organik Yol Bisikleti Fren Balatası](https://nitrobisiklet.com/urun/shimano-k05s-rx-organik-yol-bisikleti-fren-balatasi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-15-story-1230) | 750 ₺ | Suite + link | planlı | [görsel](media/2026-12-15-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Fren gücü rotordan geçer | [Shimano SM-RT56 180 mm 6 Vidalı Disk Fren Rotoru](https://nitrobisiklet.com/urun/shimano-sm-rt56-180-mm-6-vidali-disk-fren-rotoru/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-15-post-1930) | 1.188 ₺ | API | planlı | [görsel](media/2026-12-15-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Fren gücü rotordan geçer | [Shimano SM-RT56 180 mm 6 Vidalı Disk Fren Rotoru](https://nitrobisiklet.com/urun/shimano-sm-rt56-180-mm-6-vidali-disk-fren-rotoru/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-15-story-1930) | 1.188 ₺ | Suite + link | planlı | [görsel](media/2026-12-15-story-1930.jpg) |
