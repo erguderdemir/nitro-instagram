@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-16T15:22:17+03:00",
+ "updated": "2026-12-16T19:58:04+03:00",
  "records": 178,
- "checked": 62,
+ "checked": 61,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-16-story-1230",
-   "code": "fiyat",
-   "msg": "FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu): takvimde 36.390 ₺, sitede 48.750 ₺"
-  },
   {
    "id": "2026-12-17-story-1230",
    "code": "fiyat",
@@ -181,8 +176,8 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 43,
-   "uyari": 34,
+   "kayit": 42,
+   "uyari": 33,
    "bilgi": 0
   },
   "kilitsiz": {

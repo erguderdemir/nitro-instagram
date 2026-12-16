@@ -6416,11 +6416,14 @@
   "media_link": "",
   "ref": "servis-isaretleri",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "8ffb6852b44f",
   "cta": "servis",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-16T19:30:00+03:00"
  },
  {
   "schema": 2,
@@ -6457,10 +6460,13 @@
   "media_link": "media/2026-12-16-story-1930-link.jpg",
   "ref": "2026-12-16-post-1930",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "eb1cac79210f",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-16T19:30:00+03:00"
  },
  {
   "schema": 2,

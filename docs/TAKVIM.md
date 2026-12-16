@@ -227,8 +227,8 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Bisikletine bakım zamanı | — | — | Suite + link | yayında | [görsel](media/2026-12-16-story-0930.jpg) |
 | 12:30 | Story · ürün | Ön takımı yükselt | [FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu)](https://nitrobisiklet.com/urun/fox-36-float-160mm-275-e-bikela-da-uyumlu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-16-story-1230) | 36.390 ₺ | Suite + link | yayında | [görsel](media/2026-12-16-story-1230.jpg) |
-| 19:30 | Carousel · ipucu | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET | — | — | API | planlı | [görsel](media/2026-12-16-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-16-story-1930.jpg) |
+| 19:30 | Carousel · ipucu | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET | — | — | API | yayında | [görsel](media/2026-12-16-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | yayında | [görsel](media/2026-12-16-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | iptal | [görsel](media/2026-12-16-story-2030.jpg) |
 
 ## 17.12.2026 Perşembe
