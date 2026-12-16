@@ -1,11 +1,10 @@
-görev: plan · 2026-12-15 20:18 UTC
+görev: plan · 2026-12-16 01:43 UTC
 $ scrape.py  -> çıkış 0
 390 ürün bulundu, çekiliyor…
 390 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 1 ürün denendi, 390/390 doğrulanmış
+Arama terimi: 0 ürün denendi, 390/390 doğrulanmış
 $ plan.py  -> çıkış 0
-1 yeni ürüne kod verildi.
 ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
