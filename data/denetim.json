@@ -1,26 +1,11 @@
 {
- "updated": "2026-12-17T19:11:19+03:00",
+ "updated": "2026-12-17T20:11:34+03:00",
  "records": 178,
- "checked": 57,
+ "checked": 55,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-17-story-1930",
-   "code": "kural",
-   "msg": "tanıtım başlığı postun başlığı değil"
-  },
-  {
-   "id": "2026-12-17-story-1930",
-   "code": "kural",
-   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
-  {
-   "id": "2026-12-17-story-1930",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: xbyc-6125-usb-sarjli-400-lumen-bisiklet-on-lamba-far-stvzo"
-  },
   {
    "id": "2026-12-19-story-1100",
    "code": "fiyat",
@@ -181,12 +166,12 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 38,
-   "uyari": 34,
+   "kayit": 37,
+   "uyari": 31,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 19,
+   "kayit": 18,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
