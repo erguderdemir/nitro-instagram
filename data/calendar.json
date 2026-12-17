@@ -6544,10 +6544,13 @@
   "media_link": "media/2026-12-17-story-0930-link.jpg",
   "ref": "ipucu:14ac768a",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "4318748e20d1",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-17T09:30:00+03:00"
  },
  {
   "schema": 2,

@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 17 Aralık 2026 Perşembe 04:44 · Veri: 17 Aralık 2026 04:43
+Üretim: 17 Aralık 2026 Perşembe 10:13 · Veri: 17 Aralık 2026 10:13
 
 ## Özet
 
@@ -9,9 +9,9 @@
 | Takipçi                                        | 2.727                 |
 | 7 günlük değişim                               | -2 (10 Aralık: 2.729) |
 | 30 günlük değişim                              | veri yok              |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story  |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story  |
 | Ort. beğeni / yorum · son 30 gün (21 gönderi)  | 10,3 / 0,1            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 246,3 / 0,2 / 0,4     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 246,9 / 0,2 / 0,4     |
 
 ## Haftalık KPI
 
@@ -44,7 +44,7 @@ Bu hafta: 7–13 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 30
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
+| Yayınlandı (published) |       7 |    20 |     27 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     7 |      7 |
@@ -110,14 +110,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                        | Gönderi | Story |
 | -------------------------- | ------: | ----: |
-| 17 Aralık Perşembe (bugün) |       1 |     3 |
+| 17 Aralık Perşembe (bugün) |       1 |     2 |
 | 18 Aralık Cuma             |       1 |     3 |
 | 19 Aralık Cumartesi        |       1 |     3 |
 | 20 Aralık Pazar            |       1 |     3 |
 | 21 Aralık Pazartesi        |       1 |     3 |
 | 22 Aralık Salı             |       1 |     3 |
 | 23 Aralık Çarşamba         |       1 |     3 |
-| **Toplam**                 |       7 |    21 |
+| **Toplam**                 |       7 |    20 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
