@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-17T15:44:48+03:00",
+ "updated": "2026-12-17T19:11:19+03:00",
  "records": 178,
- "checked": 58,
+ "checked": 57,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-17-story-1230",
-   "code": "fiyat",
-   "msg": "Thumbs Up Soğuk Yama 34'lü: takvimde 140 ₺, sitede 145 ₺"
-  },
   {
    "id": "2026-12-17-story-1930",
    "code": "kural",
@@ -186,8 +181,8 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 39,
-   "uyari": 35,
+   "kayit": 38,
+   "uyari": 34,
    "bilgi": 0
   },
   "kilitsiz": {
