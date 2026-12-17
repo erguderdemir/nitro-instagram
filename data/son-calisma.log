@@ -1,25 +1,29 @@
-görev: plan · 2026-12-16 12:21 UTC
+görev: plan · 2026-12-17 01:43 UTC
 $ scrape.py  -> çıkış 0
-390 ürün bulundu, çekiliyor…
-390 ürün yazıldı: data/products.json
+377 ürün bulundu, çekiliyor…
+377 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 0 ürün denendi, 390/390 doğrulanmış
+Arama terimi: 0 ürün denendi, 377/377 doğrulanmış
 $ plan.py  -> çıkış 0
 ATLANDI 2026-12-26-post-1100: liste kuralı sağlanamadı (yeterli ürün yok); içerik üretilmedi.
+UYARI: 2026-12-17-post-1930 yeniden kuruluyor; Suite'te zamanlanmış 2026-12-17-story-1930, 2026-12-17-story-2030 eski kapağı gösteriyor. Suite'teki story'yi güncelle.
+UYARI: 2026-12-17-post-1930: havuzda ≥3 teknik özellikli boş ürün yok; özelliksiz ürüne düşüldü (mtb-plastik-camurluk-takim-genis).
+2026-12-17-post-1930  carousel urun   Islak yola hazırlan                    MTB Plastik Çamurluk Takım Geniş
 UYARI: 2026-12-17-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-21-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-22-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
+UYARI: 2026-12-23-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-25-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-26-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-29-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-29-story-1930 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-30-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 UYARI: 2026-12-31-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
-Suite düzeltme önerisi: 1 kilitli post → data/suite_duzelt.json
-Takvim: 178 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
+Post kareleri çiziliyor: 3
+Suite düzeltme önerisi: 0 kilitli post → data/suite_duzelt.json
+Takvim: 178 kayıt (1 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
-SUITE-UYARI 2026-12-16-story-1230 [fiyat] FOX 36 Float 160 mm 27.5” (E-Bike’la da uyumlu): takvimde 36.390 ₺, sitede 48.750 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1230 [fiyat] Thumbs Up Soğuk Yama 34'lü: takvimde 140 ₺, sitede 145 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1930 [kural] tanıtım başlığı postun başlığı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-17-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
@@ -29,6 +33,8 @@ SUITE-UYARI 2026-12-21-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-21-story-1230 [veri] ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-22-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-c700-matara (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-22-story-1230 [veri] ürün artık sitede yok: polisport-c700-matara (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-23-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: procycle-pc-350-kadro-arasi-canta-siyah (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-23-story-1230 [veri] ürün artık sitede yok: procycle-pc-350-kadro-arasi-canta-siyah (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-25-story-1930 [kural] tanıtım story'sinin ürünleri/kuralı postla aynı değil (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-25-story-1930 [veri] ürün artık sitede yok: bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-26-story-1100 [kural] tanıtım story'si aynı günün postuna bağlı değil (Suite'te düzeltilmeli)
@@ -53,5 +59,5 @@ SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tut
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: giyo-gp-45e-pompa-80-psi (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-31-story-1230 [veri] ürün artık sitede yok: polisport-plastik-matara-kafesi-premium (Suite'te düzeltilmeli)
-DENETİM: 62 kayıt denetlendi, 0 bulgu · 34 Suite uyarısı
-SAYIM: kilitsiz 19 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 43 kayıt / 34 uyarı / 0 bilgi
+DENETİM: 59 kayıt denetlendi, 0 bulgu · 35 Suite uyarısı
+SAYIM: kilitsiz 19 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 40 kayıt / 35 uyarı / 0 bilgi

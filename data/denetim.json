@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:23:26+03:00",
+ "updated": "2026-12-17T04:43:51+03:00",
  "records": 178,
  "checked": 59,
  "files": true,
@@ -50,6 +50,16 @@
    "id": "2026-12-22-story-1230",
    "code": "veri",
    "msg": "ürün artık sitede yok: polisport-c700-matara"
+  },
+  {
+   "id": "2026-12-23-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: procycle-pc-350-kadro-arasi-canta-siyah"
+  },
+  {
+   "id": "2026-12-23-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: procycle-pc-350-kadro-arasi-canta-siyah"
   },
   {
    "id": "2026-12-25-story-1930",
@@ -177,7 +187,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 40,
-   "uyari": 33,
+   "uyari": 35,
    "bilgi": 0
   },
   "kilitsiz": {
