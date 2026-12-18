@@ -6937,9 +6937,16 @@
   "media_link": "",
   "ref": "",
   "rule": "ebike",
-  "status": "planned",
+  "status": "published",
   "fp": "c0fb62bbe334",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18201735046385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18084499301751099",
+  "permalink": "https://www.instagram.com/p/DhGL7gHj5Xu/",
+  "published_at": "2026-12-18T19:30:30+03:00"
  },
  {
   "schema": 2,
@@ -6991,10 +6998,13 @@
   "media_link": "media/2026-12-18-story-1930-link.jpg",
   "ref": "2026-12-18-post-1930",
   "rule": "ebike",
-  "status": "planned",
+  "status": "published",
   "fp": "85d68278deed",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-18T19:30:00+03:00"
  },
  {
   "schema": 2,
