@@ -1,4 +1,4 @@
-# Grup metinleri · 14–20 Aralık 2026 (2026-W51)
+# Grup metinleri · 21–27 Aralık 2026 (2026-W52)
 
 Kaynak: `data/site.json` (site taraması 2026-11-24) ve `data/products.json`. Hiçbir şey otomatik gönderilmez.
 
@@ -7,16 +7,16 @@ Yalnız grup kuralları izin veriyorsa, gerekiyorsa yöneticiye sorarak ve elle 
 ## WhatsApp grubu (Köyceğiz Bisiklet Turları)
 
 ```text
-Bisikletin servis istiyor: 5 işaret
-Bisikletin sana bir şey söylemeye çalışıyor olabilir.
+Zincirini yanlış mı yağlıyorsun?
+Bisiklet zincir bakımı: zinciri yağlamak, üzerine yağ dökmek demek değil.
 
-1. Frenler Zayıf ya da Sesli
-2. Vites Atlıyor, Geç Geçiyor
-3. Zincir Paslı ya da Uzamış
-4. Jantta Yalpa Var
-5. Pedal Çevirirken Tık Sesi
+1. Sil ve Temizle
+2. Doğru Yere Damlat
+3. Fazlasını Al
+4. Havaya Göre Yağ Seç
+5. Uzamayı Ölçtür
 
-Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-16-post-1930
+Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-23-post-1930
 ```
 
 ## Facebook yerel grup
@@ -33,16 +33,16 @@ Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:3
 https://nitrobisiklet.com/?utm_source=facebook&utm_medium=group&utm_campaign=fb-grup
 
 Bu haftanın ipucu:
-Bisikletin servis istiyor: 5 işaret
-Bisikletin sana bir şey söylemeye çalışıyor olabilir.
+Zincirini yanlış mı yağlıyorsun?
+Bisiklet zincir bakımı: zinciri yağlamak, üzerine yağ dökmek demek değil.
 
-1. Frenler Zayıf ya da Sesli
-2. Vites Atlıyor, Geç Geçiyor
-3. Zincir Paslı ya da Uzamış
-4. Jantta Yalpa Var
-5. Pedal Çevirirken Tık Sesi
+1. Sil ve Temizle
+2. Doğru Yere Damlat
+3. Fazlasını Al
+4. Havaya Göre Yağ Seç
+5. Uzamayı Ölçtür
 
-Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-16-post-1930
+Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-23-post-1930
 ```
 
 Topluluk grubu bağlantısı (site.json): https://chat.whatsapp.com/DqAb4SrvnhU4sbZlWtuhMz
