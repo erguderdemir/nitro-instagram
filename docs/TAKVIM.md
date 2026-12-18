@@ -245,7 +245,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · marka | Dükkâna uğra | — | — | Suite + link | planlı | [görsel](media/2026-12-18-story-0930.jpg) |
+| 09:30 | Story · marka | Dükkâna uğra | — | — | Suite + link | yayında | [görsel](media/2026-12-18-story-0930.jpg) |
 | 12:30 | Story · ürün | Asfaltın bittiği yerde | [Lapierre Zesty TR 4.9 29" Jant 12 Vites Çift Süspansiyonlu Dağ Bisikleti 43cm (M) Mat Koyu Turkuaz](https://nitrobisiklet.com/urun/lapierre-zesty-tr-4-9-29-jant-12-vites-cift-suspansiyonlu-dag-bisikleti-43cm-m-mat-koyu-turkuaz/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-18-story-1230) | 144.825 ₺ | Suite + link | planlı | [görsel](media/2026-12-18-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Daha uzağa, daha rahat | [Bisan Florida 26" Elektrikli Şehir Bisikleti Mercan Rengi](https://nitrobisiklet.com/urun/bisan-florida-26-elektrikli-sehir-bisikleti-mercan-rengi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-18-post-1930) | 38.160 ₺ | API | planlı | [görsel](media/2026-12-18-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Daha uzağa, daha rahat | [Bisan Florida 26" Elektrikli Şehir Bisikleti Mercan Rengi](https://nitrobisiklet.com/urun/bisan-florida-26-elektrikli-sehir-bisikleti-mercan-rengi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-18-story-1930) | 38.160 ₺ | Suite + link | planlı | [görsel](media/2026-12-18-story-1930.jpg) |

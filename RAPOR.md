@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 18 Aralık 2026 Cuma 04:44 · Veri: 18 Aralık 2026 04:43
+Üretim: 18 Aralık 2026 Cuma 09:32 · Veri: 18 Aralık 2026 09:31
 
 ## Özet
 
@@ -9,9 +9,9 @@
 | Takipçi                                        | 2.729                |
 | 7 günlük değişim                               | 0 (11 Aralık: 2.729) |
 | 30 günlük değişim                              | veri yok             |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story |
 | Ort. beğeni / yorum · son 30 gün (22 gönderi)  | 10,0 / 0,1           |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 243,4 / 0,2 / 0,4    |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 243,7 / 0,2 / 0,4    |
 
 ## Haftalık KPI
 
@@ -44,7 +44,7 @@ Bu hafta: 7–13 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 30
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
+| Yayınlandı (published) |       7 |    20 |     27 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     7 |      7 |
@@ -110,14 +110,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                    | Gönderi | Story |
 | ---------------------- | ------: | ----: |
-| 18 Aralık Cuma (bugün) |       1 |     3 |
+| 18 Aralık Cuma (bugün) |       1 |     2 |
 | 19 Aralık Cumartesi    |       1 |     3 |
 | 20 Aralık Pazar        |       1 |     3 |
 | 21 Aralık Pazartesi    |       1 |     3 |
 | 22 Aralık Salı         |       1 |     3 |
 | 23 Aralık Çarşamba     |       1 |     3 |
 | 24 Aralık Perşembe     |       1 |     3 |
-| **Toplam**             |       7 |    21 |
+| **Toplam**             |       7 |    20 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 

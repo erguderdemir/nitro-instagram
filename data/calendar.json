@@ -6818,10 +6818,13 @@
   "media_link": "media/2026-12-18-story-0930-link.jpg",
   "ref": "marka:3",
   "rule": "marka",
-  "status": "planned",
+  "status": "published",
   "fp": "8fa652c4fe33",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-18T09:30:00+03:00"
  },
  {
   "schema": 2,
