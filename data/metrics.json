@@ -632,11 +632,21 @@
    "permalink": "https://www.instagram.com/p/DhBCTtfM8MX/",
    "likes": 15,
    "comments": 0,
-   "reach": 226,
+   "reach": 236,
    "saved": 1,
    "shares": 1,
-   "views": 667,
-   "checked": "2026-12-19T09:09:29+03:00"
+   "views": 693,
+   "checked": "2026-12-19T20:11:34+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-19T20:11:34+03:00",
+    "likes": 15,
+    "comments": 0,
+    "reach": 236,
+    "saved": 1,
+    "shares": 1,
+    "views": 693
+   }
   },
   "2026-12-17-post-1930": {
    "media_id": "18134457256873627",
@@ -714,15 +724,15 @@
     "zaman": "2026-12-19T11:00:46+03:00",
     "fark_sn": 16
    },
-   "reach": 78,
-   "views": 86,
+   "reach": 82,
+   "views": 90,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 83,
-   "checked": "2026-12-19T19:11:33+03:00"
+   "navigation": 87,
+   "checked": "2026-12-19T20:11:34+03:00"
   },
   "17890764714506263": {
    "media_id": "17890764714506263",
@@ -1560,15 +1570,15 @@
     "zaman": "2026-12-19T11:00:46+03:00",
     "fark_sn": 31
    },
-   "reach": 69,
-   "views": 75,
+   "reach": 72,
+   "views": 79,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 73,
-   "checked": "2026-12-19T19:11:33+03:00"
+   "navigation": 76,
+   "checked": "2026-12-19T20:11:34+03:00"
   },
   "18118897832123033": {
    "media_id": "18118897832123033",
@@ -1920,15 +1930,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4055494348115442436",
    "media_type": "IMAGE",
    "yayin": "2026-12-19T12:30:23+03:00",
-   "reach": 60,
-   "views": 68,
+   "reach": 64,
+   "views": 73,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 63,
-   "checked": "2026-12-19T19:11:33+03:00",
+   "navigation": 68,
+   "checked": "2026-12-19T20:11:34+03:00",
    "takvim_id": "2026-12-19-story-1230",
    "eslesme": {
     "zaman": "2026-12-19T14:46:24+03:00",
