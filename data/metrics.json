@@ -714,15 +714,15 @@
     "zaman": "2026-12-19T11:00:46+03:00",
     "fark_sn": 16
    },
-   "reach": 43,
-   "views": 46,
+   "reach": 66,
+   "views": 73,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 44,
-   "checked": "2026-12-19T12:11:22+03:00"
+   "navigation": 71,
+   "checked": "2026-12-19T14:46:24+03:00"
   },
   "17890764714506263": {
    "media_id": "17890764714506263",
@@ -1405,15 +1405,15 @@
     "zaman": "2026-12-18T19:30:31+03:00",
     "fark_sn": 19
    },
-   "reach": 88,
-   "views": 105,
+   "reach": 98,
+   "views": 121,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 92,
-   "checked": "2026-12-19T12:11:22+03:00"
+   "navigation": 106,
+   "checked": "2026-12-19T14:46:24+03:00"
   },
   "18102491702659803": {
    "media_id": "18102491702659803",
@@ -1560,15 +1560,15 @@
     "zaman": "2026-12-19T11:00:46+03:00",
     "fark_sn": 31
    },
-   "reach": 20,
-   "views": 27,
+   "reach": 51,
+   "views": 57,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 20,
-   "checked": "2026-12-19T12:11:22+03:00"
+   "navigation": 55,
+   "checked": "2026-12-19T14:46:24+03:00"
   },
   "18118897832123033": {
    "media_id": "18118897832123033",
@@ -1914,6 +1914,26 @@
    "profile_visits": 0,
    "navigation": 123,
    "checked": "2026-12-16T15:22:17+03:00"
+  },
+  "18142562731713755": {
+   "media_id": "18142562731713755",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4055494348115442436",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-19T12:30:23+03:00",
+   "reach": 37,
+   "views": 44,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 40,
+   "checked": "2026-12-19T14:46:24+03:00",
+   "takvim_id": "2026-12-19-story-1230",
+   "eslesme": {
+    "zaman": "2026-12-19T14:46:24+03:00",
+    "fark_sn": 23
+   }
   },
   "18143025529723309": {
    "media_id": "18143025529723309",

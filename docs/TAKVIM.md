@@ -258,7 +258,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | 09:30 | Story · ipucu | ÇAPRAZ ZİNCİRDEN KAÇIN | — | — | Suite + link | yayında | [görsel](media/2026-12-19-story-0930.jpg) |
 | 11:00 | Carousel · liste | Çocuklara 5 yılbaşı hediyesi | [Bisan Floki V 20" Çocuk Bisikleti Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-19-post-1100) | — | API | yayında | [görsel](media/2026-12-19-post-1100-1.jpg) |
 | 11:00 | Story · tanıtım | Çocuklara 5 yılbaşı hediyesi | [Bisan Floki V 20" Çocuk Bisikleti Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-19-story-1100) | — | Suite + link | yayında | [görsel](media/2026-12-19-story-1100.jpg) |
-| 12:30 | Story · ürün | Elden geçti, yola hazır | [24" Jant Btwin Kız Bisikleti](https://nitrobisiklet.com/urun/24-jant-btwin-kiz-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-19-story-1230) | 3.750 ₺ | Suite + link | planlı | [görsel](media/2026-12-19-story-1230.jpg) |
+| 12:30 | Story · ürün | Elden geçti, yola hazır | [24" Jant Btwin Kız Bisikleti](https://nitrobisiklet.com/urun/24-jant-btwin-kiz-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-19-story-1230) | 3.750 ₺ | Suite + link | yayında | [görsel](media/2026-12-19-story-1230.jpg) |
 | 20:30 | Story · tanıtım | Çocuklara 5 yılbaşı hediyesi | [Bisan Floki V 20" Çocuk Bisikleti Mavi +4](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-19-story-2030) | — | Suite + link | iptal | [görsel](media/2026-12-19-story-2030.jpg) |
 
 ## 20.12.2026 Pazar
