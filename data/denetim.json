@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-19T10:41:40+03:00",
+ "updated": "2026-12-19T12:11:21+03:00",
  "records": 178,
- "checked": 51,
+ "checked": 48,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-19-story-1100",
-   "code": "fiyat",
-   "msg": "Raptor Çocuk Bisiklet Kaskı Candy M Beden: takvimde 850 ₺, sitede 890 ₺"
-  },
   {
    "id": "2026-12-21-story-1230",
    "code": "kural",
@@ -166,12 +161,12 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 34,
-   "uyari": 31,
+   "kayit": 32,
+   "uyari": 30,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 17,
+   "kayit": 16,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
