@@ -760,15 +760,15 @@
     "zaman": "2026-12-20T09:30:15+03:00",
     "yol": "media_id"
    },
-   "reach": 36,
-   "views": 46,
+   "reach": 68,
+   "views": 83,
    "replies": 2,
    "shares": 0,
-   "total_interactions": 3,
+   "total_interactions": 4,
    "follows": 0,
-   "profile_visits": 0,
-   "navigation": 41,
-   "checked": "2026-12-20T12:12:08+03:00"
+   "profile_visits": 1,
+   "navigation": 74,
+   "checked": "2026-12-20T14:53:49+03:00"
   },
   "17890764714506263": {
    "media_id": "17890764714506263",
@@ -1024,6 +1024,26 @@
    "eslesme": {
     "zaman": "2026-11-30T10:41:30+03:00",
     "fark_sn": 18
+   }
+  },
+  "17975263664962271": {
+   "media_id": "17975263664962271",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4056219112190389704",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-20T12:30:21+03:00",
+   "reach": 49,
+   "views": 56,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "follows": 0,
+   "profile_visits": 1,
+   "navigation": 53,
+   "checked": "2026-12-20T14:53:49+03:00",
+   "takvim_id": "2026-12-20-story-1230",
+   "eslesme": {
+    "zaman": "2026-12-20T14:53:49+03:00",
+    "fark_sn": 21
    }
   },
   "18001761531026182": {
@@ -2367,15 +2387,15 @@
     "zaman": "2026-12-20T11:00:34+03:00",
     "fark_sn": 20
    },
-   "reach": 22,
-   "views": 26,
+   "reach": 55,
+   "views": 63,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 22,
-   "checked": "2026-12-20T12:12:08+03:00"
+   "navigation": 56,
+   "checked": "2026-12-20T14:53:49+03:00"
   },
   "18402648514200023": {
    "media_id": "18402648514200023",

@@ -7710,10 +7710,13 @@
   "media_link": "media/2026-12-20-story-1230-link.jpg",
   "ref": "",
   "rule": "zil",
-  "status": "planned",
+  "status": "published",
   "fp": "2ae5a63e1d09",
   "ver": "ae66bdb263",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-20T12:30:00+03:00"
  },
  {
   "schema": 2,

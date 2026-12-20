@@ -268,7 +268,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | 09:30 | Story · soru | Sence hangisi daha zor: yokuş mu, karşıdan esen rüzgâr mı? | — | — | API | yayında | [görsel](media/2026-12-20-story-0930.jpg) |
 | 11:00 | Carousel · ürün | Delik lastiğe yolda çözüm | [Bisiklet Tamir Kiti](https://nitrobisiklet.com/urun/bisiklet-tamir-kiti/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-20-post-1100) | 140 ₺ | API | yayında | [görsel](media/2026-12-20-post-1100-1.jpg) |
 | 11:00 | Story · tanıtım | Delik lastiğe yolda çözüm | [Bisiklet Tamir Kiti](https://nitrobisiklet.com/urun/bisiklet-tamir-kiti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-20-story-1100) | 140 ₺ | Suite + link | yayında | [görsel](media/2026-12-20-story-1100.jpg) |
-| 12:30 | Story · ürün | Zil çal, haber ver | [ZİL 070 - Sarı - Zır Zır](https://nitrobisiklet.com/urun/zil-070-sari-zir-zir/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-20-story-1230) | 90 ₺ | Suite + link | planlı | [görsel](media/2026-12-20-story-1230.jpg) |
+| 12:30 | Story · ürün | Zil çal, haber ver | [ZİL 070 - Sarı - Zır Zır](https://nitrobisiklet.com/urun/zil-070-sari-zir-zir/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-20-story-1230) | 90 ₺ | Suite + link | yayında | [görsel](media/2026-12-20-story-1230.jpg) |
 | 20:30 | Story · tanıtım | Delik lastiğe yolda çözüm | [Bisiklet Tamir Kiti](https://nitrobisiklet.com/urun/bisiklet-tamir-kiti/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-20-story-2030) | 140 ₺ | Suite + link | iptal | [görsel](media/2026-12-20-story-2030.jpg) |
 
 ## 21.12.2026 Pazartesi
