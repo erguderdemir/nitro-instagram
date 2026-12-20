@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 20 Aralık 2026 Pazar 04:44 · Veri: 20 Aralık 2026 04:44
+Üretim: 20 Aralık 2026 Pazar 09:13 · Veri: 20 Aralık 2026 09:13
 
 ## Özet
 
@@ -10,8 +10,8 @@
 | 7 günlük değişim                               | -3 (13 Aralık: 2.733) |
 | 30 günlük değişim                              | +65 (24 Kasım: 2.665) |
 | Son 7 günde yayınlanan                         | 7 gönderi · 21 story  |
-| Ort. beğeni / yorum · son 30 gün (24 gönderi)  | 10,0 / 0,1            |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 245,6 / 0,2 / 0,4     |
+| Ort. beğeni / yorum · son 30 gün (24 gönderi)  | 10,1 / 0,1            |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 245,7 / 0,2 / 0,4     |
 
 ## Haftalık KPI
 
@@ -63,7 +63,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | --------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    463 | 25 Kasım  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
 |   2 |   27 |     19 |     1 |        0 |        1 |    310 | 1 Aralık  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
-|   3 |   24 |     15 |     0 |        1 |        1 |    241 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   3 |   25 |     16 |     0 |        1 |        1 |    242 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    493 | 2 Aralık  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    251 | 30 Kasım  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
 
@@ -73,17 +73,17 @@ Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü
 
 | Biçim    | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Carousel |      24 |      13,0 |        10,0 |        0,1 |              %0 |             0,50 |
+| Carousel |      24 |      13,0 |        10,1 |        0,1 |              %0 |             0,50 |
 
 | Tema  | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| İpucu |       4 |      27,5 |        16,5 |        0,2 |           +%112 |             1,00 |
+| İpucu |       4 |      27,8 |        16,8 |        0,2 |           +%113 |             1,00 |
 | Ürün  |      17 |      10,5 |         8,9 |        0,1 |            -%19 |             0,40 |
 | Liste |       3 |       7,7 |         7,7 |        0,0 |            -%41 |             0,29 |
 
 | Saat        | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| 19:00–19:59 |      18 |      14,6 |        10,7 |        0,1 |            +%12 |             0,56 |
+| 19:00–19:59 |      18 |      14,7 |        10,7 |        0,1 |            +%12 |             0,56 |
 | 11:00–11:59 |       6 |       8,2 |         8,2 |        0,0 |            -%37 |             0,31 |
 
 Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından farkı. Planlayıcı puanı (0–1) en az 2 gönderisi olan gruplara, toplam en az 6 gönderi varken yazılır; 0,50 ortalama demektir.
@@ -97,14 +97,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 | Dağ Bisikleti        |       2 |      13,5 |         8,5 |        0,0 |             +%4 |             0,52 |
 | Balatalar & Pabuçlar |       2 |      10,5 |        10,5 |        0,0 |            -%19 |             0,40 |
 | Dış Lastik           |       2 |      10,0 |        10,0 |        0,0 |            -%23 |             0,38 |
-| Eldiven              |       2 |       9,5 |         9,5 |        0,0 |            -%27 |             0,37 |
+| Eldiven              |       2 |       9,5 |         9,5 |        0,0 |            -%27 |             0,36 |
 | Şehir Bisikleti      |       2 |       9,0 |         6,5 |        0,0 |            -%31 |             0,35 |
 
 **En zayıf 2**
 
 | Kategori             | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------------------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Çamurluk ve Muhafaza |       2 |       8,0 |         8,0 |        0,0 |            -%38 |             0,31 |
+| Çamurluk ve Muhafaza |       2 |       8,0 |         8,0 |        0,0 |            -%39 |             0,31 |
 | Matara ve Kafes      |       3 |       7,7 |         7,7 |        0,0 |            -%41 |             0,29 |
 
 ## Önümüzdeki 7 gün
@@ -135,9 +135,9 @@ Kasım 2026 · hesaba giren 7 gönderi · hücre: ortalama puan (n)
 
 ## Öneriler
 
-- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %112 üzerinde (4 gönderi); en düşüğü “Liste” teması (%41 altında, 3 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
+- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %113 üzerinde (4 gönderi); en düşüğü “Liste” teması (%41 altında, 3 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
 - En çok yorum alan konu: “İpucu” teması (gönderi başına 0,2 yorum; genel ortalama 0,1; 4 gönderi).
-- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %79 daha fazla etkileşim aldı (18 ve 6 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
+- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %80 daha fazla etkileşim aldı (18 ve 6 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
 
 ---
 
