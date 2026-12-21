@@ -286,7 +286,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | Bugüne kadarki en uzun sürüşün kaç kilometreydi? | — | — | API | planlı | [görsel](media/2026-12-22-story-0930.jpg) |
-| 12:30 | Story · ürün | Kışın da su iç | [Polisport C700 Matara](https://nitrobisiklet.com/urun/polisport-c700-matara/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-22-story-1230) | 250 ₺ | Suite + link | planlı | [görsel](media/2026-12-22-story-1230.jpg) |
+| 12:30 | Story · ürün | Küçük sürücüye büyük keyif | [Bisan Gazelle V Çocuk Bisikleti 3x6 Vites 20" Mor](https://nitrobisiklet.com/urun/bisan-gazelle-v-cocuk-bisikleti-3x6-vites-20-mor/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-22-story-1230) | 14.325 ₺ | Suite + link | planlı | [görsel](media/2026-12-22-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Uzamış zinciri değiştir | [SHIMANO Deore XT CN-HG93 Zincir 9S](https://nitrobisiklet.com/urun/shimano-deore-xt-cn-hg93-zincir-9s/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-22-post-1930) | 1.300 ₺ | API | planlı | [görsel](media/2026-12-22-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Uzamış zinciri değiştir | [SHIMANO Deore XT CN-HG93 Zincir 9S](https://nitrobisiklet.com/urun/shimano-deore-xt-cn-hg93-zincir-9s/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-22-story-1930) | 1.300 ₺ | Suite + link | planlı | [görsel](media/2026-12-22-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Uzamış zinciri değiştir | [SHIMANO Deore XT CN-HG93 Zincir 9S](https://nitrobisiklet.com/urun/shimano-deore-xt-cn-hg93-zincir-9s/?utm_source=instagram&utm_medium=story&utm_campaign=promo&utm_content=2026-12-22-story-2030) | 1.300 ₺ | Suite + link | iptal | [görsel](media/2026-12-22-story-2030.jpg) |
@@ -296,7 +296,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Sürpriz kalem yok | — | — | Suite + link | planlı | [görsel](media/2026-12-23-story-0930.jpg) |
-| 12:30 | Story · ürün | Eşyaların yanında gelsin | [Procycle PC-350 Kadro Arası Çanta Siyah](https://nitrobisiklet.com/urun/procycle-pc-350-kadro-arasi-canta-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-23-story-1230) | 702 ₺ | Suite + link | planlı | [görsel](media/2026-12-23-story-1230.jpg) |
+| 12:30 | Story · ürün | Yokuşlar dert olmasın | [Bisan E-Folding F3 Katlanır Elektrikli Bisiklet 1x7 Vites Yeşil (Haki)](https://nitrobisiklet.com/urun/bisan-e-folding-f3-katlanir-elektrikli-bisiklet-1x7-vites-yesil-haki/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-23-story-1230) | 46.955 ₺ | Suite + link | planlı | [görsel](media/2026-12-23-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | ZİNCİRİNİ YANLIŞ MI YAĞLIYORSUN? | — | — | API | planlı | [görsel](media/2026-12-23-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-23-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | iptal | [görsel](media/2026-12-23-story-2030.jpg) |
@@ -317,7 +317,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | 09:30 | Story · marka | İçin rahat olsun | — | — | Suite + link | planlı | [görsel](media/2026-12-25-story-0930.jpg) |
 | 12:30 | Story · ürün | Vitesler pürüzsüz geçsin | [Shimano Acera CS-HG41-7 7 Vites 11-28T Kaset Dişli](https://nitrobisiklet.com/urun/shimano-acera-cs-hg41-7-7-vites-11-28t-kaset-disli/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1230) | 1.034,10 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-25-post-1930) | 8.290 ₺ | API | planlı | [görsel](media/2026-12-25-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Çocuğunun yeni bisikleti | [Bisan Flash 16" Çocuk Bisikleti Mat Siyah-Turuncu](https://nitrobisiklet.com/urun/bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1930) | 8.170 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1930.jpg) |
+| 19:30 | Story · tanıtım | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1930) | 8.290 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1930.jpg) |
 
 ## 26.12.2026 Cumartesi
 
@@ -325,7 +325,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | KIŞIN ÇAMURLUK TAK | — | — | Suite + link | planlı | [görsel](media/2026-12-26-story-0930.jpg) |
 | 11:00 | Story · tanıtım | 1.000 ₺ altı 4 hediye | [Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100) | — | Suite + link | planlı | [görsel](media/2026-12-26-story-1100.jpg) |
-| 12:30 | Story · ürün | Yedek iç lastik yanında mı? | [Maxxis Welter Weight İç Lastik 700x23-32c İnce Sibop 48 mm](https://nitrobisiklet.com/urun/maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1230) | 265 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1230.jpg) |
+| 12:30 | Story · ürün | İşe, okula, sahile | [Bisan Smile 26" Şehir Bisikleti 1x7 Vites Pudra Pembe](https://nitrobisiklet.com/urun/bisan-smile-26-sehir-bisikleti-1x7-vites-pudra-pembe/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1230) | 14.085 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1230.jpg) |
 
 ## 27.12.2026 Pazar
 
@@ -350,16 +350,16 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | Bisikletle işe ya da okula gidiyor musun? | — | — | API | planlı | [görsel](media/2026-12-29-story-0930.jpg) |
-| 12:30 | Story · ürün | Bisikletin yerinde kalsın | [Zoli High Security Bisiklet Kilit](https://nitrobisiklet.com/urun/zoli-high-security-bisiklet-kilit/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1230) | 450 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1230.jpg) |
+| 12:30 | Story · ürün | Asfaltın bittiği yerde | [Bisan MTX 7400 29" Jant Dağ Bisikleti](https://nitrobisiklet.com/urun/bisan-mtx-7400-29-jant-dag-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1230) | 36.300 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-29-post-1930) | 702 ₺ | API | planlı | [görsel](media/2026-12-29-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Elciğini yenile | [Epic 165 mm BMX / Dirt Jump Elcik Mor-Siyah](https://nitrobisiklet.com/urun/epic-165-mm-bmx-dirt-jump-elcik-mor-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1930) | 418,50 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1930.jpg) |
+| 19:30 | Story · tanıtım | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1930) | 702 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1930.jpg) |
 
 ## 30.12.2026 Çarşamba
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Randevunu online al | — | — | Suite + link | planlı | [görsel](media/2026-12-30-story-0930.jpg) |
-| 12:30 | Story · ürün | Lastiğin inik kalmasın | [Giyo GP-45E Pompa 80 psi](https://nitrobisiklet.com/urun/giyo-gp-45e-pompa-80-psi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-30-story-1230) | 350 ₺ | Suite + link | planlı | [görsel](media/2026-12-30-story-1230.jpg) |
+| 12:30 | Story · ürün | Kontrollü 2. el | [Carraro Sportive 28” Şehir Bisikleti](https://nitrobisiklet.com/urun/carraro-sportive-28-sehir-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-30-story-1230) | 7.200 ₺ | Suite + link | planlı | [görsel](media/2026-12-30-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | LASTİĞİNE KAÇ BAR HAVA BASMALISIN? | — | — | API | planlı | [görsel](media/2026-12-30-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Lastiğe kaç bar hava? | — | — | Suite + link | planlı | [görsel](media/2026-12-30-story-1930.jpg) |
 
@@ -368,7 +368,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | ELLERİNİ SICAK TUT | — | — | Suite + link | planlı | [görsel](media/2026-12-31-story-0930.jpg) |
-| 12:30 | Story · ürün | Suyun hep yanında | [Polisport Plastik Matara Kafesi Premium](https://nitrobisiklet.com/urun/polisport-plastik-matara-kafesi-premium/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-31-story-1230) | 200 ₺ | Suite + link | planlı | [görsel](media/2026-12-31-story-1230.jpg) |
+| 12:30 | Story · ürün | Şehirde özgürlük | [Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites](https://nitrobisiklet.com/urun/bisan-trx-8300-city-sehir-bisikleti-3x9-vites/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-31-story-1230) | 28.440 ₺ | Suite + link | planlı | [görsel](media/2026-12-31-story-1230.jpg) |
 | 19:30 | Görsel · marka | Mutlu yıllar 2027 | — | — | API | planlı | [görsel](media/2026-12-31-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Mutlu yıllar! | — | — | Suite + link | planlı | [görsel](media/2026-12-31-story-1930.jpg) |
 

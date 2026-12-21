@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:11:27+03:00",
+ "updated": "2026-12-21T15:43:16+03:00",
  "records": 178,
  "checked": 42,
  "files": true,
@@ -15,36 +15,6 @@
    "id": "2026-12-21-story-1230",
    "code": "veri",
    "msg": "ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim"
-  },
-  {
-   "id": "2026-12-22-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: polisport-c700-matara"
-  },
-  {
-   "id": "2026-12-22-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: polisport-c700-matara"
-  },
-  {
-   "id": "2026-12-23-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: procycle-pc-350-kadro-arasi-canta-siyah"
-  },
-  {
-   "id": "2026-12-23-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: procycle-pc-350-kadro-arasi-canta-siyah"
-  },
-  {
-   "id": "2026-12-25-story-1930",
-   "code": "kural",
-   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
-  {
-   "id": "2026-12-25-story-1930",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: bisan-flash-16-cocuk-bisikleti-mat-siyah-turuncu"
   },
   {
    "id": "2026-12-26-story-1100",
@@ -97,64 +67,9 @@
    "msg": "kayıt linki/UTM hatalı: https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
   },
   {
-   "id": "2026-12-26-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm"
-  },
-  {
-   "id": "2026-12-26-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: maxxis-welter-weight-ic-lastik-700x23-32c-ince-sibop-48mm"
-  },
-  {
    "id": "2026-12-28-story-1230",
    "code": "fiyat",
    "msg": "Assize 528 Bisiklet Hız Göstergesi: takvimde 550 ₺, sitede 800 ₺"
-  },
-  {
-   "id": "2026-12-29-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: zoli-high-security-bisiklet-kilit"
-  },
-  {
-   "id": "2026-12-29-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: zoli-high-security-bisiklet-kilit"
-  },
-  {
-   "id": "2026-12-29-story-1930",
-   "code": "kural",
-   "msg": "tanıtım başlığı postun başlığı değil"
-  },
-  {
-   "id": "2026-12-29-story-1930",
-   "code": "kural",
-   "msg": "tanıtım story'sinin ürünleri/kuralı postla aynı değil"
-  },
-  {
-   "id": "2026-12-29-story-1930",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: epic-165-mm-bmx-dirt-jump-elcik-mor-siyah"
-  },
-  {
-   "id": "2026-12-30-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: giyo-gp-45e-pompa-80-psi"
-  },
-  {
-   "id": "2026-12-30-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: giyo-gp-45e-pompa-80-psi"
-  },
-  {
-   "id": "2026-12-31-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: polisport-plastik-matara-kafesi-premium"
-  },
-  {
-   "id": "2026-12-31-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: polisport-plastik-matara-kafesi-premium"
   }
  ],
  "kilitli_bilgi": [],
@@ -162,7 +77,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 28,
-   "uyari": 30,
+   "uyari": 13,
    "bilgi": 0
   },
   "kilitsiz": {
