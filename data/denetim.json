@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:43:16+03:00",
+ "updated": "2026-12-21T15:58:31+03:00",
  "records": 178,
  "checked": 42,
  "files": true,
@@ -17,59 +17,9 @@
    "msg": "ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim"
   },
   {
-   "id": "2026-12-26-story-1100",
-   "code": "kural",
-   "msg": "tanıtım story'si aynı günün postuna bağlı değil"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "fiyat",
-   "msg": "Pedal M506 Siyah: takvimde 863,21 ₺, sitede 647,41 ₺"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: velo-mtb-sele-siyah-kirmizi"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/procycle-pc-250-telefon-bolmeli-kadro-ustu-heybe-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/pedal-m506-siyah/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "ürün linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "bio linki/UTM hatalı: https://nitrobisiklet.com/urun/elektrikli-bisiklet-cantasi-17lt-siyah-arka-bagaj-cantasi/?utm_source=instagram&utm_medium=bio&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-26-story-1100",
-   "code": "link",
-   "msg": "kayıt linki/UTM hatalı: https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100"
-  },
-  {
-   "id": "2026-12-28-story-1230",
-   "code": "fiyat",
-   "msg": "Assize 528 Bisiklet Hız Göstergesi: takvimde 550 ₺, sitede 800 ₺"
+   "id": "2026-12-26-story-1230",
+   "code": "ritim",
+   "msg": "aynı gün birden çok 'Günün ürünü'"
   }
  ],
  "kilitli_bilgi": [],
@@ -77,7 +27,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 28,
-   "uyari": 13,
+   "uyari": 3,
    "bilgi": 0
   },
   "kilitsiz": {

@@ -324,7 +324,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | KIŞIN ÇAMURLUK TAK | — | — | Suite + link | planlı | [görsel](media/2026-12-26-story-0930.jpg) |
-| 11:00 | Story · tanıtım | 1.000 ₺ altı 4 hediye | [Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=story&utm_campaign=liste&utm_content=2026-12-26-story-1100) | — | Suite + link | planlı | [görsel](media/2026-12-26-story-1100.jpg) |
+| 11:00 | Story · ürün | Rotanı dağa çevir | [Bisan Athena HD 29" Dağ Bisikleti 3x7 Vites 19" (48cm) Kadro Siyah](https://nitrobisiklet.com/urun/bisan-athena-hd-29-dag-bisikleti-3x7-vites-19-48cm-kadro-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1100) | 18.295 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1100.jpg) |
 | 12:30 | Story · ürün | İşe, okula, sahile | [Bisan Smile 26" Şehir Bisikleti 1x7 Vites Pudra Pembe](https://nitrobisiklet.com/urun/bisan-smile-26-sehir-bisikleti-1x7-vites-pudra-pembe/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1230) | 14.085 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1230.jpg) |
 
 ## 27.12.2026 Pazar
@@ -341,7 +341,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | KAT KAT GİYİN | — | — | API | planlı | [görsel](media/2026-12-28-story-0930.jpg) |
-| 12:30 | Story · ürün | Sürüşünü ölç | [Assize 528 Bisiklet Hız Göstergesi](https://nitrobisiklet.com/urun/assize-528-bisiklet-hiz-gostergesi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-28-story-1230) | 550 ₺ | Suite + link | planlı | [görsel](media/2026-12-28-story-1230.jpg) |
+| 12:30 | Story · ürün | Elektrik desteğiyle sür | [Bisan Python Deore 29" Elektrikli Dağ Bisikleti 1x12 Vites 17" (43cm) Kadro](https://nitrobisiklet.com/urun/bisan-python-deore-29-elektrikli-dag-bisikleti-1x12-vites-17-43cm-kadro/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-28-story-1230) | 232.445 ₺ | Suite + link | planlı | [görsel](media/2026-12-28-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Elden geçti, yola hazır | [Salcano Ng650 26” Dağ Bisikleti](https://nitrobisiklet.com/urun/salcano-ng650-26-dag-bisikleti/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-28-post-1930) | 5.500 ₺ | API | planlı | [görsel](media/2026-12-28-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Elden geçti, yola hazır | [Salcano Ng650 26” Dağ Bisikleti](https://nitrobisiklet.com/urun/salcano-ng650-26-dag-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-28-story-1930) | 5.500 ₺ | Suite + link | planlı | [görsel](media/2026-12-28-story-1930.jpg) |
 
