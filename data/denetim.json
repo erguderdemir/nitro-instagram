@@ -1,21 +1,11 @@
 {
- "updated": "2026-12-21T17:47:40+03:00",
+ "updated": "2026-12-21T19:11:24+03:00",
  "records": 178,
- "checked": 42,
+ "checked": 41,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-21-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: bisiklet-ayna-mtb-siyah-takim"
-  },
-  {
-   "id": "2026-12-21-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: bisiklet-ayna-mtb-siyah-takim"
-  },
   {
    "id": "2026-12-26-story-1230",
    "code": "ritim",
@@ -26,8 +16,8 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 28,
-   "uyari": 3,
+   "kayit": 27,
+   "uyari": 1,
    "bilgi": 0
   },
   "kilitsiz": {
