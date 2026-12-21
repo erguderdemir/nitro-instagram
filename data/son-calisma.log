@@ -1,4 +1,4 @@
-görev: plan · 2026-12-21 01:44 UTC
+görev: plan · 2026-12-21 07:13 UTC
 $ scrape.py  -> çıkış 0
 379 ürün bulundu, çekiliyor…
 379 ürün yazıldı: data/products.json

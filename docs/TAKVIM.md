@@ -275,7 +275,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | SELE YÜKSEKLİĞİNİ AYARLA | — | — | Suite + link | planlı | [görsel](media/2026-12-21-story-0930.jpg) |
+| 09:30 | Story · ipucu | SELE YÜKSEKLİĞİNİ AYARLA | — | — | Suite + link | yayında | [görsel](media/2026-12-21-story-0930.jpg) |
 | 12:30 | Story · ürün | Arkadan geleni gör | [Bisiklet Ayna MTB [Siyah] [Takım]](https://nitrobisiklet.com/urun/bisiklet-ayna-mtb-siyah-takim/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-21-story-1230) | 200 ₺ | Suite + link | planlı | [görsel](media/2026-12-21-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Patikaya hazır | [Bisan Trail X 29" Dağ Bisikleti 1x8 Vites Koyu Mavi-Açık Mavi](https://nitrobisiklet.com/urun/bisan-trail-x-29-dag-bisikleti-1x8-vites-koyu-mavi-acik-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-21-post-1930) | 35.608,50 ₺ | API | planlı | [görsel](media/2026-12-21-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Patikaya hazır | [Bisan Trail X 29" Dağ Bisikleti 1x8 Vites Koyu Mavi-Açık Mavi](https://nitrobisiklet.com/urun/bisan-trail-x-29-dag-bisikleti-1x8-vites-koyu-mavi-acik-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-21-story-1930) | 35.608,50 ₺ | Suite + link | planlı | [görsel](media/2026-12-21-story-1930.jpg) |
