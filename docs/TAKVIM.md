@@ -285,7 +285,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · soru | Bugüne kadarki en uzun sürüşün kaç kilometreydi? | — | — | API | planlı | [görsel](media/2026-12-22-story-0930.jpg) |
+| 09:30 | Story · soru | Bugüne kadarki en uzun sürüşün kaç kilometreydi? | — | — | API | yayında | [görsel](media/2026-12-22-story-0930.jpg) |
 | 12:30 | Story · ürün | Küçük sürücüye büyük keyif | [Bisan Gazelle V Çocuk Bisikleti 3x6 Vites 20" Mor](https://nitrobisiklet.com/urun/bisan-gazelle-v-cocuk-bisikleti-3x6-vites-20-mor/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-22-story-1230) | 14.325 ₺ | Suite + link | planlı | [görsel](media/2026-12-22-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Uzamış zinciri değiştir | [SHIMANO Deore XT CN-HG93 Zincir 9S](https://nitrobisiklet.com/urun/shimano-deore-xt-cn-hg93-zincir-9s/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-22-post-1930) | 1.300 ₺ | API | planlı | [görsel](media/2026-12-22-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Uzamış zinciri değiştir | [SHIMANO Deore XT CN-HG93 Zincir 9S](https://nitrobisiklet.com/urun/shimano-deore-xt-cn-hg93-zincir-9s/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-22-story-1930) | 1.300 ₺ | Suite + link | planlı | [görsel](media/2026-12-22-story-1930.jpg) |
@@ -324,6 +324,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | KIŞIN ÇAMURLUK TAK | — | — | Suite + link | planlı | [görsel](media/2026-12-26-story-0930.jpg) |
+| 11:00 | Carousel · liste | 1.000 ₺ altı 4 hediye | [Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah +3](https://nitrobisiklet.com/magaza/?utm_source=instagram&utm_medium=social&utm_campaign=liste&utm_content=2026-12-26-post-1100) | — | API | planlı | [görsel](media/2026-12-26-post-1100-1.jpg) |
 | 11:00 | Story · ürün | Rotanı dağa çevir | [Bisan Athena HD 29" Dağ Bisikleti 3x7 Vites 19" (48cm) Kadro Siyah](https://nitrobisiklet.com/urun/bisan-athena-hd-29-dag-bisikleti-3x7-vites-19-48cm-kadro-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1100) | 18.295 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1100.jpg) |
 | 12:30 | Story · ürün | İşe, okula, sahile | [Bisan Smile 26" Şehir Bisikleti 1x7 Vites Pudra Pembe](https://nitrobisiklet.com/urun/bisan-smile-26-sehir-bisikleti-1x7-vites-pudra-pembe/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-26-story-1230) | 14.085 ₺ | Suite + link | planlı | [görsel](media/2026-12-26-story-1230.jpg) |
 
@@ -1151,6 +1152,33 @@ Neden NITRO?
 📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
 
 #köyceğiz #muğla #çocukbisikleti #bisikletsevenler #bisikletlehayat
+```
+
+### 2026-12-26 11:00 · 1.000 ₺ altı 4 hediye
+
+```
+Yılbaşı yaklaşıyor; bisiklet sevene işe yarar hediyeler burada.
+
+Hediye sürüşe mi yarasın, bisiklete mi?
+
+1. Procycle PC-250 Telefon Bölmeli Kadro Üstü Heybe Siyah · 756 ₺ · 🔍 “PC-250”
+2. Assize 528 Bisiklet Hız Göstergesi · 800 ₺ · 🔍 “Assize 528”
+3. Pedal M505 Siyah · 647,41 ₺ · 🔍 “M505”
+4. Elektrikli Bisiklet Çantası 17LT Siyah (Arka Bagaj Çantası) · 950 ₺ · 🔍 “17LT”
+
+Fiyatlar KDV dahildir.
+
+Neden NITRO?
+✔️ Köyceğiz içi aynı gün, ücretsiz teslimat
+✔️ Türkiye geneli kargo; 3.000 ₺ ve üzeri siparişte ücretsiz
+✔️ 14 gün içinde iade, iade kargosu bizden
+
+🛒 Nasıl alırım? Profildeki linke dokun: nitrobisiklet.com → 🔍 aramaya ürünün yanındaki terimi yaz.
+📤 Hediye arayan birine gönder.
+
+📍 NITRO Bisiklet · Köyceğiz / Muğla · bisiklet satış ve servis
+
+#köyceğiz #dalyan #yılbaşıhediyesi #hediyefikri #bisikletaksesuarı
 ```
 
 ### 2026-12-27 11:00 · Yükün bisiklette dursun
