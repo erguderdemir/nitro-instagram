@@ -296,7 +296,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Sürpriz kalem yok | — | — | Suite + link | yayında | [görsel](media/2026-12-23-story-0930.jpg) |
-| 12:30 | Story · ürün | Yokuşlar dert olmasın | [Bisan E-Folding F3 Katlanır Elektrikli Bisiklet 1x7 Vites Yeşil (Haki)](https://nitrobisiklet.com/urun/bisan-e-folding-f3-katlanir-elektrikli-bisiklet-1x7-vites-yesil-haki/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-23-story-1230) | 46.955 ₺ | Suite + link | planlı | [görsel](media/2026-12-23-story-1230.jpg) |
+| 12:30 | Story · ürün | Yokuşlar dert olmasın | [Bisan E-Folding F3 Katlanır Elektrikli Bisiklet 1x7 Vites Yeşil (Haki)](https://nitrobisiklet.com/urun/bisan-e-folding-f3-katlanir-elektrikli-bisiklet-1x7-vites-yesil-haki/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-23-story-1230) | 46.955 ₺ | Suite + link | yayında | [görsel](media/2026-12-23-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | ZİNCİRİNİ YANLIŞ MI YAĞLIYORSUN? | — | — | API | planlı | [görsel](media/2026-12-23-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | planlı | [görsel](media/2026-12-23-story-1930.jpg) |
 | 20:30 | Story · tanıtım | Yeni rehber akışta | — | — | Suite + link | iptal | [görsel](media/2026-12-23-story-2030.jpg) |
