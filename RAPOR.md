@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 23 Aralık 2026 Çarşamba 04:43 · Veri: 23 Aralık 2026 04:43
+Üretim: 23 Aralık 2026 Çarşamba 10:12 · Veri: 23 Aralık 2026 10:11
 
 ## Özet
 
@@ -9,9 +9,9 @@
 | Takipçi                                        | 2.741                  |
 | 7 günlük değişim                               | +16 (16 Aralık: 2.725) |
 | 30 günlük değişim                              | +76 (24 Kasım: 2.665)  |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story   |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story   |
 | Ort. beğeni / yorum · son 30 gün (27 gönderi)  | 9,8 / 0,1              |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 239,3 / 0,2 / 0,3      |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 239,8 / 0,2 / 0,3      |
 
 ## Haftalık KPI
 
@@ -44,7 +44,7 @@ Bu hafta: 14–20 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 7
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
+| Yayınlandı (published) |       7 |    20 |     27 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     7 |      7 |
@@ -62,7 +62,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih     | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | --------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    464 | 25 Kasım  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   27 |     18 |     0 |        1 |        1 |    277 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   2 |   27 |     18 |     0 |        1 |        1 |    283 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   3 |   27 |     19 |     1 |        0 |        1 |    312 | 1 Aralık  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    493 | 2 Aralık  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    251 | 30 Kasım  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
@@ -112,14 +112,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                        | Gönderi | Story |
 | -------------------------- | ------: | ----: |
-| 23 Aralık Çarşamba (bugün) |       1 |     3 |
+| 23 Aralık Çarşamba (bugün) |       1 |     2 |
 | 24 Aralık Perşembe         |       1 |     3 |
 | 25 Aralık Cuma             |       1 |     3 |
 | 26 Aralık Cumartesi        |       1 |     3 |
 | 27 Aralık Pazar            |       1 |     3 |
 | 28 Aralık Pazartesi        |       1 |     3 |
 | 29 Aralık Salı             |       1 |     3 |
-| **Toplam**                 |       7 |    21 |
+| **Toplam**                 |       7 |    20 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
