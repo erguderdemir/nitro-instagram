@@ -1,21 +1,11 @@
 {
- "updated": "2026-12-24T16:37:13+03:00",
+ "updated": "2026-12-24T19:11:39+03:00",
  "records": 179,
- "checked": 31,
+ "checked": 30,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
-  {
-   "id": "2026-12-24-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: bisan-all-trail-grx-400-gravel-56cm"
-  },
-  {
-   "id": "2026-12-24-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: bisan-all-trail-grx-400-gravel-56cm"
-  },
   {
    "id": "2026-12-29-story-1230",
    "code": "fiyat",
@@ -31,8 +21,8 @@
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 20,
-   "uyari": 4,
+   "kayit": 19,
+   "uyari": 2,
    "bilgi": 0
   },
   "kilitsiz": {
