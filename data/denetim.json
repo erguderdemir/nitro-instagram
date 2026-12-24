@@ -1,11 +1,26 @@
 {
- "updated": "2026-12-24T02:52:05+03:00",
+ "updated": "2026-12-24T04:45:41+03:00",
  "records": 179,
  "checked": 32,
  "files": true,
  "live": true,
  "findings": [],
  "suite_warnings": [
+  {
+   "id": "2026-12-24-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: bisan-all-trail-grx-400-gravel-56cm"
+  },
+  {
+   "id": "2026-12-24-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: bisan-all-trail-grx-400-gravel-56cm"
+  },
+  {
+   "id": "2026-12-29-story-1230",
+   "code": "fiyat",
+   "msg": "Bisan MTX 7400 29\" Jant Dağ Bisikleti: takvimde 36.300 ₺, sitede 35.990 ₺"
+  },
   {
    "id": "2026-12-26-story-1230",
    "code": "ritim",
@@ -17,7 +32,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 21,
-   "uyari": 1,
+   "uyari": 4,
    "bilgi": 0
   },
   "kilitsiz": {

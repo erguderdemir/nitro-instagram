@@ -10,7 +10,7 @@ Nasıl kullanılır: GBP → Güncelleme ekle. Metni kopyala, düğmeyi seç, ba
 Patikaya hazır
 Dağ bisikleti: hafta sonu rotanı çiz, gerisini bu bisiklete bırak.
 
-Bisan Trail X 29" Dağ Bisikleti 1x8 Vites Koyu Mavi-Açık Mavi · 35.608,50 ₺ (KDV dahil)
+Bisan Trail X 29" Dağ Bisikleti 1x8 Vites Koyu Mavi-Açık Mavi · 39.565 ₺ (KDV dahil)
 • Maşa: Alüminyum Süspansiyon 120 mm
 • Fren Sistemi: Shimano, BR-MT200 Hidrolik Disk
 • Arka Aktarıcı: Shimano Acera RD-M3020-8

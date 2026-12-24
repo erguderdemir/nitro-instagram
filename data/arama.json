@@ -239,11 +239,23 @@
   "ad": "Bisan All Trail Eco Sora Gravel Bisiklet 2x9 Vites 56cm",
   "t": "2026-11-25"
  },
- "bisan-all-trail-grx-400-gravel-56cm": {
-  "q": "Trail GRX",
+ "bisan-arrow-nex-5-26-elektrikli-dag-bisikleti-nexus-5-vites-38-1-cm-kadro": {
+  "q": "Nex-5",
   "n": 1,
-  "ad": "Bisan All Trail GRX 400 Gravel 56cm",
-  "t": "2026-11-25"
+  "ad": "Bisan Arrow Nex-5 26\" Elektrikli Dağ Bisikleti Nexus 5 Vites 38.1 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-arrow-nex-7-26-elektrikli-dag-bisikleti-nexus-7-vites-38-1-cm-kadro": {
+  "q": "Nex-7",
+  "n": 1,
+  "ad": "Bisan Arrow Nex-7 26\" Elektrikli Dağ Bisikleti Nexus 7 Vites 38.1 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-athena-hd-27-5-dag-bisikleti-3x7-vites-43-cm-kadro": {
+  "q": "NB-ATHENA-HD",
+  "n": 1,
+  "ad": "Bisan Athena HD 27.5\" Dağ Bisikleti 3x7 Vites 43 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-athena-hd-29-dag-bisikleti-3x7-vites-19-48cm-kadro-metalik-gri": {
   "q": "Kadro Metalik",
@@ -262,6 +274,12 @@
   "n": 1,
   "ad": "Bisan B-Bike 12\" Çocuk Bisikleti Metalik Pembe",
   "t": "2026-11-25"
+ },
+ "bisan-bold-10-2-29-dag-bisikleti-2x10-vites-43-cm-kadro": {
+  "q": "10.2",
+  "n": 1,
+  "ad": "Bisan Bold 10.2 29\" Dağ Bisikleti 2x10 Vites 43 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-bold-7-3-29-dag-bisikleti-3x7-vites-17-43cm-kadro-siyah": {
   "q": "bisanbold7.3",
@@ -293,6 +311,78 @@
   "ad": "Bisan Bold 8.3 29\" Dağ Bisikleti 3x8 Vites 17\" Kadro Siyah",
   "t": "2026-11-25"
  },
+ "bisan-bold-9-2-29-dag-bisikleti-2x9-vites-43-cm-kadro": {
+  "q": "Bold 9.2",
+  "n": 1,
+  "ad": "Bisan Bold 9.2 29\" Dağ Bisikleti 2x9 Vites 43 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-buffalo-v-24-20-cocuk-bisikleti-3x6-vites": {
+  "q": "Buffalo V 24\" / 20\"",
+  "n": 1,
+  "ad": "Bisan Buffalo V 24\" / 20\" Çocuk Bisikleti 3x6 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-buffalo-v-27-5-26-dag-bisikleti-3x7-vites": {
+  "q": "Buffalo V 27.5\" / 26\"",
+  "n": 1,
+  "ad": "Bisan Buffalo V 27.5\" / 26\" Dağ Bisikleti 3x7 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-comet-26-elektrikli-bisiklet-3x7-vites-48-cm-kadro": {
+  "q": "Bisan Comet",
+  "n": 1,
+  "ad": "Bisan Comet 26\" Elektrikli Bisiklet 3x7 Vites 48 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-cooper-2-1-20-cocuk-bisikleti-3x7-vites-25-cm-kadro": {
+  "q": "Cooper 2.1",
+  "n": 1,
+  "ad": "Bisan Cooper 2.1 20\" Çocuk Bisikleti 3x7 Vites 25 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-cooper-hd-24-cocuk-bisikleti-3x7-vites-30-cm-kadro": {
+  "q": "3x7 Vites 30 cm",
+  "n": 1,
+  "ad": "Bisan Cooper HD 24\" Çocuk Bisikleti 3x7 Vites 30 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-cooper-hd-26-dag-bisikleti-3x7-vites-35-cm-kadro": {
+  "q": "NB-COOPER-HD-D",
+  "n": 1,
+  "ad": "Bisan Cooper HD 26\" Dağ Bisikleti 3x7 Vites 35 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-cooper-md-26-dag-bisikleti-3x7-vites-35-cm-kadro": {
+  "q": "Cooper MD",
+  "n": 1,
+  "ad": "Bisan Cooper MD 26\" Dağ Bisikleti 3x7 Vites 35 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-cooper-v-24-20-cocuk-bisikleti-3x7-vites": {
+  "q": "Cooper V 24\" / 20\"",
+  "n": 1,
+  "ad": "Bisan Cooper V 24\" / 20\" Çocuk Bisikleti 3x7 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-crush-12-1-29-dag-bisikleti-1x12-vites-48-cm-kadro": {
+  "q": "12.1",
+  "n": 1,
+  "ad": "Bisan Crush 12.1 29\" Dağ Bisikleti 1x12 Vites 48 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-crush-9-2-29-dag-bisikleti-2x9-vites-52-cm-kadro": {
+  "q": "Crush 9.2",
+  "n": 1,
+  "ad": "Bisan Crush 9.2 29\" Dağ Bisikleti 2x9 Vites 52 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-dash-9-3-29-dag-bisikleti-3x9-vites-48-cm-kadro": {
+  "q": "Bisan Dash",
+  "n": 1,
+  "ad": "Bisan Dash 9.3 29\" Dağ Bisikleti 3x9 Vites 48 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-e-folding-f3-katlanir-elektrikli-bisiklet-1x7-vites-mat-siyah": {
   "q": "1x7 Vites Mat",
   "n": 1,
@@ -311,11 +401,35 @@
   "ad": "Bisan E-Folding F3 Katlanır Elektrikli Bisiklet 1x7 Vites Yeşil (Haki)",
   "t": "2026-11-25"
  },
+ "bisan-e-fx-3500-altus-20-katlanir-elektrikli-bisiklet-1x8-vites-32-cm-kadro": {
+  "q": "3500 Altus",
+  "n": 1,
+  "ad": "Bisan E-FX 3500 Altus 20\" Katlanır Elektrikli Bisiklet 1x8 Vites 32 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-e-fx-3600-6s-20-katlanir-elektrikli-bisiklet-1x6-vites-31-cm-kadro": {
+  "q": "3600-6S",
+  "n": 1,
+  "ad": "Bisan E-FX 3600-6S 20\" Katlanır Elektrikli Bisiklet 1x6 Vites 31 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-e-fx-3700-20-katlanir-elektrikli-bisiklet-1x8-vites-28-cm-kadro": {
+  "q": "3700",
+  "n": 1,
+  "ad": "Bisan E-FX 3700 20\" Katlanır Elektrikli Bisiklet 1x8 Vites 28 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-ella-20-cocuk-bisikleti-pembe": {
   "q": "Bisan Ella",
   "n": 1,
   "ad": "Bisan Ella 20\" Çocuk Bisikleti Pembe",
   "t": "2026-11-25"
+ },
+ "bisan-ella-20-cocuk-bisikleti-vitessiz-30-cm-kadro": {
+  "q": "NB-ELLA",
+  "n": 1,
+  "ad": "Bisan Ella 20\" Çocuk Bisikleti Vitessiz 30 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-envious-deore-29-elektrikli-dag-bisiklet-45cm-175": {
   "q": "Envious",
@@ -323,17 +437,29 @@
   "ad": "Bisan Envious Deore 29\" Elektrikli Dağ Bisiklet 45cm 17.5\"",
   "t": "2026-11-25"
  },
+ "bisan-floki-v-16-cocuk-bisikleti-vitessiz-26-cm-kadro": {
+  "q": "NB-FLOKI-V",
+  "n": 1,
+  "ad": "Bisan Floki V 16\" Çocuk Bisikleti Vitessiz 26 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-floki-v-20-cocuk-bisikleti-mavi": {
   "q": "Bisan Floki",
   "n": 1,
   "ad": "Bisan Floki V 20\" Çocuk Bisikleti Mavi",
   "t": "2026-11-25"
  },
- "bisan-florida-26-elektrikli-sehir-bisikleti-mercan-rengi": {
-  "q": "Florida",
+ "bisan-gazelle-v-20-cocuk-bisikleti-3x6-vites-28-cm-kadro": {
+  "q": "3x6 Vites 28",
   "n": 1,
-  "ad": "Bisan Florida 26\" Elektrikli Şehir Bisikleti Mercan Rengi",
-  "t": "2026-11-25"
+  "ad": "Bisan Gazelle V 20\" Çocuk Bisikleti 3x6 Vites 28 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-gazelle-v-27-5-26-dag-bisikleti-3x7-vites": {
+  "q": "Gazelle V 27.5\" / 26\"",
+  "n": 1,
+  "ad": "Bisan Gazelle V 27.5\" / 26\" Dağ Bisikleti 3x7 Vites",
+  "t": "2026-12-24"
  },
  "bisan-gazelle-v-cocuk-bisikleti-3x6-vites-20-mor": {
   "q": "Gazelle",
@@ -347,17 +473,47 @@
   "ad": "Bisan Hardtrail 29\" Dağ Bisikleti 1x8 Vites 17\" Kadro Siyah-Gri",
   "t": "2026-11-25"
  },
+ "bisan-kdx-2500-md-20-cocuk-bisikleti-3x7-vites-28-cm-kadro": {
+  "q": "2500",
+  "n": 1,
+  "ad": "Bisan KDX 2500 MD 20\" Çocuk Bisikleti 3x7 Vites 28 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-kdx-2800-v-24-cocuk-bisikleti-3x7-vites-sari": {
   "q": "2800",
   "n": 1,
   "ad": "Bisan KDX 2800 V 24\" Çocuk Bisikleti 3x7 Vites Sarı",
   "t": "2026-11-25"
  },
- "bisan-moon-700c-elektrikli-sehir-bisikleti": {
-  "q": "Bisan Moon",
+ "bisan-leon-md-26-dag-bisikleti-3x7-vites-48-cm-kadro": {
+  "q": "Leon MD",
   "n": 1,
-  "ad": "Bisan Moon 700C Elektrikli Şehir Bisikleti",
-  "t": "2026-11-25"
+  "ad": "Bisan Leon MD 26\" Dağ Bisikleti 3x7 Vites 48 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-leon-v-26-dag-bisikleti-3x7-vites-48-cm-kadro": {
+  "q": "NB-LEON-V",
+  "n": 1,
+  "ad": "Bisan Leon V 26\" Dağ Bisikleti 3x7 Vites 48 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-lily-v-20-16-cocuk-bisikleti-vitessiz": {
+  "q": "Bisan Lily",
+  "n": 1,
+  "ad": "Bisan Lily V 20\" / 16\" Çocuk Bisikleti Vitessiz",
+  "t": "2026-12-24"
+ },
+ "bisan-lotus-26-24-sehir-bisikleti-3x7-vites": {
+  "q": "Bisan Lotus",
+  "n": 1,
+  "ad": "Bisan Lotus 26\" / 24\" Şehir Bisikleti 3x7 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-maggie-16-cocuk-bisikleti-vitessiz-26-cm-kadro": {
+  "q": "Maggie",
+  "n": 1,
+  "ad": "Bisan Maggie 16\" Çocuk Bisikleti Vitessiz 26 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-mtx-7200-27-5-dag-bisikleti-3x8-vites-17-43cm-kadro-siyah-mavi": {
   "q": "Kadro Siyah-Mavi",
@@ -383,6 +539,12 @@
   "ad": "Bisan MTX 7200 29\" Dağ Bisikleti 3x8 Vites Mat Siyah-Yeşil",
   "t": "2026-11-25"
  },
+ "bisan-mtx-7300-26-dag-bisikleti-3x8-vites-43-cm-kadro": {
+  "q": "7300",
+  "n": 1,
+  "ad": "Bisan MTX 7300 26\" Dağ Bisikleti 3x8 Vites 43 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-mtx-7400-29-jant-dag-bisikleti": {
   "q": "7400",
   "n": 1,
@@ -395,17 +557,41 @@
   "ad": "Bisan MTX 7500 Cues 27.5\" Dağ Bisikleti 2x10 Vites 17\" (43cm) Kadro",
   "t": "2026-11-25"
  },
- "bisan-mtx-7500-cues-29-dag-bisikleti-2x10-vites-19-48cm-kadro": {
-  "q": "BSN-89631292",
+ "bisan-odin-deore-29-elektrikli-dag-bisikleti-1x12-vites": {
+  "q": "Bisan Odin",
   "n": 1,
-  "ad": "Bisan MTX 7500 Cues 29\" Dağ Bisikleti 2x10 Vites 19\" (48cm) Kadro",
-  "t": "2026-11-25"
+  "ad": "Bisan Odin Deore 29\" Elektrikli Dağ Bisikleti 1x12 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-prime-3-20-katlanir-elektrikli-bisiklet-1x7-vites-32-cm-kadro": {
+  "q": "Prime/3",
+  "n": 1,
+  "ad": "Bisan Prime/3 20\" Katlanır Elektrikli Bisiklet 1x7 Vites 32 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-python-deore-29-elektrikli-dag-bisikleti-1x12-vites-17-43cm-kadro": {
   "q": "Python",
   "n": 1,
   "ad": "Bisan Python Deore 29\" Elektrikli Dağ Bisikleti 1x12 Vites 17\" (43cm) Kadro",
   "t": "2026-11-25"
+ },
+ "bisan-ranger-26-24-dag-bisikleti-3x7-vites": {
+  "q": "Ranger",
+  "n": 1,
+  "ad": "Bisan Ranger 26\" / 24\" Dağ Bisikleti 3x7 Vites",
+  "t": "2026-12-24"
+ },
+ "bisan-roadstar-classic-lady-26-hizmet-bisikleti-vitessiz-57-cm-kadro": {
+  "q": "Roadstar Classic",
+  "n": 1,
+  "ad": "Bisan Roadstar Classic Lady 26\" Hizmet Bisikleti Vitessiz 57 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-roadstar-gl-26-hizmet-bisikleti-vitessiz-58-cm-kadro": {
+  "q": "Roadstar GL",
+  "n": 1,
+  "ad": "Bisan Roadstar GL 26\" Hizmet Bisikleti Vitessiz 58 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-smile-26-sehir-bisikleti-1x7-vites-pudra-pembe": {
   "q": "Vites Pudra",
@@ -418,6 +604,18 @@
   "n": 1,
   "ad": "Bisan Smile 28\" Şehir Bisikleti 1x7 Vites Sarı",
   "t": "2026-11-25"
+ },
+ "bisan-sorrento-s-16-cocuk-bisikleti-vitessiz-26-cm-kadro": {
+  "q": "NB-SORRENTO-S-16",
+  "n": 1,
+  "ad": "Bisan Sorrento S 16\" Çocuk Bisikleti Vitessiz 26 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-sorrento-s-20-cocuk-bisikleti-vitessiz-30-cm-kadro": {
+  "q": "NB-SORRENTO-S-20",
+  "n": 1,
+  "ad": "Bisan Sorrento S 20\" Çocuk Bisikleti Vitessiz 30 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-sorrento-s-24-sehir-bisikleti-1x7-vites-36cm-krem-gold": {
   "q": "36cm",
@@ -479,11 +677,29 @@
   "ad": "Bisan Spark 20\" Çocuk Bisikleti Mat Siyah-Mavi",
   "t": "2026-11-25"
  },
+ "bisan-spark-20-cocuk-bisikleti-vitessiz-30-cm-kadro": {
+  "q": "NB-SPARK",
+  "n": 1,
+  "ad": "Bisan Spark 20\" Çocuk Bisikleti Vitessiz 30 cm Kadro",
+  "t": "2026-12-24"
+ },
  "bisan-trail-x-29-dag-bisikleti-1x8-vites-koyu-mavi-acik-mavi": {
   "q": "Mavi-Açık",
   "n": 1,
   "ad": "Bisan Trail X 29\" Dağ Bisikleti 1x8 Vites Koyu Mavi-Açık Mavi",
   "t": "2026-11-25"
+ },
+ "bisan-trx-8100-28-trekking-bisikleti-3x7-vites-46-cm-kadro": {
+  "q": "Trekking Bisikleti 3x7 Vites 46",
+  "n": 1,
+  "ad": "Bisan TRX 8100 28\" Trekking Bisikleti 3x7 Vites 46 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "bisan-trx-8100-city-28-sehir-bisikleti-3x7-vites-46-cm-kadro": {
+  "q": "8100 City",
+  "n": 1,
+  "ad": "Bisan TRX 8100 City 28\" Şehir Bisikleti 3x7 Vites 46 cm Kadro",
+  "t": "2026-12-24"
  },
  "bisan-trx-8200-trekking-bisikleti-3x7-vites-45cm-acik-metalik-gri": {
   "q": "8200",
@@ -635,12 +851,6 @@
   "ad": "ÇAMURLUK SETİ 700C, 26\" UYUMLU MG-C17 2502505700",
   "t": "2026-11-25"
  },
- "carraro-bandit-dirt-jump-bisiklet": {
-  "q": "Bandit",
-  "n": 1,
-  "ad": "Carraro Bandit Dirt Jump Bisiklet",
-  "t": "2026-11-25"
- },
  "carraro-crx-921-21-v-hd-29-mat-bronz-kahverengi-44cm": {
   "q": "Bronz-Kahverengi",
   "n": 1,
@@ -653,11 +863,29 @@
   "ad": "Carraro CRX 921 29\" Jant 21 Vites Hidrolik Disk Dağ Bisikleti 40cm (S) Metalik Lacivert-Gümüş",
   "t": "2026-11-25"
  },
- "carraro-gravel-g0-28-16-v-md-mat-mavi-neon-sari": {
-  "q": "16-V",
+ "carraro-e-sportive-x-28-elektrikli-bisiklet-1x10-vites-56-cm-kadro": {
+  "q": "e-Sportive",
   "n": 1,
-  "ad": "Carraro GRAVEL G0 28\" 16-V MD Mat mavi, Neon Sarı",
-  "t": "2026-11-25"
+  "ad": "Carraro e-Sportive X 28\" Elektrikli Bisiklet 1x10 Vites 56 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "carraro-elorry-2-1-26-elektrikli-yuk-bisikleti-1x7-vites-40-6-cm-kadro": {
+  "q": "eLorry",
+  "n": 1,
+  "ad": "Carraro eLorry 2.1 26\" Elektrikli Yük Bisikleti 1x7 Vites 40.6 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "carraro-epack-2-1-24-3-tekerlekli-elektrikli-bisiklet-nexus-3-vites-41-cm-kadro": {
+  "q": "Tekerlekli",
+  "n": 1,
+  "ad": "Carraro ePack 2.1 24\" 3 Tekerlekli Elektrikli Bisiklet Nexus 3 Vites 41 cm Kadro",
+  "t": "2026-12-24"
+ },
+ "carraro-kifuka-e7-29-elektrikli-dag-bisikleti-1x12-vites-47-cm-kadro": {
+  "q": "Kifuka",
+  "n": 1,
+  "ad": "Carraro Kifuka E7 29\" Elektrikli Dağ Bisikleti 1x12 Vites 47 cm Kadro",
+  "t": "2026-12-24"
  },
  "carraro-rave-bmx-20-1-v-vb-mat-mor": {
   "q": "Carraro RAVE",
