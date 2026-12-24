@@ -762,11 +762,21 @@
    "permalink": "https://www.instagram.com/p/DhN6VgxCQA9/",
    "likes": 11,
    "comments": 0,
-   "reach": 270,
+   "reach": 283,
    "saved": 0,
    "shares": 0,
-   "views": 709,
-   "checked": "2026-12-24T10:23:44+03:00"
+   "views": 731,
+   "checked": "2026-12-24T20:11:36+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-24T20:11:36+03:00",
+    "likes": 11,
+    "comments": 0,
+    "reach": 283,
+    "saved": 0,
+    "shares": 0,
+    "views": 731
+   }
   },
   "2026-12-22-post-1930": {
    "media_id": "17923014681522121",
@@ -1210,15 +1220,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4059027640299122651",
    "media_type": "IMAGE",
    "yayin": "2026-12-24T09:30:24+03:00",
-   "reach": 59,
-   "views": 73,
+   "reach": 79,
+   "views": 94,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 66,
-   "checked": "2026-12-24T16:37:14+03:00",
+   "navigation": 86,
+   "checked": "2026-12-24T20:11:38+03:00",
    "takvim_id": "2026-12-24-story-0930",
    "eslesme": {
     "zaman": "2026-12-24T10:23:41+03:00",
@@ -1525,15 +1535,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4059118196809366064",
    "media_type": "IMAGE",
    "yayin": "2026-12-24T12:30:19+03:00",
-   "reach": 43,
-   "views": 54,
+   "reach": 63,
+   "views": 75,
    "replies": 0,
    "shares": 0,
    "total_interactions": 1,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 48,
-   "checked": "2026-12-24T16:37:14+03:00",
+   "navigation": 68,
+   "checked": "2026-12-24T20:11:38+03:00",
    "takvim_id": "2026-12-24-story-1230",
    "eslesme": {
     "zaman": "2026-12-24T16:37:14+03:00",
@@ -1779,7 +1789,16 @@
    "eslesme": {
     "zaman": "2026-12-24T19:30:36+03:00",
     "fark_sn": 25
-   }
+   },
+   "reach": 11,
+   "views": 20,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 15,
+   "checked": "2026-12-24T20:11:38+03:00"
   },
   "18103351538208509": {
    "media_id": "18103351538208509",
