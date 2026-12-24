@@ -8602,10 +8602,13 @@
   "media_link": "media/2026-12-24-story-0930-link.jpg",
   "ref": "ipucu:d72377fb",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "aa443f5b6480",
   "ver": "d7889f16e8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-24T09:30:00+03:00"
  },
  {
   "schema": 2,
