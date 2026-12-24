@@ -1210,15 +1210,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4059027640299122651",
    "media_type": "IMAGE",
    "yayin": "2026-12-24T09:30:24+03:00",
-   "reach": 33,
-   "views": 41,
+   "reach": 59,
+   "views": 73,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 36,
-   "checked": "2026-12-24T12:11:48+03:00",
+   "navigation": 66,
+   "checked": "2026-12-24T16:37:14+03:00",
    "takvim_id": "2026-12-24-story-0930",
    "eslesme": {
     "zaman": "2026-12-24T10:23:41+03:00",
@@ -1520,6 +1520,26 @@
    "navigation": 191,
    "checked": "2026-12-04T12:11:32+03:00"
   },
+  "18080366138777401": {
+   "media_id": "18080366138777401",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4059118196809366064",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-24T12:30:19+03:00",
+   "reach": 43,
+   "views": 54,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 48,
+   "checked": "2026-12-24T16:37:14+03:00",
+   "takvim_id": "2026-12-24-story-1230",
+   "eslesme": {
+    "zaman": "2026-12-24T16:37:14+03:00",
+    "fark_sn": 19
+   }
+  },
   "18082750496436330": {
    "media_id": "18082750496436330",
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4047008387964622139",
@@ -1775,15 +1795,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4058623296653007464",
    "media_type": "VIDEO",
    "yayin": "2026-12-23T20:06:58+03:00",
-   "reach": 224,
-   "views": 319,
+   "reach": 245,
+   "views": 346,
    "replies": 1,
    "shares": 1,
    "total_interactions": 10,
    "follows": 0,
    "profile_visits": 2,
-   "navigation": 99,
-   "checked": "2026-12-24T12:11:48+03:00"
+   "navigation": 105,
+   "checked": "2026-12-24T16:37:14+03:00"
   },
   "18107980100373747": {
    "media_id": "18107980100373747",
@@ -1895,15 +1915,15 @@
     "zaman": "2026-12-23T19:30:49+03:00",
     "fark_sn": 19
    },
-   "reach": 93,
-   "views": 116,
+   "reach": 106,
+   "views": 132,
    "replies": 0,
    "shares": 0,
    "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 109,
-   "checked": "2026-12-24T12:11:48+03:00"
+   "navigation": 124,
+   "checked": "2026-12-24T16:37:14+03:00"
   },
   "18118857131127394": {
    "media_id": "18118857131127394",
