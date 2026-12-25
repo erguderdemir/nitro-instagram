@@ -1,4 +1,4 @@
-# Grup metinleri · 21–27 Aralık 2026 (2026-W52)
+# Grup metinleri · 28 Aralık – 3 Ocak 2027 (2026-W53)
 
 Kaynak: `data/site.json` (site taraması 2026-11-24) ve `data/products.json`. Hiçbir şey otomatik gönderilmez.
 
@@ -7,16 +7,16 @@ Yalnız grup kuralları izin veriyorsa, gerekiyorsa yöneticiye sorarak ve elle 
 ## WhatsApp grubu (Köyceğiz Bisiklet Turları)
 
 ```text
-Zincirini yanlış mı yağlıyorsun?
-Bisiklet zincir bakımı: zinciri yağlamak, üzerine yağ dökmek demek değil.
+Lastiğine kaç bar hava basmalısın?
+Lastik basıncı parmakla sıkarak ölçülmez.
 
-1. Sil ve Temizle
-2. Doğru Yere Damlat
-3. Fazlasını Al
-4. Havaya Göre Yağ Seç
-5. Uzamayı Ölçtür
+1. Önce Lastik Yanağını Oku
+2. Dağ Bisikleti
+3. Şehir ve Tur Bisikleti
+4. Yol Bisikleti
+5. Az da Fazla da Zarar
 
-Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-23-post-1930
+Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-30-post-1930
 ```
 
 ## Facebook yerel grup
@@ -33,16 +33,16 @@ Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:3
 https://nitrobisiklet.com/?utm_source=facebook&utm_medium=group&utm_campaign=fb-grup
 
 Bu haftanın ipucu:
-Zincirini yanlış mı yağlıyorsun?
-Bisiklet zincir bakımı: zinciri yağlamak, üzerine yağ dökmek demek değil.
+Lastiğine kaç bar hava basmalısın?
+Lastik basıncı parmakla sıkarak ölçülmez.
 
-1. Sil ve Temizle
-2. Doğru Yere Damlat
-3. Fazlasını Al
-4. Havaya Göre Yağ Seç
-5. Uzamayı Ölçtür
+1. Önce Lastik Yanağını Oku
+2. Dağ Bisikleti
+3. Şehir ve Tur Bisikleti
+4. Yol Bisikleti
+5. Az da Fazla da Zarar
 
-Ayrıntı: https://nitrobisiklet.com/servis/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-23-post-1930
+Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-30-post-1930
 ```
 
 Topluluk grubu bağlantısı (site.json): https://chat.whatsapp.com/DqAb4SrvnhU4sbZlWtuhMz
