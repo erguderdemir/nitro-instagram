@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 25 Aralık 2026 Cuma 04:44 · Veri: 25 Aralık 2026 04:44
+Üretim: 25 Aralık 2026 Cuma 10:39 · Veri: 25 Aralık 2026 10:39
 
 ## Özet
 
@@ -9,10 +9,10 @@
 | Takipçi                                        | 2.740                  |
 | 7 günlük değişim                               | +11 (18 Aralık: 2.729) |
 | 30 günlük değişim                              | +75 (25 Kasım: 2.665)  |
-| Son 7 günde yayınlanan                         | 7 gönderi · 21 story   |
+| Son 7 günde yayınlanan                         | 7 gönderi · 20 story   |
 | Ort. beğeni / yorum · son 30 gün (28 gönderi)  | 9,8 / 0,1              |
 | Ort. beğeni / yorum · tümü (29 gönderi)        | 9,9 / 0,1              |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 237,4 / 0,2 / 0,3      |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 238,0 / 0,2 / 0,3      |
 
 ## Haftalık KPI
 
@@ -37,7 +37,7 @@ Bu hafta: 14–20 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 7
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
 - Hesap insights (API, bu hafta): erişim 10.650 · profile_links_taps 1 · profil görüntüleme 167.
-- Suite story eşlemesi: saati geçmiş 76 Suite story'sinin **76** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
+- Suite story eşlemesi: saati geçmiş 77 Suite story'sinin **77** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
 
@@ -45,7 +45,7 @@ Bu hafta: 14–20 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 7
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       7 |    21 |     28 |
+| Yayınlandı (published) |       7 |    20 |     27 |
 | Kaçırıldı (missed)     |       0 |     0 |      0 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     6 |      6 |
@@ -63,7 +63,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih     | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | --------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    468 | 25 Kasım  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   27 |     18 |     0 |        1 |        1 |    300 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   2 |   28 |     19 |     0 |        1 |        1 |    302 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   3 |   27 |     19 |     1 |        0 |        1 |    313 | 1 Aralık  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    494 | 2 Aralık  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    252 | 30 Kasım  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
@@ -78,14 +78,14 @@ Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü
 
 | Tema  | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| İpucu |       4 |      28,2 |        17,2 |        0,2 |           +%126 |             1,00 |
-| Ürün  |      21 |      10,6 |         9,1 |        0,0 |            -%15 |             0,43 |
+| İpucu |       4 |      28,5 |        17,5 |        0,2 |           +%128 |             1,00 |
+| Ürün  |      21 |      10,6 |         9,1 |        0,0 |            -%15 |             0,42 |
 | Liste |       4 |       6,5 |         6,5 |        0,0 |            -%48 |             0,26 |
 
 | Saat        | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| 19:00–19:59 |      21 |      14,4 |        10,9 |        0,1 |            +%16 |             0,58 |
-| 11:00–11:59 |       8 |       7,4 |         7,4 |        0,0 |            -%41 |             0,30 |
+| 19:00–19:59 |      21 |      14,5 |        10,9 |        0,1 |            +%16 |             0,58 |
+| 11:00–11:59 |       8 |       7,4 |         7,4 |        0,0 |            -%41 |             0,29 |
 
 Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından farkı. Planlayıcı puanı (0–1) en az 2 gönderisi olan gruplara, toplam en az 6 gönderi varken yazılır; 0,50 ortalama demektir.
 
@@ -113,14 +113,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                    | Gönderi | Story |
 | ---------------------- | ------: | ----: |
-| 25 Aralık Cuma (bugün) |       1 |     3 |
+| 25 Aralık Cuma (bugün) |       1 |     2 |
 | 26 Aralık Cumartesi    |       1 |     3 |
 | 27 Aralık Pazar        |       1 |     3 |
 | 28 Aralık Pazartesi    |       1 |     3 |
 | 29 Aralık Salı         |       1 |     3 |
 | 30 Aralık Çarşamba     |       1 |     3 |
 | 31 Aralık Perşembe     |       1 |     3 |
-| **Toplam**             |       7 |    21 |
+| **Toplam**             |       7 |    20 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
@@ -137,7 +137,7 @@ Kasım 2026 · hesaba giren 7 gönderi · hücre: ortalama puan (n)
 
 ## Öneriler
 
-- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %126 üzerinde (4 gönderi); en düşüğü “Liste” teması (%48 altında, 4 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
+- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %128 üzerinde (4 gönderi); en düşüğü “Liste” teması (%48 altında, 4 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
 - En çok yorum alan konu: “İpucu” teması (gönderi başına 0,2 yorum; genel ortalama 0,1; 4 gönderi).
 - 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %96 daha fazla etkileşim aldı (21 ve 8 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
 

@@ -8823,10 +8823,13 @@
   "media_link": "media/2026-12-25-story-0930-link.jpg",
   "ref": "marka:4",
   "rule": "marka",
-  "status": "planned",
+  "status": "published",
   "fp": "2a4b57f1eb61",
   "ver": "900a54128f",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-25T09:30:00+03:00"
  },
  {
   "schema": 2,
