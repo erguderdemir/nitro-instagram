@@ -8881,10 +8881,13 @@
   "media_link": "media/2026-12-25-story-1230-link.jpg",
   "ref": "",
   "rule": "kaset",
-  "status": "planned",
+  "status": "published",
   "fp": "1c27777ae034",
   "ver": "900a54128f",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-25T12:30:00+03:00"
  },
  {
   "schema": 2,
