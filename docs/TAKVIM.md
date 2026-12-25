@@ -316,8 +316,8 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · marka | İçin rahat olsun | — | — | Suite + link | yayında | [görsel](media/2026-12-25-story-0930.jpg) |
 | 12:30 | Story · ürün | Vitesler pürüzsüz geçsin | [Shimano Acera CS-HG41-7 7 Vites 11-28T Kaset Dişli](https://nitrobisiklet.com/urun/shimano-acera-cs-hg41-7-7-vites-11-28t-kaset-disli/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1230) | 1.034,10 ₺ | Suite + link | yayında | [görsel](media/2026-12-25-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-25-post-1930) | 8.290 ₺ | API | planlı | [görsel](media/2026-12-25-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1930) | 8.290 ₺ | Suite + link | planlı | [görsel](media/2026-12-25-story-1930.jpg) |
+| 19:30 | Carousel · ürün | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-25-post-1930) | 8.290 ₺ | API | yayında | [görsel](media/2026-12-25-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Çocuğunun yeni bisikleti | [Bisan Spark 20" Çocuk Bisikleti Mat Siyah-Mavi](https://nitrobisiklet.com/urun/bisan-spark-20-cocuk-bisikleti-mat-siyah-mavi/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-25-story-1930) | 8.290 ₺ | Suite + link | yayında | [görsel](media/2026-12-25-story-1930.jpg) |
 
 ## 26.12.2026 Cumartesi
 
