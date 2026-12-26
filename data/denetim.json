@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T15:45:38+03:00",
+ "updated": "2026-12-26T20:52:06+03:00",
  "records": 179,
- "checked": 23,
+ "checked": 20,
  "files": true,
  "live": true,
  "findings": [],
@@ -10,23 +10,18 @@
    "id": "2026-12-29-story-1230",
    "code": "fiyat",
    "msg": "Bisan MTX 7400 29\" Jant Dağ Bisikleti: takvimde 36.300 ₺, sitede 35.990 ₺"
-  },
-  {
-   "id": "2026-12-26-story-1230",
-   "code": "ritim",
-   "msg": "aynı gün birden çok 'Günün ürünü'"
   }
  ],
  "kilitli_bilgi": [],
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 14,
-   "uyari": 2,
+   "kayit": 12,
+   "uyari": 1,
    "bilgi": 0
   },
   "kilitsiz": {
-   "kayit": 9,
+   "kayit": 8,
    "bulgu": 0,
    "caption": 0,
    "yenilenecek": 0
