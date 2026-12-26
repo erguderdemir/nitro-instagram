@@ -9047,10 +9047,13 @@
   "media_link": "media/2026-12-26-story-0930-link.jpg",
   "ref": "ipucu:de1344d0",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "ae40b950da1c",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-26T09:30:00+03:00"
  },
  {
   "schema": 2,
