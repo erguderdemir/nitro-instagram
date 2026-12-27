@@ -333,9 +333,9 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | Köyceğiz çevresinde en sevdiğin rota hangisi? | — | — | API | yayında | [görsel](media/2026-12-27-story-0930.jpg) |
-| 11:00 | Carousel · ürün | Yükün bisiklette dursun | [Procycle PC-550 Sele Altı Mega Heybe 12 lt Siyah](https://nitrobisiklet.com/urun/procycle-pc-550-sele-alti-mega-heybe-12-lt-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-27-post-1100) | 1.615,50 ₺ | API | planlı | [görsel](media/2026-12-27-post-1100-1.jpg) |
-| 11:00 | Story · tanıtım | Yükün bisiklette dursun | [Procycle PC-550 Sele Altı Mega Heybe 12 lt Siyah](https://nitrobisiklet.com/urun/procycle-pc-550-sele-alti-mega-heybe-12-lt-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-27-story-1100) | 1.615,50 ₺ | Suite + link | planlı | [görsel](media/2026-12-27-story-1100.jpg) |
-| 12:30 | Story · ürün | Rotan gözünün önünde | [OEM NITRO Alüminyum Bisiklet Telefon Tutucu](https://nitrobisiklet.com/urun/oem-nitro-aluminyum-bisiklet-telefon-tutucu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-27-story-1230) | 450 ₺ | Suite + link | planlı | [görsel](media/2026-12-27-story-1230.jpg) |
+| 11:00 | Carousel · ürün | Yükün bisiklette dursun | [Procycle PC-550 Sele Altı Mega Heybe 12 lt Siyah](https://nitrobisiklet.com/urun/procycle-pc-550-sele-alti-mega-heybe-12-lt-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-27-post-1100) | 1.615,50 ₺ | API | kaçtı | [görsel](media/2026-12-27-post-1100-1.jpg) |
+| 11:00 | Story · tanıtım | Yükün bisiklette dursun | [Procycle PC-550 Sele Altı Mega Heybe 12 lt Siyah](https://nitrobisiklet.com/urun/procycle-pc-550-sele-alti-mega-heybe-12-lt-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-27-story-1100) | 1.615,50 ₺ | Suite + link | yayında | [görsel](media/2026-12-27-story-1100.jpg) |
+| 12:30 | Story · ürün | Rotan gözünün önünde | [OEM NITRO Alüminyum Bisiklet Telefon Tutucu](https://nitrobisiklet.com/urun/oem-nitro-aluminyum-bisiklet-telefon-tutucu/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-27-story-1230) | 450 ₺ | Suite + link | yayında | [görsel](media/2026-12-27-story-1230.jpg) |
 
 ## 28.12.2026 Pazartesi
 

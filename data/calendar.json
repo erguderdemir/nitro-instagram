@@ -9369,7 +9369,7 @@
   "media_link": "",
   "ref": "",
   "rule": "canta",
-  "status": "planned",
+  "status": "missed",
   "fp": "984065c5f0b2",
   "ver": "19fcfdaed8"
  },
@@ -9423,10 +9423,13 @@
   "media_link": "media/2026-12-27-story-1100-link.jpg",
   "ref": "2026-12-27-post-1100",
   "rule": "canta",
-  "status": "planned",
+  "status": "published",
   "fp": "f62bd9d66b3b",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-27T11:00:00+03:00"
  },
  {
   "schema": 2,
@@ -9478,10 +9481,13 @@
   "media_link": "media/2026-12-27-story-1230-link.jpg",
   "ref": "",
   "rule": "telefon_tutucu",
-  "status": "planned",
+  "status": "published",
   "fp": "1d32372b22c1",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-27T12:30:00+03:00"
  },
  {
   "schema": 2,
