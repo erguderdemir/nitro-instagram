@@ -9518,9 +9518,16 @@
   "media_link": "",
   "ref": "ipucu:813a0136",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "1534190e16d9",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18202530904385813",
+  "via": "api",
+  "error": "",
+  "media_id": "18003401628113218",
+  "permalink": "https://www.instagram.com/stories/nitrobisiklet/4061926591240120349",
+  "published_at": "2026-12-28T09:30:12+03:00"
  },
  {
   "schema": 2,

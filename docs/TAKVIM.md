@@ -341,7 +341,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
-| 09:30 | Story · ipucu | KAT KAT GİYİN | — | — | API | planlı | [görsel](media/2026-12-28-story-0930.jpg) |
+| 09:30 | Story · ipucu | KAT KAT GİYİN | — | — | API | yayında | [görsel](media/2026-12-28-story-0930.jpg) |
 | 12:30 | Story · ürün | Elektrik desteğiyle sür | [Bisan Python Deore 29" Elektrikli Dağ Bisikleti 1x12 Vites 17" (43cm) Kadro](https://nitrobisiklet.com/urun/bisan-python-deore-29-elektrikli-dag-bisikleti-1x12-vites-17-43cm-kadro/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-28-story-1230) | 232.445 ₺ | Suite + link | planlı | [görsel](media/2026-12-28-story-1230.jpg) |
 | 19:30 | Carousel · ürün | Elden geçti, yola hazır | [Salcano Ng650 26” Dağ Bisikleti](https://nitrobisiklet.com/urun/salcano-ng650-26-dag-bisikleti/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-28-post-1930) | 5.500 ₺ | API | planlı | [görsel](media/2026-12-28-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Elden geçti, yola hazır | [Salcano Ng650 26” Dağ Bisikleti](https://nitrobisiklet.com/urun/salcano-ng650-26-dag-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-28-story-1930) | 5.500 ₺ | Suite + link | planlı | [görsel](media/2026-12-28-story-1930.jpg) |
