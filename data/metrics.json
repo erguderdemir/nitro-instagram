@@ -866,11 +866,21 @@
    "permalink": "https://www.instagram.com/p/DhYNf2TpVeG/",
    "likes": 4,
    "comments": 0,
-   "reach": 108,
+   "reach": 113,
    "saved": 0,
    "shares": 0,
-   "views": 367,
-   "checked": "2026-12-28T11:02:03+03:00"
+   "views": 378,
+   "checked": "2026-12-28T19:30:51+03:00",
+   "dondurulmus": {
+    "saat": 72,
+    "zaman": "2026-12-28T19:30:51+03:00",
+    "likes": 4,
+    "comments": 0,
+    "reach": 113,
+    "saved": 0,
+    "shares": 0,
+    "views": 378
+   }
   }
  },
  "insights": true,
@@ -2470,6 +2480,17 @@
    "eslesme": {
     "zaman": "2026-12-05T18:27:22+03:00",
     "fark_sn": 26
+   }
+  },
+  "18126401669606744": {
+   "media_id": "18126401669606744",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4062228811456973789",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-28T19:30:33+03:00",
+   "takvim_id": "2026-12-28-story-1930",
+   "eslesme": {
+    "zaman": "2026-12-28T19:30:52+03:00",
+    "fark_sn": 33
    }
   },
   "18126891043898927": {
