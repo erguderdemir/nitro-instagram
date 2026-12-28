@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 28 Aralık 2026 Pazartesi 04:44 · Veri: 28 Aralık 2026 04:44
+Üretim: 28 Aralık 2026 Pazartesi 11:02 · Veri: 28 Aralık 2026 11:02
 
 ## Özet
 
@@ -10,9 +10,9 @@
 | 7 günlük değişim                               | -6 (21 Aralık: 2.741) |
 | 30 günlük değişim                              | +56 (28 Kasım: 2.679) |
 | Son 7 günde yayınlanan                         | 5 gönderi · 21 story  |
-| Ort. beğeni / yorum · son 30 gün (28 gönderi)  | 8,9 / 0,1             |
+| Ort. beğeni / yorum · son 30 gün (27 gönderi)  | 8,8 / 0,1             |
 | Ort. beğeni / yorum · tümü (32 gönderi)        | 9,7 / 0,1             |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 227,7 / 0,1 / 0,2     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 227,1 / 0,1 / 0,3     |
 
 ## Haftalık KPI
 
@@ -36,7 +36,7 @@ Bu hafta: 21–27 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 1
 | Koşullu: Merchant'ta onaylı ürün                                       | uygunluk doğrulandı mı         | veri yok          | veri yok       | Merchant Center → manuel.json      | veri yok |
 
 - Baz (suite_insights.json, 28 Ekim–24 Kasım, haftalık ortalama): görüntülenme 13.692 · izleyen 4.472 · etkileşim 339 · link tıklaması 33 · profil ziyareti 172 · takip 38.
-- Hesap insights (API, bu hafta): erişim 2.246 · profile_links_taps 2 · profil görüntüleme 123.
+- Hesap insights (API, bu hafta): erişim 2.255 · profile_links_taps 2 · profil görüntüleme 123.
 - Suite story eşlemesi: saati geçmiş 84 Suite story'sinin **84** tanesi /stories ile eşlendi (%100; ±10 dk, tek aday).
 - Link dokunuşu API testi: **dönmüyor** (2026-11-27) · link dokunuşu Barış'ın haftalık Suite okumasından (manuel.json) alınır.
 - `manuel.json`: 0 hafta girilmiş.
@@ -63,7 +63,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih     | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | --------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    468 | 25 Kasım  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   28 |     19 |     0 |        1 |        1 |    312 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   2 |   28 |     19 |     0 |        1 |        1 |    315 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   3 |   27 |     19 |     1 |        0 |        1 |    313 | 1 Aralık  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    495 | 2 Aralık  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    253 | 30 Kasım  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
@@ -113,14 +113,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                         | Gönderi | Story |
 | --------------------------- | ------: | ----: |
-| 28 Aralık Pazartesi (bugün) |       1 |     3 |
+| 28 Aralık Pazartesi (bugün) |       1 |     2 |
 | 29 Aralık Salı              |       1 |     3 |
 | 30 Aralık Çarşamba          |       1 |     3 |
 | 31 Aralık Perşembe          |       1 |     3 |
 | 1 Ocak Cuma                 |       0 |     0 |
 | 2 Ocak Cumartesi            |       0 |     0 |
 | 3 Ocak Pazar                |       0 |     0 |
-| **Toplam**                  |       4 |    12 |
+| **Toplam**                  |       4 |    11 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
