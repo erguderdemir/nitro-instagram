@@ -352,8 +352,8 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · soru | Bisikletle işe ya da okula gidiyor musun? | — | — | API | yayında | [görsel](media/2026-12-29-story-0930.jpg) |
 | 12:30 | Story · ürün | Asfaltın bittiği yerde | [Bisan MTX 7400 29" Jant Dağ Bisikleti](https://nitrobisiklet.com/urun/bisan-mtx-7400-29-jant-dag-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1230) | 36.300 ₺ | Suite + link | yayında | [görsel](media/2026-12-29-story-1230.jpg) |
-| 19:30 | Carousel · ürün | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-29-post-1930) | 702 ₺ | API | planlı | [görsel](media/2026-12-29-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1930) | 702 ₺ | Suite + link | planlı | [görsel](media/2026-12-29-story-1930.jpg) |
+| 19:30 | Carousel · ürün | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=social&utm_campaign=urun&utm_content=2026-12-29-post-1930) | 702 ₺ | API | yayında | [görsel](media/2026-12-29-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Kontrol gidonda | [Wake 780 mm Alüminyum MTB Gidon 31.8 mm Siyah](https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-29-story-1930) | 702 ₺ | Suite + link | yayında | [görsel](media/2026-12-29-story-1930.jpg) |
 
 ## 30.12.2026 Çarşamba
 
