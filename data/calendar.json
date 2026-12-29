@@ -9796,10 +9796,13 @@
   "media_link": "media/2026-12-29-story-1230-link.jpg",
   "ref": "",
   "rule": "dag",
-  "status": "planned",
+  "status": "published",
   "fp": "3f8a73fa975c",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-29T12:30:00+03:00"
  },
  {
   "schema": 2,
