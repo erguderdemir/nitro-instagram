@@ -1,6 +1,6 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 29 Aralık 2026 Salı 04:43 · Veri: 29 Aralık 2026 04:43
+Üretim: 29 Aralık 2026 Salı 11:17 · Veri: 29 Aralık 2026 11:17
 
 ## Özet
 
@@ -10,9 +10,9 @@
 | 7 günlük değişim                               | -4 (22 Aralık: 2.738) |
 | 30 günlük değişim                              | +21 (29 Kasım: 2.713) |
 | Son 7 günde yayınlanan                         | 5 gönderi · 21 story  |
-| Ort. beğeni / yorum · son 30 gün (27 gönderi)  | 8,9 / 0,1             |
+| Ort. beğeni / yorum · son 30 gün (26 gönderi)  | 8,7 / 0,1             |
 | Ort. beğeni / yorum · tümü (32 gönderi)        | 9,8 / 0,1             |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 229,3 / 0,1 / 0,3     |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 227,2 / 0,2 / 0,3     |
 
 ## Haftalık KPI
 
@@ -63,7 +63,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih     | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | --------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    468 | 25 Kasım  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   28 |     19 |     0 |        1 |        1 |    316 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   2 |   28 |     19 |     0 |        1 |        1 |    317 | 16 Aralık | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   3 |   27 |     19 |     1 |        0 |        1 |    314 | 1 Aralık  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    495 | 2 Aralık  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    253 | 30 Kasım  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
@@ -113,14 +113,14 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün                    | Gönderi | Story |
 | ---------------------- | ------: | ----: |
-| 29 Aralık Salı (bugün) |       1 |     3 |
+| 29 Aralık Salı (bugün) |       1 |     2 |
 | 30 Aralık Çarşamba     |       1 |     3 |
 | 31 Aralık Perşembe     |       1 |     3 |
 | 1 Ocak Cuma            |       0 |     0 |
 | 2 Ocak Cumartesi       |       0 |     0 |
 | 3 Ocak Pazar           |       0 |     0 |
 | 4 Ocak Pazartesi       |       0 |     0 |
-| **Toplam**             |       3 |     9 |
+| **Toplam**             |       3 |     8 |
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 

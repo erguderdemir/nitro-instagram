@@ -1,4 +1,4 @@
-görev: plan · 2026-12-29 01:43 UTC
+görev: plan · 2026-12-29 08:17 UTC
 $ scrape.py  -> çıkış 0
 409 ürün bulundu, çekiliyor…
 409 ürün yazıldı: data/products.json
@@ -13,5 +13,5 @@ $ denetim.py  -> çıkış 0
 SUITE-UYARI 2026-12-29-story-1230 [fiyat] Bisan MTX 7400 29" Jant Dağ Bisikleti: takvimde 36.300 ₺, sitede 35.990 ₺ (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: carraro-sportive-28-sehir-bisikleti (Suite'te düzeltilmeli)
 SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: carraro-sportive-28-sehir-bisikleti (Suite'te düzeltilmeli)
-DENETİM: 12 kayıt denetlendi, 0 bulgu · 3 Suite uyarısı
-SAYIM: kilitsiz 4 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 8 kayıt / 3 uyarı / 0 bilgi
+DENETİM: 11 kayıt denetlendi, 0 bulgu · 3 Suite uyarısı
+SAYIM: kilitsiz 3 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 8 kayıt / 3 uyarı / 0 bilgi
