@@ -4,24 +4,7 @@ Kaynak: `data/site.json` (site taraması 2026-11-24) ve `data/products.json`. Hi
 
 Nasıl kullanılır: GBP → Güncelleme ekle. Metni kopyala, düğmeyi seç, bağlantıyı yapıştır. Telefonu metne yazma; "Ara" düğmesi profildeki numarayı kullanır. Fiyatı paylaşmadan önce ürün sayfasında bir kez kontrol et.
 
-## 1. Elden geçti, yola hazır
-
-```text
-Elden geçti, yola hazır
-Kontrollü 2. el bisiklet: sıfır şart değil; atölyede elden geçti, yola hazır.
-
-Salcano Ng650 26” Dağ Bisikleti · 5.500 ₺ (KDV dahil)
-• Jant Ölçüsü: 26"
-
-Köyceğiz içi: Ücretsiz · Aynı gün
-Türkiye geneli, Yurtiçi Kargo: 250 ₺; 3.000 ₺ ve üzeri siparişlerde ücretsiz · Kargoya verilişten sonra 1–3 iş günü
-
-Mağaza: Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:30–19:00, Pazar kapalı
-```
-
-- Düğme: **Satın al** → https://nitrobisiklet.com/urun/salcano-ng650-26-dag-bisikleti/?utm_source=google&utm_medium=gbp&utm_campaign=urun&utm_content=2026-12-28-post-1930
-
-## 2. Kontrol gidonda
+## 1. Kontrol gidonda
 
 ```text
 Kontrol gidonda
@@ -40,7 +23,7 @@ Mağaza: Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt�
 
 - Düğme: **Satın al** → https://nitrobisiklet.com/urun/wake-780-mm-aluminyum-mtb-gidon-31-8-mm-siyah/?utm_source=google&utm_medium=gbp&utm_campaign=urun&utm_content=2026-12-29-post-1930
 
-## 3. Servis randevusu
+## 2. Servis randevusu
 
 ```text
 Bisikletini dağa hazırlayalım

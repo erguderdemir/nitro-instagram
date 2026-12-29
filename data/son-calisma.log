@@ -1,14 +1,17 @@
-görev: plan · 2026-12-28 08:02 UTC
+görev: plan · 2026-12-29 01:43 UTC
 $ scrape.py  -> çıkış 0
-419 ürün bulundu, çekiliyor…
-419 ürün yazıldı: data/products.json
+409 ürün bulundu, çekiliyor…
+409 ürün yazıldı: data/products.json
 $ arama.py  -> çıkış 0
-Arama terimi: 0 ürün denendi, 419/419 doğrulanmış
+Arama terimi: 0 ürün denendi, 409/409 doğrulanmış
 $ plan.py  -> çıkış 0
+UYARI: 2026-12-30-story-1230 Suite'te zamanlanmış ama ürünü artık uygun değil (stok/fiyat); Suite'ten kaldır.
 Suite düzeltme önerisi: 0 kilitli post → data/suite_duzelt.json
 Takvim: 179 kayıt (0 yeni/yenilenen), 2026-11-24 → 2026-12-31.
 Sayfalar yazıldı: docs/onizleme/, docs/index.html, docs/TAKVIM.md, docs/suite/
 $ denetim.py  -> çıkış 0
 SUITE-UYARI 2026-12-29-story-1230 [fiyat] Bisan MTX 7400 29" Jant Dağ Bisikleti: takvimde 36.300 ₺, sitede 35.990 ₺ (Suite'te düzeltilmeli)
-DENETİM: 15 kayıt denetlendi, 0 bulgu · 1 Suite uyarısı
-SAYIM: kilitsiz 5 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 10 kayıt / 1 uyarı / 0 bilgi
+SUITE-UYARI 2026-12-30-story-1230 [kural] ürünün kuralı yok ya da hariç tutulmuş: carraro-sportive-28-sehir-bisikleti (Suite'te düzeltilmeli)
+SUITE-UYARI 2026-12-30-story-1230 [veri] ürün artık sitede yok: carraro-sportive-28-sehir-bisikleti (Suite'te düzeltilmeli)
+DENETİM: 12 kayıt denetlendi, 0 bulgu · 3 Suite uyarısı
+SAYIM: kilitsiz 4 kayıt / 0 bulgu (0 caption, 0 yenilenecek) · kilitli 8 kayıt / 3 uyarı / 0 bilgi

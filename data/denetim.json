@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:38:24+03:00",
+ "updated": "2026-12-29T04:43:41+03:00",
  "records": 179,
  "checked": 12,
  "files": true,
@@ -10,6 +10,16 @@
    "id": "2026-12-29-story-1230",
    "code": "fiyat",
    "msg": "Bisan MTX 7400 29\" Jant Dağ Bisikleti: takvimde 36.300 ₺, sitede 35.990 ₺"
+  },
+  {
+   "id": "2026-12-30-story-1230",
+   "code": "kural",
+   "msg": "ürünün kuralı yok ya da hariç tutulmuş: carraro-sportive-28-sehir-bisikleti"
+  },
+  {
+   "id": "2026-12-30-story-1230",
+   "code": "veri",
+   "msg": "ürün artık sitede yok: carraro-sportive-28-sehir-bisikleti"
   }
  ],
  "kilitli_bilgi": [],
@@ -17,7 +27,7 @@
  "sayim": {
   "kilitli": {
    "kayit": 8,
-   "uyari": 1,
+   "uyari": 3,
    "bilgi": 0
   },
   "kilitsiz": {
