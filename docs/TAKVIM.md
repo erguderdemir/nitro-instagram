@@ -360,7 +360,7 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 | Saat | Tür | Başlık | Ürün | Fiyat | Kanal | Durum | Görsel |
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · servis | Randevunu online al | — | — | Suite + link | yayında | [görsel](media/2026-12-30-story-0930.jpg) |
-| 12:30 | Story · ürün | Kontrollü 2. el | [Carraro Sportive 28” Şehir Bisikleti](https://nitrobisiklet.com/urun/carraro-sportive-28-sehir-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-30-story-1230) | 7.200 ₺ | Suite + link | planlı | [görsel](media/2026-12-30-story-1230.jpg) |
+| 12:30 | Story · ürün | Kontrollü 2. el | [Carraro Sportive 28” Şehir Bisikleti](https://nitrobisiklet.com/urun/carraro-sportive-28-sehir-bisikleti/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-30-story-1230) | 7.200 ₺ | Suite + link | yayında | [görsel](media/2026-12-30-story-1230.jpg) |
 | 19:30 | Carousel · ipucu | LASTİĞİNE KAÇ BAR HAVA BASMALISIN? | — | — | API | planlı | [görsel](media/2026-12-30-post-1930-1.jpg) |
 | 19:30 | Story · tanıtım | Lastiğe kaç bar hava? | — | — | Suite + link | planlı | [görsel](media/2026-12-30-story-1930.jpg) |
 
