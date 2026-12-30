@@ -1,28 +1,17 @@
 {
- "updated": "2026-12-30T16:57:27+03:00",
+ "updated": "2026-12-30T19:11:21+03:00",
  "records": 179,
- "checked": 7,
+ "checked": 6,
  "files": true,
  "live": true,
  "findings": [],
- "suite_warnings": [
-  {
-   "id": "2026-12-30-story-1230",
-   "code": "kural",
-   "msg": "ürünün kuralı yok ya da hariç tutulmuş: carraro-sportive-28-sehir-bisikleti"
-  },
-  {
-   "id": "2026-12-30-story-1230",
-   "code": "veri",
-   "msg": "ürün artık sitede yok: carraro-sportive-28-sehir-bisikleti"
-  }
- ],
+ "suite_warnings": [],
  "kilitli_bilgi": [],
  "yenilenecek": [],
  "sayim": {
   "kilitli": {
-   "kayit": 5,
-   "uyari": 2,
+   "kayit": 4,
+   "uyari": 0,
    "bilgi": 0
   },
   "kilitsiz": {

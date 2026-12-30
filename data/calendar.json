@@ -10073,10 +10073,17 @@
   "media_link": "",
   "ref": "lastik-basinci",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "827cb22e9353",
   "cta": "magaza",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18202725220385813",
+  "via": "api",
+  "error": "",
+  "media_id": "17983901463165136",
+  "permalink": "https://www.instagram.com/p/DhlFfDRjRXI/",
+  "published_at": "2026-12-30T19:30:39+03:00"
  },
  {
   "schema": 2,
@@ -10113,10 +10120,13 @@
   "media_link": "media/2026-12-30-story-1930-link.jpg",
   "ref": "2026-12-30-post-1930",
   "rule": "ipucu",
-  "status": "planned",
+  "status": "published",
   "fp": "db2bf2561a98",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-30T19:30:00+03:00"
  },
  {
   "schema": 2,
