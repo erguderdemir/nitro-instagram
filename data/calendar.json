@@ -9962,10 +9962,13 @@
   "media_link": "media/2026-12-30-story-0930-link.jpg",
   "ref": "servis:2",
   "rule": "servis",
-  "status": "planned",
+  "status": "published",
   "fp": "2440c17c1600",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-30T09:30:00+03:00"
  },
  {
   "schema": 2,
