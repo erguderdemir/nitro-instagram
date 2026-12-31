@@ -10221,10 +10221,13 @@
   "media_link": "media/2026-12-31-story-1230-link.jpg",
   "ref": "",
   "rule": "sehir",
-  "status": "planned",
+  "status": "published",
   "fp": "0de1cb423190",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-31T12:30:00+03:00"
  },
  {
   "schema": 2,

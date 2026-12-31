@@ -2610,15 +2610,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4063783383793341524",
    "media_type": "VIDEO",
    "yayin": "2026-12-30T22:58:45+03:00",
-   "reach": 149,
-   "views": 207,
+   "reach": 169,
+   "views": 226,
    "replies": 4,
    "shares": 0,
-   "total_interactions": 4,
+   "total_interactions": 20,
    "follows": 0,
    "profile_visits": 1,
-   "navigation": 179,
-   "checked": "2026-12-31T12:11:34+03:00"
+   "navigation": 203,
+   "checked": "2026-12-31T17:12:59+03:00"
   },
   "18131660177309296": {
    "media_id": "18131660177309296",
@@ -2634,6 +2634,26 @@
    "profile_visits": 2,
    "navigation": 199,
    "checked": "2026-12-02T20:12:18+03:00"
+  },
+  "18132652033911243": {
+   "media_id": "18132652033911243",
+   "permalink": "https://www.instagram.com/stories/nitrobisiklet/4064191683292435868",
+   "media_type": "IMAGE",
+   "yayin": "2026-12-31T12:30:26+03:00",
+   "reach": 53,
+   "views": 66,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "navigation": 55,
+   "checked": "2026-12-31T17:12:59+03:00",
+   "takvim_id": "2026-12-31-story-1230",
+   "eslesme": {
+    "zaman": "2026-12-31T17:12:59+03:00",
+    "fark_sn": 26
+   }
   },
   "18133387306850486": {
    "media_id": "18133387306850486",
@@ -2665,15 +2685,15 @@
     "zaman": "2026-12-30T19:30:39+03:00",
     "fark_sn": 23
    },
-   "reach": 178,
-   "views": 238,
+   "reach": 198,
+   "views": 258,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 0,
+   "total_interactions": 3,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 210,
-   "checked": "2026-12-31T12:11:34+03:00"
+   "navigation": 232,
+   "checked": "2026-12-31T17:12:59+03:00"
   },
   "18134530423869743": {
    "media_id": "18134530423869743",
@@ -3105,15 +3125,15 @@
    "permalink": "https://www.instagram.com/stories/nitrobisiklet/4064101045503567419",
    "media_type": "IMAGE",
    "yayin": "2026-12-31T09:30:22+03:00",
-   "reach": 50,
-   "views": 74,
+   "reach": 84,
+   "views": 115,
    "replies": 0,
    "shares": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "follows": 0,
    "profile_visits": 0,
-   "navigation": 60,
-   "checked": "2026-12-31T12:11:34+03:00",
+   "navigation": 104,
+   "checked": "2026-12-31T17:12:59+03:00",
    "takvim_id": "2026-12-31-story-0930",
    "eslesme": {
     "zaman": "2026-12-31T10:41:18+03:00",
