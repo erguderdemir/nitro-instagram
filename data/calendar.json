@@ -10260,9 +10260,16 @@
   "media_link": "",
   "ref": "yilbasi",
   "rule": "yilbasi",
-  "status": "planned",
+  "status": "published",
   "fp": "496f3c404398",
-  "ver": "19fcfdaed8"
+  "ver": "19fcfdaed8",
+  "attempts": 1,
+  "container_id": "18202815556385813",
+  "via": "api",
+  "error": "",
+  "media_id": "17981920293177703",
+  "permalink": "https://www.instagram.com/p/DhnqOrSmn2z/",
+  "published_at": "2026-12-31T19:30:15+03:00"
  },
  {
   "schema": 2,
@@ -10299,9 +10306,12 @@
   "media_link": "media/2026-12-31-story-1930-link.jpg",
   "ref": "2026-12-31-post-1930",
   "rule": "yilbasi",
-  "status": "planned",
+  "status": "published",
   "fp": "d207ea48b861",
   "ver": "19fcfdaed8",
-  "suite_scheduled": true
+  "suite_scheduled": true,
+  "via": "suite",
+  "error": "",
+  "published_at": "2026-12-31T19:30:00+03:00"
  }
 ]

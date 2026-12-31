@@ -370,8 +370,8 @@ Yayın kilidi: **AÇIK (live=true)**. Görsel önizleme: [simülasyon](https://e
 |---|---|---|---|---|---|---|---|
 | 09:30 | Story · ipucu | ELLERİNİ SICAK TUT | — | — | Suite + link | yayında | [görsel](media/2026-12-31-story-0930.jpg) |
 | 12:30 | Story · ürün | Şehirde özgürlük | [Bisan Trx 8300 City Şehir Bisikleti 3x9 Vites](https://nitrobisiklet.com/urun/bisan-trx-8300-city-sehir-bisikleti-3x9-vites/?utm_source=instagram&utm_medium=story&utm_campaign=urun&utm_content=2026-12-31-story-1230) | 28.440 ₺ | Suite + link | yayında | [görsel](media/2026-12-31-story-1230.jpg) |
-| 19:30 | Görsel · marka | Mutlu yıllar 2027 | — | — | API | planlı | [görsel](media/2026-12-31-post-1930-1.jpg) |
-| 19:30 | Story · tanıtım | Mutlu yıllar! | — | — | Suite + link | planlı | [görsel](media/2026-12-31-story-1930.jpg) |
+| 19:30 | Görsel · marka | Mutlu yıllar 2027 | — | — | API | yayında | [görsel](media/2026-12-31-post-1930-1.jpg) |
+| 19:30 | Story · tanıtım | Mutlu yıllar! | — | — | Suite + link | yayında | [görsel](media/2026-12-31-story-1930.jpg) |
 
 ---
 
