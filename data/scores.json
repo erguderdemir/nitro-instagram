@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T10:56:50+03:00",
- "n": 33,
+ "updated": "2027-01-01T04:43:53+03:00",
+ "n": 34,
  "category": {
-  "Vites Grubu": 0.59,
-  "Dağ Bisikleti": 0.52,
-  "Şehir Bisikleti": 0.45,
-  "Balatalar & Pabuçlar": 0.41,
-  "Çamurluk ve Muhafaza": 0.41,
-  "Dış Lastik": 0.4,
-  "Elektrikli Bisiklet": 0.33,
-  "Eldiven": 0.3,
-  "Matara ve Kafes": 0.3,
+  "Vites Grubu": 0.6,
+  "Dağ Bisikleti": 0.53,
+  "Şehir Bisikleti": 0.46,
+  "Balatalar & Pabuçlar": 0.42,
+  "Çamurluk ve Muhafaza": 0.42,
+  "Dış Lastik": 0.41,
+  "Elektrikli Bisiklet": 0.34,
+  "Eldiven": 0.31,
+  "Matara ve Kafes": 0.31,
   "Sele ve Kılıf": 0.22,
   "Çocuk Bisikleti": 0.18
  },
@@ -19,8 +19,8 @@
  },
  "theme": {
   "ipucu": 1.0,
-  "urun": 0.44,
-  "liste": 0.26
+  "urun": 0.43,
+  "liste": 0.27
  },
  "hour": {
   "19": 0.56,

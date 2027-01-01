@@ -1,4 +1,4 @@
-# Grup metinleri · 28 Aralık – 3 Ocak 2027 (2026-W53)
+# Grup metinleri · 4–10 Ocak 2027 (2027-W01)
 
 Kaynak: `data/site.json` (site taraması 2026-11-24) ve `data/products.json`. Hiçbir şey otomatik gönderilmez.
 
@@ -7,16 +7,11 @@ Yalnız grup kuralları izin veriyorsa, gerekiyorsa yöneticiye sorarak ve elle 
 ## WhatsApp grubu (Köyceğiz Bisiklet Turları)
 
 ```text
-Lastiğine kaç bar hava basmalısın?
-Lastik basıncı parmakla sıkarak ölçülmez.
+Satış ve servis — Köyceğiz'in bisiklet dükkanı.
+Dağ, yol, gravel, elektrikli, şehir ve çocuk bisikletleri; yedek parça ve aksesuar. Sıfır ve kontrollü 2. el. Hepsi bizim elimizden geçip öyle çıkıyor.
 
-1. Önce Lastik Yanağını Oku
-2. Dağ Bisikleti
-3. Şehir ve Tur Bisikleti
-4. Yol Bisikleti
-5. Az da Fazla da Zarar
-
-Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=whatsapp&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-30-post-1930
+Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:30–19:00, Pazar kapalı
+https://nitrobisiklet.com/?utm_source=whatsapp&utm_medium=group&utm_campaign=wa-grup
 ```
 
 ## Facebook yerel grup
@@ -31,18 +26,6 @@ Türkiye geneli, Yurtiçi Kargo: 250 ₺; 3.000 ₺ ve üzeri siparişlerde ücr
 
 Gülpınar, Fevzi Paşa Cd. No:73/B, 48800 Köyceğiz / Muğla · Pzt–Cmt 08:30–19:00, Pazar kapalı
 https://nitrobisiklet.com/?utm_source=facebook&utm_medium=group&utm_campaign=fb-grup
-
-Bu haftanın ipucu:
-Lastiğine kaç bar hava basmalısın?
-Lastik basıncı parmakla sıkarak ölçülmez.
-
-1. Önce Lastik Yanağını Oku
-2. Dağ Bisikleti
-3. Şehir ve Tur Bisikleti
-4. Yol Bisikleti
-5. Az da Fazla da Zarar
-
-Ayrıntı: https://nitrobisiklet.com/magaza/?utm_source=facebook&utm_medium=group&utm_campaign=ipucu&utm_content=2026-12-30-post-1930
 ```
 
 Topluluk grubu bağlantısı (site.json): https://chat.whatsapp.com/DqAb4SrvnhU4sbZlWtuhMz
