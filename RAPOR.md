@@ -1,18 +1,18 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 1 Ocak 2027 Cuma 04:43 · Veri: 1 Ocak 2027 04:43
+Üretim: 1 Ocak 2027 Cuma 11:10 · Veri: 1 Ocak 2027 11:09
 
 ## Özet
 
 | Gösterge                                       | Değer                   |
 | ---------------------------------------------- | ----------------------- |
-| Takipçi                                        | 2.863                   |
-| 7 günlük değişim                               | +123 (25 Aralık: 2.740) |
-| 30 günlük değişim                              | +136 (2 Aralık: 2.727)  |
-| Son 7 günde yayınlanan                         | 5 gönderi · 21 story    |
+| Takipçi                                        | 2.866                   |
+| 7 günlük değişim                               | +126 (25 Aralık: 2.740) |
+| 30 günlük değişim                              | +139 (2 Aralık: 2.727)  |
+| Son 7 günde yayınlanan                         | 5 gönderi · 20 story    |
 | Ort. beğeni / yorum · son 30 gün (26 gönderi)  | 8,4 / 0,0               |
 | Ort. beğeni / yorum · tümü (34 gönderi)        | 9,9 / 0,1               |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 237,7 / 0,2 / 0,2       |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 238,6 / 0,2 / 0,2       |
 
 ## Haftalık KPI
 
@@ -45,7 +45,7 @@ Bu hafta: 21–27 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 1
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       5 |    21 |     26 |
+| Yayınlandı (published) |       5 |    20 |     25 |
 | Kaçırıldı (missed)     |       2 |     0 |      2 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     0 |      0 |
@@ -63,7 +63,7 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   # | Puan | Beğeni | Yorum | Kaydetme | Gönderme | Erişim | Tarih          | Başlık                                 | Bağlantı                                       |
 | --: | ---: | -----: | ----: | -------: | -------: | -----: | -------------- | -------------------------------------- | ---------------------------------------------- |
 |   1 |   55 |     28 |     0 |        3 |        3 |    470 | 25 Kasım 2026  | KIŞIN BİSİKLETİNİ KORUYAN 5 ALIŞKANLIK | [aç](https://www.instagram.com/p/DgK9nT_tlHs/) |
-|   2 |   28 |     19 |     0 |        1 |        1 |    329 | 16 Aralık 2026 | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
+|   2 |   28 |     19 |     0 |        1 |        1 |    330 | 16 Aralık 2026 | BİSİKLETİN SERVİS İSTİYOR: 5 İŞARET    | [aç](https://www.instagram.com/p/DhBCTtfM8MX/) |
 |   3 |   27 |     19 |     1 |        0 |        1 |    317 | 1 Aralık 2026  | Bisikletin ayakta dursun               | [aç](https://www.instagram.com/p/DgaaZwXEXLD/) |
 |   4 |   23 |     15 |     1 |        0 |        1 |    497 | 2 Aralık 2026  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    258 | 30 Kasım 2026  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
