@@ -1,18 +1,18 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 2 Ocak 2027 Cumartesi 04:44 · Veri: 2 Ocak 2027 04:44
+Üretim: 2 Ocak 2027 Cumartesi 10:44 · Veri: 2 Ocak 2027 10:43
 
 ## Özet
 
 | Gösterge                                       | Değer                   |
 | ---------------------------------------------- | ----------------------- |
-| Takipçi                                        | 2.878                   |
-| 7 günlük değişim                               | +141 (26 Aralık: 2.737) |
-| 30 günlük değişim                              | +148 (3 Aralık: 2.730)  |
-| Son 7 günde yayınlanan                         | 4 gönderi · 18 story    |
+| Takipçi                                        | 2.880                   |
+| 7 günlük değişim                               | +143 (26 Aralık: 2.737) |
+| 30 günlük değişim                              | +150 (3 Aralık: 2.730)  |
+| Son 7 günde yayınlanan                         | 4 gönderi · 17 story    |
 | Ort. beğeni / yorum · son 30 gün (26 gönderi)  | 8,2 / 0,0               |
 | Ort. beğeni / yorum · tümü (35 gönderi)        | 9,9 / 0,1               |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 228,9 / 0,2 / 0,1       |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 229,6 / 0,2 / 0,1       |
 
 ## Haftalık KPI
 
@@ -45,7 +45,7 @@ Bu hafta: 21–27 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 1
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       4 |    18 |     22 |
+| Yayınlandı (published) |       4 |    17 |     21 |
 | Kaçırıldı (missed)     |       2 |     0 |      2 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     0 |      0 |

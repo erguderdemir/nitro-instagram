@@ -1,4 +1,4 @@
-görev: plan · 2027-01-02 01:44 UTC
+görev: plan · 2027-01-02 07:43 UTC
 $ scrape.py  -> çıkış 0
 409 ürün bulundu, çekiliyor…
 409 ürün yazıldı: data/products.json
