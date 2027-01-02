@@ -1,18 +1,18 @@
 # Instagram performans raporu · @nitrobisiklet
 
-Üretim: 1 Ocak 2027 Cuma 11:10 · Veri: 1 Ocak 2027 11:09
+Üretim: 2 Ocak 2027 Cumartesi 04:44 · Veri: 2 Ocak 2027 04:44
 
 ## Özet
 
 | Gösterge                                       | Değer                   |
 | ---------------------------------------------- | ----------------------- |
-| Takipçi                                        | 2.866                   |
-| 7 günlük değişim                               | +126 (25 Aralık: 2.740) |
-| 30 günlük değişim                              | +139 (2 Aralık: 2.727)  |
-| Son 7 günde yayınlanan                         | 5 gönderi · 20 story    |
-| Ort. beğeni / yorum · son 30 gün (26 gönderi)  | 8,4 / 0,0               |
-| Ort. beğeni / yorum · tümü (34 gönderi)        | 9,9 / 0,1               |
-| Ort. erişim / kaydetme / gönderme · son 30 gün | 238,6 / 0,2 / 0,2       |
+| Takipçi                                        | 2.878                   |
+| 7 günlük değişim                               | +141 (26 Aralık: 2.737) |
+| 30 günlük değişim                              | +148 (3 Aralık: 2.730)  |
+| Son 7 günde yayınlanan                         | 4 gönderi · 18 story    |
+| Ort. beğeni / yorum · son 30 gün (26 gönderi)  | 8,2 / 0,0               |
+| Ort. beğeni / yorum · tümü (35 gönderi)        | 9,9 / 0,1               |
+| Ort. erişim / kaydetme / gönderme · son 30 gün | 228,9 / 0,2 / 0,1       |
 
 ## Haftalık KPI
 
@@ -45,7 +45,7 @@ Bu hafta: 21–27 Aralık (son tamamlanan pazartesi–pazar) · önceki hafta: 1
 
 | Durum                  | Gönderi | Story | Toplam |
 | ---------------------- | ------: | ----: | -----: |
-| Yayınlandı (published) |       5 |    20 |     25 |
+| Yayınlandı (published) |       4 |    18 |     22 |
 | Kaçırıldı (missed)     |       2 |     0 |      2 |
 | Hata (error)           |       0 |     0 |      0 |
 | Atlandı (skipped)      |       0 |     0 |      0 |
@@ -68,23 +68,23 @@ Saati gelmiş 4 Suite postunun **4** tanesi `media_id` ile eşlendi (planlanan s
 |   4 |   23 |     15 |     1 |        0 |        1 |    497 | 2 Aralık 2026  | ISLAK ZEMİNDE GÜVENLİ SÜRÜŞÜN 5 KURALI | [aç](https://www.instagram.com/p/Dgc_LirPx1Z/) |
 |   5 |   21 |     11 |     0 |        0 |        2 |    258 | 30 Kasım 2026  | Rotanı dağa çevir                      | [aç](https://www.instagram.com/p/DgX1nkLJYQ8/) |
 
-Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü yayından en az 48 saat sonra alınmış 34 gönderi.
+Puan = beğeni + 3×yorum + 4×kaydetme + 5×gönderme. Hesaba giren: ölçümü yayından en az 48 saat sonra alınmış 35 gönderi.
 
 ## Biçim ve tema karşılaştırması
 
 | Biçim    | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Carousel |      34 |      12,6 |         9,9 |        0,1 |              %0 |             0,50 |
+| Carousel |      35 |      12,5 |         9,9 |        0,1 |              %0 |             0,50 |
 
 | Tema  | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| İpucu |       5 |      25,4 |        15,6 |        0,2 |           +%102 |             1,00 |
-| Ürün  |      25 |      10,9 |         9,2 |        0,0 |            -%13 |             0,43 |
+| İpucu |       6 |      22,3 |        14,2 |        0,2 |            +%78 |             0,89 |
+| Ürün  |      25 |      11,1 |         9,4 |        0,0 |            -%11 |             0,44 |
 | Liste |       4 |       6,8 |         6,8 |        0,0 |            -%46 |             0,27 |
 
 | Saat        | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | ----------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| 19:00–19:59 |      26 |      14,1 |        10,5 |        0,1 |            +%12 |             0,56 |
+| 19:00–19:59 |      27 |      14,0 |        10,6 |        0,1 |            +%12 |             0,56 |
 | 11:00–11:59 |       8 |       7,6 |         7,6 |        0,0 |            -%39 |             0,30 |
 
 Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından farkı. Planlayıcı puanı (0–1) en az 2 gönderisi olan gruplara, toplam en az 6 gönderi varken yazılır; 0,50 ortalama demektir.
@@ -95,8 +95,8 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Kategori             | Gönderi | Ort. puan | Ort. beğeni | Ort. yorum | Ortalamaya göre | Planlayıcı puanı |
 | -------------------- | ------: | --------: | ----------: | ---------: | --------------: | ---------------: |
-| Vites Grubu          |       2 |      15,0 |        11,0 |        0,0 |            +%19 |             0,60 |
-| Dağ Bisikleti        |       3 |      13,3 |        10,0 |        0,0 |             +%6 |             0,53 |
+| Vites Grubu          |       2 |      15,5 |        11,5 |        0,0 |            +%24 |             0,62 |
+| Dağ Bisikleti        |       3 |      13,3 |        10,0 |        0,0 |             +%7 |             0,53 |
 | Şehir Bisikleti      |       2 |      11,5 |         7,0 |        0,0 |             -%8 |             0,46 |
 | Balatalar & Pabuçlar |       2 |      10,5 |        10,5 |        0,0 |            -%16 |             0,42 |
 | Çamurluk ve Muhafaza |       2 |      10,5 |         8,5 |        0,0 |            -%16 |             0,42 |
@@ -113,37 +113,37 @@ Ortalamaya göre: grubun ortalama puanının tüm gönderilerin ortalamasından 
 
 | Gün              | Gönderi | Story |
 | ---------------- | ------: | ----: |
-| 2 Ocak Cumartesi |       0 |     0 |
 | 3 Ocak Pazar     |       0 |     0 |
 | 4 Ocak Pazartesi |       0 |     0 |
 | 5 Ocak Salı      |       0 |     0 |
 | 6 Ocak Çarşamba  |       0 |     0 |
 | 7 Ocak Perşembe  |       0 |     0 |
 | 8 Ocak Cuma      |       0 |     0 |
+| 9 Ocak Cumartesi |       0 |     0 |
 | **Toplam**       |       0 |     0 |
 
 Önümüzdeki 7 gün için planlanmış paylaşım yok; planlayıcının çalıştığını kontrol et.
 
 ## Aylık tema raporu (geçen ay, yalnız öneri)
 
-Aralık 2026 · hesaba giren 27 gönderi · hücre: ortalama puan (n)
+Aralık 2026 · hesaba giren 28 gönderi · hücre: ortalama puan (n)
 
 | Tema  |        Pzt |        Sal |        Çar |       Per |       Cum |       Cmt |       Paz |      Toplam |
 | ----- | ---------: | ---------: | ---------: | --------: | --------: | --------: | --------: | ----------: |
-| Ürün  | 10,2 (n=4) | 13,4 (n=5) |          — | 9,5 (n=4) | 9,5 (n=4) |         — | 6,7 (n=3) | 10,2 (n=20) |
-| İpucu |          — |          — | 18,0 (n=4) |         — |         — |         — |         — |  18,0 (n=4) |
+| Ürün  | 10,5 (n=4) | 14,0 (n=5) |          — | 9,5 (n=4) | 9,5 (n=4) |         — | 6,7 (n=3) | 10,4 (n=20) |
+| İpucu |          — |          — | 15,8 (n=5) |         — |         — |         — |         — |  15,8 (n=5) |
 | Liste |          — |          — |          — |         — |         — | 5,3 (n=3) |         — |   5,3 (n=3) |
 
-- Tema: İpucu (+%66, n=4) en yüksek, Liste (-%51, n=3) en düşük.
-- Gün: Çarşamba (+%66, n=4) en yüksek, Cumartesi (-%51, n=3) en düşük.
+- Tema: İpucu (+%46, n=5) en yüksek, Liste (-%51, n=3) en düşük.
+- Gün: Çarşamba (+%46, n=5) en yüksek, Cumartesi (-%51, n=3) en düşük.
 - Yalnız öneri: takvim kendiliğinden değişmez; tema/gün değişikliği `config.json` `posts` alanında elle yapılır.
 
 ## Öneriler
 
-- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %102 üzerinde (5 gönderi); en düşüğü “Liste” teması (%46 altında, 4 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
-- En çok etkileşim alan kategori Vites Grubu: genel ortalamanın %19 üzerinde (2 gönderi); en zayıfı Çocuk Bisikleti (%64 altında, 2 gönderi). Vites Grubu ürünlerine takvimde öncelik verilebilir.
-- En çok yorum alan konu: “İpucu” teması (gönderi başına 0,2 yorum; genel ortalama 0,1; 5 gönderi).
-- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %85 daha fazla etkileşim aldı (26 ve 8 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
+- En yüksek etkileşimi “İpucu” teması aldı: genel ortalamanın %78 üzerinde (6 gönderi); en düşüğü “Liste” teması (%46 altında, 4 gönderi). Takvimde “İpucu” temasına daha sık yer verilebilir.
+- En çok etkileşim alan kategori Vites Grubu: genel ortalamanın %24 üzerinde (2 gönderi); en zayıfı Çocuk Bisikleti (%64 altında, 2 gönderi). Vites Grubu ürünlerine takvimde öncelik verilebilir.
+- En çok yorum alan konu: “İpucu” teması (gönderi başına 0,2 yorum; genel ortalama 0,1; 6 gönderi).
+- 19:00–19:59 arasında yayınlanan gönderiler 11:00–11:59 arasındakilerden %83 daha fazla etkileşim aldı (27 ve 8 gönderi). Yeni gönderilerde 19:00–19:59 aralığı öne alınabilir.
 
 ---
 

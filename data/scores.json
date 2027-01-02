@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T11:10:09+03:00",
- "n": 34,
+ "updated": "2027-01-02T04:44:41+03:00",
+ "n": 35,
  "category": {
-  "Vites Grubu": 0.6,
+  "Vites Grubu": 0.62,
   "Dağ Bisikleti": 0.53,
   "Şehir Bisikleti": 0.46,
   "Balatalar & Pabuçlar": 0.42,
@@ -18,8 +18,8 @@
   "carousel": 0.5
  },
  "theme": {
-  "ipucu": 1.0,
-  "urun": 0.43,
+  "ipucu": 0.89,
+  "urun": 0.44,
   "liste": 0.27
  },
  "hour": {
